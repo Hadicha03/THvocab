@@ -1,0 +1,631 @@
+EN1
+1 Unit
+1. afraid — qo'rqqan, cho'chigan
+2. agree — fikriga qo'shilmoq, rozi bo'lmoq
+3. angry — jahli chiqqan, badjahl
+4. arrive — yetib kelmoq, kelmoq
+5. attack — hujum qilmoq, hujum uyushtirmoq
+6. bottom — tag, pastki qism
+7. clever — aqlli, ziyrak
+8. cruel — shafqatsiz, berahm
+9. finally — axiyri, vanihoyat
+10. hide — yashirinmoq, bekinmoq
+11. hunt — ov qilmoq, ovlamoq
+12. lot — juda ko'p
+13. middle — o'rta
+14. moment — sekund; on, zum
+15. pleased — hursand, mamnun
+16. promise — va'da bermoq
+17. reply — javob bermoq
+18. safe — xavfsiz, bexatar
+19. trick — xiyla, nayrang; fokus
+20. well — yaxshi
+2 Unit
+21. adventure — sarguzasht
+22. approach — yaqinlashmoq, yaqin kelmoq
+23. carefully — e'tibor bilan, ehtiyotkorlik bilan
+24. chemical — kimyoviy modda
+25. create — yaratmoq, yasamoq
+26. evil — yomon, yovuz
+27. experiment — tajriba, sinov
+28. kill — o'ldirmoq
+29. laboratory — laboratoriya
+30. laugh — kulgi
+31. loud — shovqinli, baland
+32. nervous — xavotirlangan, xavotirga tushgan
+33. noise — shovqin, yoqimsiz ovoz
+34. project — yumush, mahsus topshiriq
+35. scare — qo'rqitmoq, daxshatga solmoq
+36. secret — sir
+37. shout — baqirmoq, qichqirmoq
+38. smell — hidlamoq, hidlab ko'rmoq
+39. terrible — juda yomon
+40. worse — yomonroq
+3 Unit
+41. alien — o'zga sayyoralik
+42. among — orasida, ichida
+43. chart — diagramma
+44. cloud — bulut
+45. comprehend — tushunmoq, anglamoq
+46. describe — tasvirlamoq
+47. ever — qachon bo'lmasin; ilgari
+48. fail — muvaffaqiyatsizlikka uchramoq
+49. friendly — mehribon, g'amxo'r, do'stona
+50. grade — baho
+51. instead — o'rniga
+52. library — kutubxona
+53. planet — planeta, sayyora
+54. report — hisobot; o'quvchi tabeli
+55. several — bir talay, bir nechta
+56. solve — yechmoq, javob topmoq
+57. suddenly — to'satdan, kutilmaganda, birdaniga
+58. suppose — deb o'ylamoq, taxmin qilmoq
+59. universe — koinot
+60. view — qaramoq, ko'rmoq
+4 Unit
+61. appropriate — mos, to'g'ri, muvofiq
+62. avoid — yaqinlashmaslik, chetda turmoq
+63. behave — o'zini tutmoq, odob saqlamoq
+64. calm — xotirjam
+65. concern — tashvish, g'am
+66. content — xursand, shod
+67. expect — umid qilmoq, ishonmoq, kutmoq
+68. frequently — tez-tez
+69. habit — odat
+70. instruct — ta'lim bermoq; ko'rsatma bermoq
+71. issue — masala, muammo
+72. none — hech qancha
+73. patient — sabrli, toqatli
+74. positive — ijobiy, porloq
+75. punish — jazolamoq
+76. represent — vakil bo'lmoq, vakillik qilmoq
+77. shake — silkitmoq, siltamoq; silkinmoq
+78. spread — tarqalmoq; surkamoq, surtmoq
+79. stroll — sayr qilmoq, aylanib kelmoq
+80. village — qishloq, ovul
+5 Unit
+81. aware — xabardor, ogoh
+82. badly — yomon; jiddiy
+83. belong — tegishli bo'lmoq
+84. continue — davom etmoq/ettirmoq
+85. error — xato
+86. experience — taassurot, kechinma
+87. field — keng maydon, dala
+88. hurt — jarohatlamoq, jarohat yetkazmoq
+89. judgment — qaror qabul qilish; fikr
+90. likely — ehtimol, balki, mumkin
+91. normal — odatiy, har doimgi
+92. rare — kamdan-kam; noyob, kamyob
+93. relax — dam olmoq, hordiq chiqarmoq
+94. request — so'ramoq
+95. reside — muayyan yashamoq, istiqomat qilmoq
+96. result — natija, oqibat
+97. roll — yumalatmoq, dumalatmoq
+98. since — -dan beri/buyon
+99. visible — ko'zga ko'rinarli, ko'rinib turgan
+100. wild — yovvoyi
+6 Unit
+101. advantage — ustun jihat, foyda
+102. cause — sabab bo'lmoq
+103. choice — tanlash imkoniyati
+104. community — jamiyat, jamoa
+105. dead — o'lgan, o'lik
+106. distance — masofa
+107. escape — qochib qutulmoq
+108. face — duch kelmoq, yuzlanmoq
+109. follow — ortidan bormoq, ergashmoq
+110. fright — qo'rquv, vahima
+111. ghost — rux, arvox
+112. individual — individ, kishi
+113. pet — uy hayvoni
+114. reach — yetib bormoq, yetib kelmoq
+115. return — qaytib kelmoq
+116. survive — tirik qolmoq; saqlab qolmoq
+117. upset — xafa, tushkun
+118. voice — ovoz, tovush
+119. weather — ob-havo
+120. wise — aqlli, dono
+7 Unit
+121. allow — ruxsat bermoq; imkoniyat bermoq
+122. announce — e'lon qilmoq, ma'lum qilmoq
+123. beside — yonma-yon, yonida
+124. challenge — qiyinchilik, mushkul ish
+125. claim — tasdiqlamoq, ma'qullamoq
+126. condition — ahvol, holat
+127. contribute — xayr qilmoq; hissa qo'shmoq
+128. difference — farq, tafovut
+129. divide — taqsimlamoq, bo'lmoq
+130. expert — ekspert, mutaxassis, usta
+131. famous — mashhur, taniqli
+132. force — kuch, qudrat
+133. harm — jabr, jarohat
+134. lay — qo'ymoq
+135. peace — tinchlik
+136. prince — shahzoda
+137. protect — himoya qilmoq, asramoq
+138. sense — sezmoq, his qilmoq
+139. sudden — kutilmagan, tasodifiy
+140. therefore — shu sababli, shuning uchun
+8 Unit
+141. accept — qabul qilmoq
+142. arrange — joy-joyiga qo'ymoq, tartibga keltirmoq
+143. attend — bormoq
+144. balance — muvozanat saqlamoq
+145. contrast — katta farq
+146. encourage — ruhlantirmoq, ruhini ko'tarmoq
+147. familiar — tanish, qadrdon
+148. grab — uzmoq; olmoq
+149. hang — osmoq, ilmoq
+150. huge — katta, ulkan
+151. necessary — shart, zarur
+152. pattern — uslub, yo'nalish, yo'l
+153. propose — taklif qilmoq
+154. purpose — maqsad
+155. release — qo'yib yubormoq, ozod qilmoq
+156. require — talab qilinmoq, talab qilmoq
+157. single — bitta, bir dona
+158. success — muvaffaqiyat, yutuq
+159. tear — yirtmoq
+160. theory — nazariya
+9 Unit
+161. against — ro'baro, qarama-qarshi yo'nalishda
+162. beach — sohil, plyaj
+163. damage — shikastlamoq
+164. discover — topmoq, kashf qilmoq
+165. emotion — emotsiya, ruhiy kechinma
+166. fix — tuzatmoq, ta'mirlamoq; hal etmoq
+167. frank — ochiq, samimiy
+168. identify — tanib bilmoq
+169. island — orol
+170. ocean — okean, ummon
+171. perhaps — ehtimol, balki
+172. pleasant — yoqimli
+173. prevent — to'sqinlik qilmoq
+174. rock — tosh
+175. save — asramoq, saqlamoq
+176. step — yurmoq, qadam tashlamoq
+177. still — hali ham, haligacha
+178. taste — ta'm, maza
+179. throw — irg'itmoq, uloqtirmoq
+180. wave — to'lqin, mavj
+10 Unit
+181. benefit — foyda, ustun jihat
+182. certain — ishonchi komil
+183. chance — imkoniyat, shans
+184. effect — ta'sir, samara
+185. essential — juda muhim, zarur(iy)
+186. far — uzoq, olis
+187. focus — diqqatini qaratmoq
+188. function — funksiya, vazifa
+189. grass — maysa, o't
+190. guard — qo'riqlamoq
+191. image — rasm, ko'rinish
+192. immediate — tezkor
+193. primary — asosiy, birinchi darajali
+194. proud — fahrlangan
+195. remain — qolmoq
+196. rest — dam olmoq
+197. separate — alohida, ajralgan, bo'lak
+198. site — joy
+199. tail — dum
+200. trouble — muammo; qiyinchilik
+11 Unit
+201. anymore — ortiq, boshqa
+202. asleep — uxlayotgan, uyquda
+203. berry — malina
+204. collect — to'plamoq, yig'moq
+205. compete — musobaqalashmoq
+206. conversation — suhbat, muloqot
+207. creature — jonivor, tirik mavjudot
+208. decision — qaror
+209. either — ikkisidan biri
+210. forest — o'rmon
+211. ground — yer
+212. introduce — tanishtirmoq
+213. marry — turmush qurmoq
+214. prepare — tayyorlanmoq, tayyorlamoq
+215. sail — qayiqda suzmoq; suzib ketmoq
+216. serious — jiddiy, og'ir
+217. spend — o'tkazmoq
+218. strange — noodatiy, g'alati
+219. truth — haqiqat
+220. wake — uyg'onmoq
+12 Unit
+221. alone — yolg'iz
+222. apartment — kvartira
+223. article — maqola
+224. artist — rassom
+225. attitude — munosabat, muomala
+226. compare — taqqoslamoq, solishtirmoq
+227. judge — baho bermoq
+228. magazine — jurnal
+229. material — material, xom-ashyo
+230. meal — ovqatlanish payti; taom
+231. method — metod, usul
+232. neighbor — qo'shni
+233. professional — kasbiy; professional
+234. profit — foyda
+235. quality — sifat
+236. shape — shakl
+237. space — bo'sh joy
+238. stair — zina, pillapoya
+239. symbol — ramz, belgi
+240. thin — oriq, ozg'in
+13 Unit
+241. blood — qon
+242. burn — olovda yoqmoq
+243. cell — kamera (turmada)
+244. contain — o'z ichiga olmoq
+245. correct — to'g'ri, bexato
+246. crop — hosil, o'rim
+247. demand — talab qilmoq
+248. equal — teng, barobar
+249. feed — ovqatlantirmoq, ovqat bermoq; boqmoq
+250. hole — teshik; chuqurcha
+251. increase — oshirmoq, ko'tarmoq
+252. lord — lord
+253. owe — qarz bo'lmoq
+254. position — pozitsiya, holat
+255. raise — ko'tarmoq
+256. responsible — aqlli, mas'uliyatli
+257. sight — manzara
+258. spot — joy, makon
+259. structure — imorat, bino
+260. whole — barcha, butun
+14 Unit
+261. coach — murabbiy, trener
+262. control — nazorat qilmoq, boshqarmoq
+263. description — tavsif, ta'rif
+264. direct — to'g'ridan-to'g'ri
+265. exam — imtihon
+266. example — misol, namuna
+267. limit — me'yor
+268. local — mahalliy
+269. magical — sirli; ajoyib
+270. mail — xat, maktub; pochta
+271. novel — roman
+272. outline — reja
+273. poet — shoir
+274. print — qog'ozga tushirmoq
+275. scene — epizod, sahna
+276. sheet — varoq
+277. silly — ahmoqona, be'mani
+278. store — do'kon, univermag
+279. suffer — azoblanmoq, dard chekmoq
+280. technology — texnika vositasi
+15 Unit
+281. across — narigi tomoniga/-da
+282. breathe — nafas olmoq
+283. characteristic — fazilat, xususiyat
+284. consume — iste'mol qilmoq, yemoq
+285. excite — hayajonlantirmoq, hayajonga solmoq
+286. extreme — keskin, shiddatli
+287. fear — qo'rquv, vahima
+288. fortunate — omadli
+289. happen — nasib qilmoq
+290. length — uzunlik
+291. mistake — xato
+292. observe — kuzatmoq, ko'rmoq
+293. opportunity — imkoniyat, imkon
+294. prize — mukofot, sovrin
+295. race — poyga
+296. realize — fahmlamoq, anglamoq, to'satdan miyasiga kelmoq
+297. respond — javob qaytarmoq
+298. risk — xavfli tavakkal
+299. wonder — bilishni xoxlamoq
+300. yet — hali ham, haligacha
+16 Unit
+301. academy — akademiya
+302. ancient — qadimiy
+303. board — taxta
+304. century — asr (100 yil), 100 yillik
+305. clue — ashyoviy dalil
+306. concert — konsert
+307. county — okrug (AQSH da)
+308. dictionary — lug'at
+309. exist — mavjud bo'lmoq
+310. flat — tekis, silliq
+311. gentleman — jentlmen
+312. hidden — yashirin
+313. maybe — balki, ehtimol
+314. officer — ofitser
+315. original — asl nusxadagi
+316. pound — urmoq, qoqmoq
+317. process — jarayon
+318. publish — chop etmoq, nashr qilmoq
+319. theater — teatr
+320. wealth — boylik, mol-davlat
+17 Unit
+321. appreciate — qadrlamoq; ma'nosini tushunmoq
+322. available — mavjud, bor, bo'sh
+323. beat — yengmoq, yengib chiqmoq
+324. bright — yorqin
+325. celebrate — nishonlamoq
+326. determine — tanlamoq, qaror qilmoq
+327. disappear — ko'rinmay ketmoq; nari ketmoq
+328. else — boshqa, o'zga
+329. fair — xolis, adolatli, halol
+330. flow — oqmoq
+331. forward — oldinga
+332. hill — tepalik, balandlik
+333. level — daraja
+334. lone — yakka, yolg'iz
+335. puddle — ko'lmak
+336. response — javob
+337. season — fasl, mavsum
+338. solution — yechim, javob
+339. waste — behuda sovurmoq
+340. whether — -mi; yo bo'lmasa
+18 Unit
+341. argue — tortishmoq, janjallashmoq
+342. communicate — suhbat qurmoq
+343. crowd — omma, olomon
+344. depend — qaram bo'lmoq, muhtoj bo'lmoq
+345. dish — likop, tarelka
+346. empty — bo'sh
+347. exact — aniq
+348. fresh — yangi
+349. gather — to'plamoq, yig'moq
+350. indicate — ko'rsatmoq
+351. item — buyum, narsa
+352. offer — taklif qilmoq
+353. price — narx
+354. product — mahsulot
+355. property — mulk
+356. purchase — sotib olmoq
+357. recommend — tavsiya qilmoq
+358. select — tanlamoq
+359. tool — asbob, anjom
+360. treat — munosabatda bo'lmoq
+19 Unit
+361. alive — tirik, hayot
+362. bone — suyak
+363. bother — harakat qilmoq, urinmoq
+364. captain — kapitan
+365. conclusion — yakun, nihoya
+366. doubt — shubha
+367. explore — tadqiq etmoq
+368. foreign — yot, begona, chet
+369. glad — hursand
+370. however — lekin, biroq, shunga qaramasdan
+371. injustice — adolatsizlik, nohaqlik
+372. international — xalqaro
+373. lawyer — huquqshunos, advokat
+374. mention — suhbatlashmoq; ta'kidlamoq
+375. policy — qoida, prinsip, qonun-qoida
+376. social — ijtimoiy
+377. speech — nutq
+378. staff — shtat, jamoa
+379. toward — sari, tomon
+380. wood — yog'och
+20 Unit
+381. achieve — erishmoq, qo'lga kiritmoq
+382. advise — maslahat bermoq
+383. already — allaqachon
+384. basic — oddiy, sodda, oson
+385. bit — bo'lak, parcha, burda
+386. consider — haqida o'ylamoq, o'ylab ko'rmoq
+387. destroy — vayron qilmoq, xarob qilmoq
+388. entertain — hursand qilmoq
+389. extra — qo'shimcha
+390. goal — maqsad
+391. lie — aldamoq, yolg'on gapirmoq
+392. meat — go'sht
+393. opinion — fikr, mulohaza
+394. real — real, haqiqiy
+395. reflect — aks ettirmoq
+396. regard — deb hisoblamoq
+397. serve — keltirmoq, tortmoq
+398. vegetable — sabzavot
+399. war — urush
+400. worth — arziydigan
+21 Unit
+401. appear — dek ko'rinmoq
+402. base — asos, taglik
+403. brain — miyya
+404. career — ish faoliyati
+405. clerk — do'kon yordamchisi
+406. effort — harakat, urinish
+407. enter — kirmoq
+408. excellent — juda yaxshi, a'lo
+409. hero — qahramon
+410. hurry — shoshilmoq
+411. inform — xabar bermoq
+412. later — keyinroq
+413. leave — tark etmoq, ketmoq
+414. locate — topmoq
+415. nurse — hamshira
+416. operation — operatsiya
+417. pain — og'riq
+418. refuse — rad etmoq
+419. though — ga qaramasdan, sa ham
+420. various — turli-tuman, xar-hil
+22 Unit
+421. actual — haqiqiy
+422. amaze — hayratda qoldirmoq
+423. charge — narx
+424. comfort — taskin bermoq, ovutmoq
+425. contact — aloqaga chiqmoq
+426. customer — xaridor
+427. deliver — tashimoq, eltmoq
+428. earn — pul ishlab topmoq
+429. gate — darvoza
+430. include — o'z ichiga olmoq
+431. manage — boshqarmoq, olib bormoq
+432. mystery — sir, jumboq
+433. occur — yuz bermoq, sodir bo'lmoq
+434. opposite — teskari, zid
+435. plate — likop
+436. receive — olmoq, qabul qilib olmoq
+437. reward — mukofot, sovrin
+438. set — qo'ymoq
+439. steal — o'g'irlamoq
+440. thief — o'g'ri
+23 Unit
+441. advance — oldinga yurmoq
+442. athlete — sportchi
+443. average — o'rtacha, o'rta tabaqali
+444. behavior — xulq-atvor
+445. behind — orqasida
+446. course — dars, kurs
+447. lower — pasaymoq, pasaytirmoq
+448. match — mos kelmoq, tushmoq
+449. member — a'zo
+450. mental — aqliy, faraziy
+451. passenger — yo'lovchi
+452. personality — shaxsiyat, o'zlik
+453. poem — sher, to'rtlik
+454. pole — ustun, xoda
+455. remove — olib tashlamoq
+456. safety — xavfsizlik
+457. shoot — otmoq, o'q uzmoq
+458. sound — tovush chiqazmoq
+459. swim — suzmoq, cho'milmoq
+460. web — o'rgimchak to'ri/uyasi
+24 Unit
+461. block — bo'lak
+462. cheer — qichqirmoq, ruhlantirmoq
+463. complex — murakkab, mushkul
+464. critic — tanqidchi
+465. event — tadbir, voqea
+466. exercise — mashq qilmoq
+467. fit — loyiq bo'lmoq, mos kelmoq
+468. friendship — do'stlik
+469. guide — gid, yo'lboshchi
+470. lack — yetishmovchilik, kamchilik
+471. passage — yo'lak
+472. perform — ijro etmoq
+473. pressure — bosim
+474. probable — ehtimol, bo'lishi mumkin bo'lgan
+475. public — ijtimoiy, hamma uchun
+476. strike — urmoq
+477. support — qo'llab quvvatlamoq
+478. task — topshiriq, vazifa
+479. term — termin, so'z
+480. unite — birlashmoq
+25 Unit
+481. associate — bog'lamoq
+482. environment — tabiat, atrof-muhit
+483. factory — fabrika, zavod
+484. feature — hususiyat, jihat
+485. instance — namuna, misol
+486. involve — jalb etmoq
+487. medicine — dori-darmon
+488. mix — aralashma
+489. organize — tashkillashtirmoq
+490. period — davr, zamon
+491. populate — yashamoq
+492. produce — ishlab chiqarmoq
+493. range — qator, miqdor
+494. recognize — tanimoq, bilmoq
+495. regular — muntazam
+496. sign — belgi, ishora
+497. tip — uch
+498. tradition — an'ana, udum
+499. trash — axlat, chiqindi
+500. wide — keng
+26 Unit
+501. advice — maslahat
+502. along — bo'ylab
+503. attention — diqqat, e'tibor
+504. attract — tortmoq, jalb qilmoq
+505. climb — tirmashmoq, chirmashmoq
+506. drop — tomchilamoq, tommoq
+507. final — oxirgi, so'nggi
+508. further — uzunroq, uzoqroq
+509. imply — nazarda tutmoq, ko'zda tutmoq
+510. maintain — ayni holda saqlamoq
+511. neither — hech qaysisi, hech biri
+512. otherwise — aks holda
+513. physical — jismoniy
+514. prove — isbotlamoq, dalil keltirmoq
+515. react — hodisaga munosabat bildirmoq
+516. ride — haydamoq, minmoq
+517. situated — joylshgan, o'rnashgan
+518. society — jamiyat
+519. standard — standard, me'zon
+520. suggest — taklif qilmoq, tavsiya qilmoq
+27 Unit
+521. actually — aslida, rosti
+522. bite — tishlamoq
+523. coast — sohil, qirg'oq
+524. deal — kelishuv, shartnoma
+525. desert — cho'l
+526. earthquake — zilzila
+527. effective — samarali
+528. examine — tekshirib ko'rmoq
+529. false — noto'g'ri, xato
+530. gift — sovg'a
+531. hunger — ochlik
+532. imagine — tasavvur qilmoq
+533. journey — sayohat
+534. puzzle — boshqotirma
+535. quite — juda, rosa
+536. rather — ma'qul ko'rmoq
+537. specific — aniq, muayyan
+538. tour — safar, sayohat
+539. trip — sayohat, safar
+540. value — qiymat, baho
+28 Unit
+541. band — guruh
+542. barely — arang; sal-pal
+543. boring — zeriklarli
+544. cancel — bekor qilmoq
+545. driveway — tratuar, yo'lak
+546. garbage — chiqindi, axlat
+547. instrument — asbob
+548. list — ro'yhat
+549. magic — sehr, jodu
+550. message — xabar
+551. notice — payqamoq, sezmoq
+552. own — egalik qilmoq
+553. predict — bashorat qilmoq, oldindan aytmoq
+554. professor — professor
+555. rush — yelmoq; shoshmoq
+556. schedule — jadval
+557. share — bo'lishmoq, baham ko'rmoq
+558. stage — sahna
+559. storm — bo'ron, to'fon
+560. within — ichida
+29 Unit
+561. advertise — reklama qilmoq
+562. assign — tayinlamoq, topshirmoq
+563. audience — auditoriya
+564. breakfast — nonushta
+565. competition — musobaqa
+566. cool — salqin, jindak sovuq
+567. gain — olmoq, oshirmoq
+568. importance — ahamiyat
+569. knowledge — bilim
+570. major — muhim, katta
+571. mean — baxil, ziqna
+572. prefer — ma'qul ko'rmoq
+573. president — prezident
+574. progress — siljish, o'sish
+575. respect — hurmat
+576. rich — boy, badavlat
+577. skill — mahorat, qobiliyat
+578. somehow — bir amallab
+579. strength — kuch, quvvat
+580. vote — ovoz bermoq
+30 Unit
+581. above — tepasida
+582. ahead — old tarafida
+583. amount — miqdor
+584. belief — ishonch
+585. center — markaz
+586. common — odatiy
+587. cost — narx turmoq
+588. demonstrate — ko'rsatmoq
+589. different — turlicha, o'zgacha
+590. evidence — dalil, isbot
+591. honesty — odillik, oqillik
+592. idiom — idioma
+593. independent — mustaqil
+594. inside — ichki qism
+595. master — master, usta
+596. memory — xotira; yod
+597. proper — odobdan, o'rinli
+598. scan — qarab chiqmoq
+599. section — qism, bo'lim
+600. surface — yuza, sirt

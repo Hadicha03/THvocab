@@ -1,0 +1,474 @@
+2B
+14 과
+443. 시다 — Nordon
+444. 쓰다 — Achchiq (dori kabi)
+445. 짜다 — Sho'r
+446. 담백하다 — Yengil, yog'siz va mazali (nordon/sho'r emas)
+447. 느끼하다 — Yog'li (ko'ngilga tegadigan)
+448. 시키다 — Buyurtma qilmoq
+449. 계산하다 — To'lov qilmoq
+450. 포장하다 — O'rab olmoq (olib ketish uchun)
+451. 담다 — Solmoq (idishga)
+452. 추가하다 — Qo'shmoq (qo'shimcha buyurmoq)
+453. 튀기다 — Yog'da qovurmoq
+454. 볶다 — Qovurmoq (tovada)
+455. 굽다 — Olovda pishirmoq, kabob qilmoq
+456. 끓이다 — Qaynatmoq (suyuq taomlarni)
+457. 삶다 — Qaynatib pishirmoq (tuxum, go'sht)
+458. 다듬다 — Tozalamoq (sabzavotlarni o't va poyasidan)
+459. 다지다 — Maydalab tog'ramoq
+460. 썰다 — To'g'ramoq, kesmoq
+461. 섞다 — Aralashtirmoq
+462. 나 — Men
+463. 나는 — Men (gapdagi mavzu sifatida)
+464. 내가 — Men (harakat bajaruvchisi sifatida)
+465. 내 — Mening
+466. 너 — Sen
+467. 너는 — Sen (gapdagi mavzu sifatida)
+468. 네가 — Sen (harakat bajaruvchisi sifatida)
+469. 네 — Sening
+470. 별일 — Qiladigan ish
+471. 찹쌀 — Yopishqoq guruch
+472. 고추 — Qalampir
+473. 마늘 — Sarimsoqpiyoz
+474. 닭 — Tovuq
+475. 대추 — Unab (xurmo simon meva)
+476. 냄비 — Qozoncha, kastryul
+477. 보양 음식 — Quvvat bag'ishlovchi milliy taom
+478. 양파 — Piyoz
+479. 당근 — Sabzi
+480. 배추 — Pekin karomi
+481. 기름 — Yog'
+482. 식히다 — Sovutmoq
+483. 반죽 — Xamir
+484. 접다 — Taxlamoq, buklamoq
+485. 넘다 — O'tib ketmoq, oshib tushmoq
+486. 간단하다 — Oddiy, oson
+15 과
+487. 열심히 — Tirishib, astoydil
+488. 공부하다 — O'qimoq, dars qilmoq
+489. 공부하기로 하다 — O'qishga qaror qilmoq
+490. 계획하다 — Rejalashtirmoq
+491. 목표 — Maqsad
+492. 성적 — Baho, natija
+493. 향상되다 — Yaxshilanmoq, rivojlanmoq
+494. 집중하다 — Diqqatni jamlamoq
+495. 복습하다 — Takrorlash (darsni qayta o'qish)
+496. 예습하다 — Oldindan tayyorlanib o'qish
+497. 습관 — Odat
+498. 꾸준히 — Muntazam ravishda
+499. 의지가 있다 — Qat'iyatli bo'lmoq
+500. 게으르다 — Dangasa bo'lmoq
+501. 시간을 낭비하다 — Vaqtni behuda sarflamoq
+502. 노력하다 — Harakat qilmoq, urinmoq
+503. 성공하다 — Muvaffaqiyatga erishmoq
+504. 자신감 — O'ziga bo'lgan ishonch
+505. 동기부여 — Motivatsiya
+506. 결심하다 — Qat'iy qaror qilmoq
+507. 동기 — Sabab, motiv
+508. 자극을 받다 — Turtki olmoq, ilhomlanmoq
+509. 의지를 다지다 — Irodani mustahkamlamoq
+510. 압박감 — Bosim, stress
+511. 극복하다 — Yengib o'tmoq
+512. 몰입하다 — Chuqur kirishib ketmoq
+513. 지치다 — Charchamoq, toliqmoq
+16 과
+514. 날씬하다 — Ozg'in
+515. 뚱뚱하다 — Semiz
+516. 마르다 — O'ta ozg'in
+517. 키가 크다 — Bo'yi baland
+518. 키가 작다 — Bo'yi past
+519. 잘생기다 — Kelishgan (erkaklarga)
+520. 귀엽다 — Yoqimtoy, shirin
+521. 젊다 — Yosh (yosh jihatdan)
+522. 나이가 많다 — Yoshi katta
+523. 나이가 적다 — Yoshi kichik
+524. 성실하다 — Halol, mas'uliyatli
+525. 활발하다 — Sho'x, faol
+526. 내성적이다 — Tortinchoq, Passiv
+527. 게으르다 — Dangasa
+528. 부지런하다 — Mehnatkash, tirishqoq
+529. 남성적이다 — Erkakcha xarakterli
+530. 여성적이다 — Ayolcha xarakterli
+531. 조용하다 — Bosiq, og'ir-bosiq
+532. 성격이 급하다 — Xarakteri tez (shoshqaloq)
+533. 정직하다 — To'g'riso'z, halol
+534. 다이어트를 하다 — Parhez qilmoq
+535. 성격 — Xarakter
+536. 그렇게 — Shunday qilib, u darajada
+537. 궁금하다 — Qiziqmoq, bilishga ishtiyoqmand bo'lmoq
+538. 외모 — Tashqi ko'rinish
+539. 변하다 — O'zgarmoq
+540. 칭찬하다 — Maqtamoq
+541. 원래 — Aslida, avvaldan
+542. 달라지다 — O'zgarmoq, boshqacha bo'lmoq
+17 과
+543. 습관 — Odat
+544. 좋은 습관 — Yaxshi odat
+545. 성공 — Muvaffaqiyat
+546. 성공하다 — Muvaffaqiyatga erishmoq
+547. 생활 — Hayot tarzi, turmush
+548. 규칙적이다 — Tartibli, tartibga solingan
+549. 규칙적으로 — Muntazam ravishda
+550. 노력 — Harakat, mehnat
+551. 노력하다 — Harakat qilmoq
+552. 목표 — Maqsad
+553. 목표를 세우다 — Maqsad qo'ymoq
+554. 실천하다 — Amalda qo'llamoq, bajarmoq
+555. 꾸준히 — Muntazam, uzluksiz
+556. 인내심 — Sabr-toqat
+557. 자신감 — O'ziga bo'lgan ishonch
+558. 철저하다 — Puxta, mukammal
+559. 포기하다 — Taslim bo'lmoq
+560. 집중하다 — Diqqatni jamlamoq
+561. 발전하다 — Rivojlanmoq
+562. 성장하다 — O'smoq, ulg'aymoq
+563. 유창하다 — Ravon
+564. 식습관 — Ovqatlanish odati
+565. 자기 관리 — O'zini boshqarish / O'z ustida ishlash
+566. 시간 관리 — Vaqtni boshqarish
+567. 습관을 기르다 — Odat shakllantirmoq
+568. 성공적인 삶 — Muvaffaqiyatli hayot
+18 과
+569. 진로 — Kasb yo'li, kelajak yo'nalishi
+570. 고민 — Tashvish, o'y-xayol
+571. 선택 — Tanlov
+572. 결정 — Qaror
+573. 계획 — Reja
+574. 도전하다 — O'zini sinab ko'rmoq, xatarga bormoq
+575. 포기하다 — Voz kechmoq
+576. 상담하다 — Maslahatlashmoq
+577. 진로를 고민하다 — Kasb haqida o'ylamoq
+578. 결정을 내리다 — Qaror qabul qilmoq
+579. 목표를 세우다 — Maqsad qo'ymoq
+580. 경험을 쌓다 — Tajriba orttirmoq
+581. 자신이 없다 — O'ziga ishonchi yo'q
+582. 쉽지 않다 — Oson emas
+583. 불안하다 — Xavotirli, xotirjam emas
+584. 자신 있다 — O'ziga ishonchi bor
+585. 확실하다 — Aniq, muqarrar
+586. 맞을지 모르겠다 — Mos keladimi-yo'qmi, bilmaslik
+587. 잘할 수 있을지 모르겠다 — Yaxshi eplay olamanmi-yo'qmi, bilmaslik
+588. 회사원 — Ofis xodimi
+589. 공무원 — Davlat xizmatchisi
+590. 교사 — O'qituvchi (maktab)
+591. 교수 — Professor (OTM)
+592. 의사 — Shifokor
+593. 간호사 — Hamshira
+594. 변호사 — Advokat
+595. 회계사 — Buxgalter
+596. 프로그래머 — Dasturchi
+597. 개발자 — Dastur tuzuvchi (Developer)
+598. 디자이너 — Dizayner
+599. 엔지니어 — Muhandis
+600. 요리사 — Oshpaz
+601. 승무원 — Bort kuzatuvchisi (Styuardessa)
+602. 점원 — Sotuvchi
+603. 미용사 — Sartarosh (ayollarni)
+604. 안내원 — Gid, yo'lboshchi
+605. 배우 — Aktyor
+606. 가수 — Qo'shiqchi
+607. 화가 — Rassom
+608. 작가 — Yozuvchi
+609. 경찰관 — Politsiya xodimi
+610. 소방관 — O't o'chiruvchi
+611. 농부 — Fermer, dehqon
+612. 사업가 — Tadbirkor, biznesmen
+19 과
+613. 놓치다 — Qo'ldan chiqarmoq / O'tkazib yubormoq
+614. 부딪히다 — To'qnashib ketmoq, urilib ketmoq
+615. 미끄러지다 — Sirpanib ketmoq
+616. 떨어뜨리다 — Tushirib yubormoq
+617. 잃어버리다 — Yo'qotib qo'ymoq
+618. 사고가 나다 — Avariya sodir bo'lmoq
+619. 사고를 당하다 — Avariyaga uchramoq
+620. 사고를 내다 — Avariya keltirib chiqarmoq
+621. 불이 나다 — Yong'in chiqmoq
+622. 태어나다 — Tug'ilmoq
+623. 졸업하다 — Bitirmoq (o'qishni)
+624. 취직하다 — Ishga kirmoq
+625. 사랑에 빠지다 — Sevib qolmoq
+626. 입학하다 — O'qishga kirmoq
+627. 아기를 낳다 — Farzand ko'rmoq
+628. 아기를 키우다 — Bola tarbiyalamoq / o'stirmoq
+629. 승진하다 — Lavozimi ko'tarilmoq
+630. 은퇴하다 — Nafaqaga (pensiyaga) chiqmoq
+631. 죽다 — O'lmoq, vafot etmoq
+632. 익숙하다 — Odatlanmoq, ko'nikmoq
+633. 당황하다 — Shoshib/esankirab qolmoq
+634. 눈물이 나다 — Ko'zga yosh kelmoq
+635. 입에 잘 맞다 — Ishtahaga/ta'mga mos kelmoq (yoqmoq)
+636. 정도 — Daraja, miqdor / Taxminan
+637. 긴장되다 — Hayajonlanmoq
+638. 기쁘다 — Quvonchli
+639. 들어가다 — Kirmoq
+640. 찹쌀 — Yopishqoq guruch
+641. 인삼 — Jenshen
+642. 마늘 — Sarimsoqpiyoz
+643. 보양 음식 — Quvvat beruvchi taom
+644. 간단하다 — Oddiy, oson
+645. 비슷하다 — O'xshash
+20 과
+646. 반말을 하다 — Senlab gapirmoq (norasmiy tilda)
+647. 높임말을 하다 — Sizlab gapirmoq (xushfe'llik bilan)
+648. 한 손으로 받다 — Bir qo'lda olmoq
+649. 두 손으로 드리다 — Ikki qo'llab bermoq
+650. 손을 들면서 인사하다 — Qo'l siltab salomlashmoq
+651. 고개를 숙여서 인사하다 — Bosh egib salomlashmoq
+652. 다리를 꼬고 앉다 — Oyoqni chalishtirib o'tirmoq
+653. 고개를 돌리고 마시다 — Boshni chetga burib ichmoq
+654. 이름을 부르다 — Ismi bilan chaqirmoq
+655. 자리를 양보하다 — Joy bo'shatib bermoq (yo'l bermoq)
+656. 주차 금지 — Avtomobil to'xtatish taqiqlanadi
+657. 금연 — Chekish taqiqlanadi
+658. 출입 금지 — Kirish taqiqlanadi
+659. 사진 촬영 금지 — Rasmga olish taqiqlanadi
+660. 휴대폰 사용 금지 — Telefondan foydalanish taqiqlanadi
+661. 큰 소리로 떠들다 — Baland ovozda baqirmoq/gapirmoq
+662. 쓰레기를 버리다 — Chiqindini tashlamoq
+663. 문에 기대다 — Eshikka suyanmoq
+664. 발을 올리다 — Oyoqni ko'tarib qo'ymoq
+665. 뛰다 — Yugurmoq / Sakramoq
+666. 어른 — Yosh jihatidan katta odam, kattalar
+667. 예의를 지키다 — Odob-axloq qoidalariga rioya qilmoq
+668. Ot-에 대해 — Ot haqida / to'g'risida
+669. 발을 밟다 — Oyoqni bosib olmoq
+670. 사과하다 — Kechirim soramoq
+671. 손을 잡다 — Qo'l ushlashmoq
+672. 상대방 — Suhbatdosh, qarama-qarshi taraf
+673. 손을 내밀다 — Qo'l uzatmoq
+674. 금지되다 — Taqiqlanmoq
+21 과
+675. 유학 — Chet elda o'qish
+676. 입학 허가서 — O'qishga qabul qilinganlik haqida ruxsatnoma (taklifnoma)
+677. 도움이 되다 — Yordami tegmoq, foydali bo'lmoq
+678. 익숙해지다 — O'rganib qolmoq
+679. 본격적으로 — Asosiy shaklda, chinakamiga
+680. 꼼꼼하다 — E'tiborli, sinchkov
+681. 문화 — Madaniyat
+682. 항공권 — Avia chipta
+683. 경험하다 — Tajribada sinab ko'rmoq
+684. 도전하다 — Harakat qilib me'yorini oshirmoq
+685. 성공하다 — Muvaffaqiyat qozonmoq
+686. 기회 — Imkoniyat
+687. 오리엔테이션 — Tanishuv uchrashuvi (Oriyentatsiya)
+688. 가입하다 — A'zo bo'lmoq
+689. 필수 — Majburiy, zarur
+690. 자신감 — O'ziga bo'lgan ishonch
+691. 문장 — Gap
+692. 과목 — Fan (o'quv fani)
+693. 성장하다 — O'smoq, ulg'aymoq
+694. 도움 — Yordam
+695. 준비물 — Kerakli jihozlar/narsalar
+696. 목표 — Maqsad
+697. 열정 — Ishtiyoq, g'ayrat
+698. 준비 과정 — Tayyorgarlik bosqichi
+699. 지원하다 — Ariza topshirmoq / Qo'llab-quvvatlamoq
+700. 목적 — Maqsad
+701. 환경 — Muhit, atrof-muhit
+702. 적응하다 — Moslashmoq, ko'nikmoq
+703. 교재 — Darslik, o'quv qo'llanmasi
+704. 집중하다 — Diqqatni to'plamoq
+705. 실수하다 — Xato qilmoq
+706. 기본 — Asos, poydevor (standart)
+707. 표현 — Iroda, ifoda
+708. 대화 — Muloqot, suhbat
+709. 상황 — Vaziyat
+710. 외국인 — Chet ellik
+711. 생활비 — Yashash xarajati
+712. 정보 — Ma'lumot
+713. 준비 기간 — Tayyorgarlik muddati
+714. 신청하다 — Ariza topishirmoq
+715. 설명하다 — Izohlamoq, tushuntirmoq
+716. 활동 — Faoliyat
+717. 성취감 — Yutuq hissi, erishish tuyg'usi
+22 과
+718. 출장 — Xizmat safari (Komandirovka)
+719. 일정 — Ish vaqti tartibi, kun rejasi
+720. 예약하다 — Band qilmoq (bron qilmoq)
+721. 출장비 — Xizmat safari xarajati
+722. 보고서 — Hisobot
+723. 출발하다 — Jo'namoq, yo'lga chiqmoq
+724. 도착하다 — Yetib kelmoq
+725. 교통편 — Transport vositasi/yo'nalishi
+726. 숙소 — Turar joy, mehmonxona
+727. 가져가다 — Olib ketmoq
+728. 연락하다 — Aloqaga chiqmoq
+729. 현지 — Mahalliy joy, voqea joyi
+730. 담당자 — Mas'ul xodim
+731. 발표하다 — Taqdimot qilmoq
+732. 자료 — Manba, materiallar
+733. 이동하다 — Ko'chmoq, harakatlanmoq
+734. 일정표 — Reja jadvali
+735. 점검하다 — Tekshirib ko'rmoq
+736. 참석하다 — Qatnashmoq, ishtirok etmoq
+737. 출장 준비 — Xizmat safariga tayyorgarlik
+738. 업무 — Ish vazifalari
+739. 출장지 — Xizmat safari joyi
+740. 안내문 — Bildirishnoma, yo'riqnoma
+741. 문서 — Hujjat
+742. 계약서 — Shartnoma
+743. 경비 — Xarajatlar
+23 과
+744. 건강 — Salomatlik
+745. 단백질 — Oksil (Oqsil)
+746. 지방 — Yog' (organizmdagi)
+747. 설탕 — Shakar
+748. 간식 — Yengil tamaddi (snak)
+749. 규칙적으로 — Muntazam ravishda
+750. 충분히 — Yetarlicha
+751. 수면 — Uyqu
+752. 스트레스 — Ruhiy zo'riqish (Stress)
+753. 건강 관리 — Salomatlikni parvarish qilish
+754. 예방 — Oldini olish (kasallikni)
+755. 달리다 — Yugurmoq
+756. 피하다 — Qochmoq, chetlanmoq
+757. 생활습관 — Hayot tarzi odati
+758. 체중 — Vazn, vazn og'irligi
+759. 비만 — Semizlik
+760. 혈압 — Qon bosimi
+761. 비타민 — Vitamin
+762. 칼로리 — Kaloriya
+763. 피로 — Charchoq, toliqish
+764. 자세 — Qomat, holat
+24 과
+765. 공연 — Tomosha, konsert dasturi
+766. 콘서트 — Konsert
+767. 무대 — Sahna
+768. 관객 — Tomoshabin
+769. 티켓 — Bilet
+770. 마이크 — Mikrofon
+771. 스피커 — Karnay (Kolonka)
+772. 포토카드 — Foto-kartochka
+773. 좌석 — O'rindiq, joy
+774. 공연장 — Konsert zali / tomoshagoh
+775. 방송 — Tele/radio ko'rsatuv
+776. 뉴스 — Yangiliklar
+777. 자막 — Subtitr
+778. 예능 — Ko'ngilochar ko'rsatuv
+779. 생방송 — Jonli efir
+780. 촬영하다 — Tasvirga olmoq (videoga/rasmga)
+781. 녹음하다 — Ovoz yozib olmoq
+782. 시청하다 — Tomosha qilmoq (televizor va b.)
+783. 보도하다 — Xabar bermoq (yangilikda)
+784. 진행하다 — Olib bormoq (ko'rsatuv, tadbirni)
+785. 데리다 — Yetaklab olmoq
+786. 모시다 — Olib bormoq / Hamrohlik qilmoq (hurmat shaklida)
+787. 냄새가 나다 — Hidi kelmoq
+788. 끓이다 — Qaynatmoq
+789. 불이 나다 — Yong'in chiqmoq
+790. 연기하다 — Qoldirmoq / Rol o'ynamoq
+791. 떨리다 — Titramoq, hayajonlanmoq
+792. 멋지다 — Ajoyib, ko'rkam
+793. 습기 — Namlik
+794. 장마철 — Yozgi mavsumiy yomg'irlar davri
+795. 소년 — O'spirin bola
+796. 마을 — Qishloq, mahalla
+797. 별 — Yulduz
+798. 빛나다 — Porlamoq, charqlamoq
+799. 꿈을 꾸다 — Tush ko'rmoq / Orzu qilmoq
+800. 용기를 내다 — Jasorat ko'rsatmoq
+801. 진심 — Samimiyat, chin dildan
+802. 자신감을 느끼다 — Ishonchni his qilmoq
+803. 게으러지다 — Dangasalashib ketmoq
+804. 신기하다 — Hayratlanarli, g'aroyib
+805. 설레다 — Hayajonga tushmoq
+806. 습하다 — Nam
+807. 사실 — Haqiqat, aslida
+25 과
+808. 걸리다 — Osilmoq / Vaqt ketmoq / Shamollamoq
+809. 놓이다 — Qo'yilmoq, joylashmoq
+810. 열리다 — Ochilmoq
+811. 서다 — Tik turmoq
+812. 눕다 — Yotmoq
+813. 붙다 — Yopishmoq / Imtihondan o'tmoq
+814. 달리다 — Yugurmoq / Osilib turmoq
+815. 앉다 — O'tirmoq
+816. 닫히다 — Yopilmoq
+817. 쓰이다 — Yozilmoq / Ishlatilmoq
+818. 하얀색 — Oq rang
+819. 까만색 — Qora rang
+820. 회색 — Kulrang
+821. 빨간색 — Qizil rang
+822. 파란색 — Ko'k (ko'm-ko'k) rang
+823. 연두색 — Och yashil rang
+824. 녹색 — Yashil rang
+825. 갈색 — Jigar rang
+826. 보라색 — Siyohrang
+827. 분홍색 — Pushti rang
+828. 분실물 센터 — Yo'qolgan buyumlar idorasi
+829. 인기가 많다 — Mashhurligi yuqori (mashhur)
+830. 도둑이 들다 — O'g'ri tushmoq
+831. 엉망이다 — Ost-ust bo'lib ketgan, rasvo holatda
+832. 부드럽다 — Yumshoq, nafis
+833. 탈의실 — Kiyim almashtirish xonasi
+834. 바닥에 떨어지다 — Polga (yerga) tushib ketmoq
+835. 서랍 — G'aldon (tortma)
+836. 신고하다 — Xabar bermoq (politsiyaga va b.)
+837. 눈에 띄다 — Ko'zga tashlanmoq
+838. 최대한 빨리 — Imkon qadar tezroq
+26 과
+839. 후회가 되다 — Afsusda bo'lmoq
+840. 아쉽다 — Attang deb qolmoq, afsuslanarli
+841. 그립다 — Sog'inmoq
+842. 기억에 남다 — Xotirada saqlanib qolmoq
+843. 정이 들다 — O'rganib qolmoq, mehr qo'ymoq
+844. 장마가 시작되다 — Mavsumiy yomg'irlar boshlanmoq
+845. 나뭇잎이 떨어지다 — Darak barglari to'qilmoq
+846. 꽃이 피다 — Gul ochilmoq
+847. 바람이 불다 — Shamol esmoq
+848. 얼음이 얼다 — Muz muzlamoq
+849. 노력하다 — Harakat qilmoq
+850. 꿈을 꾸다 — Orzu qilmoq
+851. 꿈을 이루다 — Orzuni amalga oshirmoq
+852. 합격하다 — Imtihondan o'tmoq
+853. 떨어지다 — Yiqilmoq / Tushib ketmoq
+854. 습도가 높다 — Namlik darajasi yuqori
+855. 쌀쌀하다 — Salqin, sal-pal sovuq
+856. 건조하다 — Quruq (havo)
+857. 기온이 떨어지다 — Havo harorati tushib ketmoq
+858. 기온이 올라가다 — Havo harorati ko'tarilmoq
+859. 방금 — Hozirgina
+860. 야경 — Tungi manzara
+861. 물들다 — Rang olmoq, bo'yalmoq (kuzgi barglar kabi)
+862. 해운대 — Haeundae (Pusandagi mashhur plyaj/hudud)
+27 과
+863. 설날 — Yangi yili
+864. 추석 — Hosil bayrami
+865. 떡국 — Guruch poyasidan sho'rva
+866. 송편 — Chuseokda pishiriladigan guruchli shirinlik
+867. 한과 — Koreys an'anaviy shirinliklari
+868. 식혜 — Guruchdan tayyorlanadigan shirin ichimlik
+869. 빈대떡 — Moshdan tayyorlanadigan quymoq
+870. 차례를 지내다 — Ajdodlar uchun marosim o'tkazmoq
+871. 성묘하다 — Ajdodlar qabrini ziyorat qilmoq
+872. 세배하다 — Kattalarga yangi yil ta'zimi qilish
+873. 세뱃돈을 받다 — Yangi yil ta'zimi uchun pul mukofoti olmoq
+874. 윷놀이를 하다 — Yutnori (an'anaviy yog'och o'yini) o'ynamoq
+875. 한복을 입다 — Hanbok kiymoq
+876. 소원을 빌다 — Niyat/tilak qilmoq
+877. 고향에 돌아가다 — Tug'ilib o'sgan yurtiga qaytmoq
+878. 음식을 차리다 — Dasturxon tuzamoq
+879. 곡식 추수하다 — G'alla/hosilni yig'ib olmoq
+880. 거의 — Deyarli
+881. 책을 꺼내다 — Kitobni (sug'urib) olmoq
+882. 명절 — Milliy bayram
+883. 농사를 짓다 — Dehqonchilik qilmoq
+884. 조상 — Ajdodlar
+885. 반달 — Yarim oy
+886. 모양 — Shakl, ko'rinish
+887. 참깨 — Kunjut
+888. 콩 — Loviya / Soyali noxat
+889. 팥 — Qizil loviya
+890. 강강술래 — An'anaviy ayollar doira raqsi
+891. 친척 — Qarindoshlar
+892. 소중하다 — Qadrli, qimmatli
+893. 기회 — Imkoniyat, fursat
+894. 조심스럽다 — Ehtiyotkor
+895. 장르 — Janr
+896. 악기 — Musiqa cholg'u asbobi
+897. 연주되다 — Chalinmoq
+898. 타악기 — Zarbli musiqa cholg'ulari
+899. 사물놀이 — 4 xil zarbli asbobdan iborat an'anaviy musiqiy ijro
+900. 휴식을 취하다 — Hordiq chiqarmoq, dam olmoq
+901. 마음이 설레다 — Qalbi hayajonga tolmoq

@@ -1,0 +1,1310 @@
+/* global VOCAB */
+(() => {
+  const CHO = [..."ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"];
+  const JUNG = [..."ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ"];
+  const JONG = ["", ..."ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ"];
+  const VOWEL_COMBOS = { ㅗㅏ: "ㅘ", ㅗㅐ: "ㅙ", ㅗㅣ: "ㅚ", ㅜㅓ: "ㅝ", ㅜㅔ: "ㅞ", ㅜㅣ: "ㅟ", ㅡㅣ: "ㅢ" };
+  const JONG_COMBOS = { ㄱㅅ: "ㄳ", ㄴㅈ: "ㄵ", ㄴㅎ: "ㄶ", ㄹㄱ: "ㄺ", ㄹㅁ: "ㄻ", ㄹㅂ: "ㄼ", ㄹㅅ: "ㄽ", ㄹㅌ: "ㄾ", ㄹㅍ: "ㄿ", ㄹㅎ: "ㅀ", ㅂㅅ: "ㅄ" };
+  const JONG_SPLIT = Object.fromEntries(Object.entries(JONG_COMBOS).map(([k, v]) => [v, [k[0], k[1]]]));
+  const VOWEL_SPLIT = Object.fromEntries(Object.entries(VOWEL_COMBOS).map(([k, v]) => [v, k[0]]));
+
+  const MODES = [
+    { id: "flash", group: "Yodlash", title: "Flashkard", desc: "So'zni ko'ring, vaqt tugasa ma'nosi ochiladi. O'zingiz baholaysiz." },
+    { id: "listen", group: "Yodlash", title: "Eshitib yodlash", desc: "Koreyscha talaffuz eshitiladi, keyin tarjima ochiladi." },
+    { id: "auto", group: "Yodlash", title: "Avto-yodlash", desc: "So'zlar navbat bilan o'qib beriladi va ma'nosi avtomatik ochiladi." },
+    { id: "write-learn", group: "Yodlash", title: "Yozib yodlash", desc: "Ma'noni ko'rib koreyscha yozasiz. Javob darhol ko'rsatiladi." },
+    { id: "match", group: "Yodlash", title: "Juftlikni topish", desc: "Koreyscha so'z va o'zbekcha ma'noni juftlang." },
+    { id: "list", group: "Yodlash", title: "Ro'yxat", desc: "Bo'limdagi hamma so'z. Yashirish, ochish va eshitish." },
+    { id: "quiz", group: "Tekshirish", title: "4 ta variant", desc: "To'g'ri tarjimani tanlang." },
+    { id: "scramble", group: "Tekshirish", title: "Bo'g'inlardan tuzish", desc: "Aralash bo'g'inlardan koreyscha so'zni yig'ing." },
+    { id: "type", group: "Tekshirish", title: "Yozma javob", desc: "Javobni o'zingiz yozasiz." },
+    { id: "tf", group: "Tekshirish", title: "To'g'ri yoki xato", desc: "Juftlik to'g'rimi — shuni ayting." },
+    { id: "listen-quiz", group: "Tekshirish", title: "Eshitib tanlash", desc: "Talaffuzni eshitib, ma'nosini toping." },
+    { id: "speed", group: "Tekshirish", title: "Tezlik testi", desc: "Qisqa vaqt ichida 4 ta variantdan toping." },
+  ];
+
+  const app = document.getElementById("app");
+  const storeKey = "korean-flash-v1";
+
+  const state = {
+    screen: "home",
+    theme: "light",
+    bookId: "1A",
+    lessons: [],
+    mix: false,
+    mode: "flash",
+    dir: "ko-uz",
+    timer: 20,
+    limit: 0,
+    queue: [],
+    index: 0,
+    flipped: false,
+    autoPaused: false,
+    options: [],
+    scrambleTiles: [],
+    scramblePicked: [],
+    scrambleTarget: "",
+    tfOk: true,
+    tfUz: "",
+    picked: null,
+    typed: "",
+    feedback: null,
+    locked: false,
+    correct: 0,
+    wrongs: [],
+    cardToken: 0,
+    matchPool: [],
+    matchBatch: 0,
+    matchTotalBatches: 1,
+    matchDoneTotal: 0,
+    matchMistakes: 0,
+    matchLeft: [],
+    matchRight: [],
+    matchSel: null,
+    matchLeftDone: {},
+    matchRightDone: {},
+    listQuery: "",
+    revealed: {},
+    pool: null,
+    poolLabel: "",
+  };
+
+  function loadStore() {
+    try { return JSON.parse(localStorage.getItem(storeKey)) || {}; }
+    catch { return {}; }
+  }
+  function saveStore(data) { localStorage.setItem(storeKey, JSON.stringify(data)); }
+  function store() {
+    const s = loadStore();
+    s.words ||= {};
+    s.theme ||= "light";
+    s.sessions ||= [];
+    s.today ||= { day: today(), n: 0 };
+    if (s.today.day !== today()) s.today = { day: today(), n: 0 };
+    return s;
+  }
+  function today() {
+    const d = new Date();
+    return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+  }
+
+  function wordsOf(bookId, lessons) {
+    return VOCAB.words.filter((w) => w.book === bookId && (!lessons || lessons.length === 0 || lessons.includes(w.lesson)));
+  }
+  function bookMeta(id) { return VOCAB.books.find((b) => b.id === id); }
+  function lessonTitle(n) { return n === 0 ? "Kirish so'zlari" : `${n}-dars`; }
+  function lessonsIn(bookId) {
+    const set = new Set(wordsOf(bookId).map((w) => w.lesson));
+    return [...set].sort((a, b) => a - b);
+  }
+
+  function shuffle(arr) {
+    const a = [...arr];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+  function norm(s) {
+    return String(s || "")
+      .toLowerCase()
+      .replace(/[‘’ʻʼ`´]/g, "'")
+      .replace(/[^a-z0-9가-힣'\s]/gi, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+  function fold(s) {
+    return norm(s).replace(/'/g, "");
+  }
+  function normKo(s) {
+    return String(s || "")
+      .toLowerCase()
+      .replace(/\s+/g, "")
+      .replace(/[?.!,'"\-–—]/g, "");
+  }
+  function primaryKo(ko) {
+    const clean = String(ko || "").replace(/\([^)]*\)/g, " ").replace(/Ot-/gi, "").trim();
+    const first = clean.split("/")[0].trim();
+    return first || String(ko || "").trim();
+  }
+  function koAlts(ko) {
+    const alts = new Set();
+    const raw = String(ko || "").trim();
+    const add = (v) => {
+      const n = normKo(v);
+      if (n) alts.add(n);
+    };
+    add(raw);
+    const noParen = raw.replace(/\([^)]*\)/g, " ");
+    add(noParen);
+    add(raw.replace(/[()]/g, ""));
+    noParen.split("/").forEach((part) => {
+      add(part);
+      add(part.replace(/^Ot-/i, ""));
+    });
+    if (raw.includes("Ot-")) add(raw.replace(/Ot-/gi, ""));
+    return [...alts];
+  }
+  function stripInf(s) {
+    return fold(s).replace(/\b(bolmoq|qilmoq|bormoq|kelmoq)\b/g, " ").replace(/\s+/g, " ").trim();
+  }
+  function uzAlts(uz) {
+    const chunks = String(uz).split(/\s*\/\s*/);
+    const alts = new Set();
+    const add = (value) => {
+      const folded = fold(value);
+      if (folded) alts.add(folded);
+    };
+    chunks.forEach((chunk) => {
+      add(chunk);
+      add(chunk.replace(/\([^)]*\)/g, " "));
+      const parens = [...chunk.matchAll(/\(([^)]*)\)/g)].map((m) => m[1]);
+      parens.forEach((p) => {
+        if (!/[가-힣]/.test(p)) add(p);
+      });
+      chunk.split(",").forEach((piece) => {
+        const clean = piece.replace(/\([^)]*\)/g, " ");
+        if (fold(clean).length >= 3) add(clean);
+      });
+    });
+    [...alts].forEach((a) => {
+      const stemmed = stripInf(a);
+      if (stemmed.length >= 2) alts.add(stemmed);
+    });
+    return [...alts].filter(Boolean);
+  }
+  function answersMatch(user, expected, kind) {
+    if (kind === "ko") {
+      const u = normKo(user);
+      if (!u) return false;
+      return koAlts(expected).some((a) => a === u);
+    }
+    const u = fold(user);
+    const stemmed = stripInf(user);
+    if (!u) return false;
+    return uzAlts(expected).some((a) => a === u || a === stemmed);
+  }
+
+  function wordStat(id) {
+    const s = store();
+    return s.words[id] || { correct: 0, wrong: 0, known: false };
+  }
+  function bump(word, ok, knownFlag) {
+    const s = store();
+    const cur = s.words[word.id] || { correct: 0, wrong: 0, known: false };
+    if (ok === true) cur.correct += 1;
+    if (ok === false) cur.wrong += 1;
+    if (knownFlag === true) cur.known = true;
+    if (knownFlag === false) cur.known = false;
+    s.words[word.id] = cur;
+    s.today.n += 1;
+    saveStore(s);
+  }
+
+  function speakableKo(text) {
+    return String(text || "")
+      .replace(/\([^)]*\)/g, " ")
+      .replace(/Ot-/gi, "")
+      .replace(/\s*\/\s*/g, ", ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+  function speak(text) {
+    if (!window.speechSynthesis) return;
+    const clean = speakableKo(text);
+    if (!clean) return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(clean);
+    u.lang = "ko-KR";
+    u.rate = 0.92;
+    window.speechSynthesis.speak(u);
+  }
+  function blip(ok) {
+    try {
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const o = ctx.createOscillator();
+      const g = ctx.createGain();
+      o.type = "sine";
+      o.frequency.value = ok ? 680 : 196;
+      g.gain.value = 0.04;
+      o.connect(g); g.connect(ctx.destination);
+      o.start();
+      o.stop(ctx.currentTime + 0.12);
+      setTimeout(() => ctx.close(), 300);
+    } catch { /* audio ixtiyoriy */ }
+  }
+
+  let timerHandle = null;
+  let autoSubTimeout = null;
+  function stopTimer() {
+    if (timerHandle) cancelAnimationFrame(timerHandle);
+    timerHandle = null;
+    if (autoSubTimeout) clearTimeout(autoSubTimeout);
+    autoSubTimeout = null;
+  }
+  function startTimer(seconds, onEnd) {
+    stopTimer();
+    const token = state.cardToken;
+    const bar = () => document.querySelector("[data-timer]");
+    const badge = () => document.querySelector("[data-timer-sec]");
+    if (!seconds) {
+      const el = bar();
+      if (el) el.style.transform = "scaleX(0)";
+      const b = badge();
+      if (b) b.textContent = "∞";
+      return;
+    }
+    const end = performance.now() + seconds * 1000;
+    const tick = (now) => {
+      if (token !== state.cardToken) return;
+      const left = Math.max(0, end - now);
+      const el = bar();
+      if (el) el.style.transform = `scaleX(${left / (seconds * 1000)})`;
+      const b = badge();
+      if (b) b.textContent = `${Math.ceil(left / 1000)}s`;
+      if (left <= 0) onEnd();
+      else timerHandle = requestAnimationFrame(tick);
+    };
+    timerHandle = requestAnimationFrame(tick);
+  }
+
+  class IME {
+    constructor() { this.out = ""; this.cur = null; }
+    text() { return this.out + this.curStr(); }
+    curStr() {
+      const c = this.cur;
+      if (!c) return "";
+      if (c.cho && c.jung && CHO.includes(c.cho) && JUNG.includes(c.jung)) {
+        const ti = JONG.indexOf(c.jong || "");
+        if (ti >= 0) {
+          return String.fromCharCode(0xac00 + CHO.indexOf(c.cho) * 588 + JUNG.indexOf(c.jung) * 28 + ti);
+        }
+      }
+      return `${c.cho || ""}${c.jung || ""}${c.jong || ""}`;
+    }
+    commit() {
+      if (this.cur) { this.out += this.curStr(); this.cur = null; }
+    }
+    push(ch) {
+      if (ch === " ") { this.commit(); this.out += " "; return; }
+      const vowel = JUNG.includes(ch);
+      if (!this.cur) {
+        this.cur = vowel ? { cho: "", jung: ch, jong: "" } : { cho: ch, jung: "", jong: "" };
+        return;
+      }
+      const c = this.cur;
+      if (vowel) {
+        if (c.cho && !c.jung) { c.jung = ch; return; }
+        if (c.jung && !c.jong && VOWEL_COMBOS[c.jung + ch]) { c.jung = VOWEL_COMBOS[c.jung + ch]; return; }
+        if (c.jong) {
+          let move = c.jong;
+          let stay = "";
+          if (JONG_SPLIT[c.jong]) { stay = JONG_SPLIT[c.jong][0]; move = JONG_SPLIT[c.jong][1]; }
+          c.jong = stay;
+          this.out += this.curStr();
+          this.cur = { cho: move, jung: ch, jong: "" };
+          return;
+        }
+        this.commit();
+        this.cur = { cho: "", jung: ch, jong: "" };
+        return;
+      }
+      if (c.cho && !c.jung) { this.commit(); this.cur = { cho: ch, jung: "", jong: "" }; return; }
+      if (c.jung && !c.jong && JONG.includes(ch)) { c.jong = ch; return; }
+      if (c.jong && JONG_COMBOS[c.jong + ch]) { c.jong = JONG_COMBOS[c.jong + ch]; return; }
+      this.commit();
+      this.cur = { cho: ch, jung: "", jong: "" };
+    }
+    back() {
+      const c = this.cur;
+      if (c) {
+        if (c.jong) { c.jong = JONG_SPLIT[c.jong] ? JONG_SPLIT[c.jong][0] : ""; return; }
+        if (c.jung) { c.jung = VOWEL_SPLIT[c.jung] || ""; if (!c.jung && !c.cho) this.cur = null; return; }
+        this.cur = null;
+        return;
+      }
+      if (!this.out) return;
+      const chars = [...this.out];
+      const last = chars.pop();
+      this.out = chars.join("");
+      const code = last.codePointAt(0);
+      if (code >= 0xac00 && code <= 0xd7a3) {
+        const s = code - 0xac00;
+        this.cur = { cho: CHO[Math.floor(s / 588)], jung: JUNG[Math.floor((s % 588) / 28)], jong: JONG[s % 28] };
+        this.back();
+      }
+    }
+  }
+  const ime = new IME();
+
+  function currentWord() { return state.queue[state.index]; }
+  function cardDir(word) {
+    if (state.mode === "listen" || state.mode === "listen-quiz" || state.mode === "auto") return "ko-uz";
+    if (state.mode === "write-learn" || state.mode === "scramble") return "uz-ko";
+    if (state.dir === "mix") return word._dir || "ko-uz";
+    return state.dir;
+  }
+  function promptOf(word) {
+    const d = cardDir(word);
+    return d === "ko-uz" ? word.ko : word.uz;
+  }
+  function answerOf(word) {
+    const d = cardDir(word);
+    return d === "ko-uz" ? word.uz : word.ko;
+  }
+  function answerKind(word) { return cardDir(word) === "ko-uz" ? "uz" : "ko"; }
+
+  function distractorPool(word) {
+    const seen = new Set([word.id]);
+    const out = [];
+    for (const src of [state.queue, wordsOf(state.bookId), VOCAB.words]) {
+      for (const w of shuffle(src)) {
+        if (!seen.has(w.id)) {
+          seen.add(w.id);
+          out.push(w);
+        }
+      }
+    }
+    return out;
+  }
+
+  function makeOptions(word) {
+    const kind = answerKind(word);
+    const correct = answerOf(word);
+    const distractors = [];
+    for (const w of distractorPool(word)) {
+      const val = kind === "uz" ? w.uz : w.ko;
+      if (norm(val) === norm(correct) || normKo(val) === normKo(correct)) continue;
+      if (distractors.some((d) => norm(d) === norm(val))) continue;
+      distractors.push(val);
+      if (distractors.length === 3) break;
+    }
+    return shuffle([correct, ...distractors]);
+  }
+
+  function makeScramble(word) {
+    const target = primaryKo(word.ko).replace(/\s+/g, "");
+    const chars = [...target];
+    state.scrambleTarget = target;
+    state.scramblePicked = [];
+    const extras = [];
+    const extraCount = chars.length <= 2 ? 2 : chars.length <= 4 ? 1 : 0;
+    if (extraCount > 0) {
+      const poolChars = [];
+      for (const w of distractorPool(word).slice(0, 12)) {
+        for (const ch of primaryKo(w.ko).replace(/\s+/g, "")) {
+          if (/[가-힣]/.test(ch) && !chars.includes(ch)) poolChars.push(ch);
+        }
+      }
+      for (const ch of shuffle(poolChars)) {
+        if (!extras.includes(ch)) extras.push(ch);
+        if (extras.length >= extraCount) break;
+      }
+    }
+    const combined = shuffle([...chars, ...extras]).map((ch, idx) => ({ id: idx, ch }));
+    state.scrambleTiles = combined;
+  }
+
+  function prepareCard() {
+    const word = currentWord();
+    if (!word) return;
+    state.flipped = false;
+    state.picked = null;
+    state.typed = "";
+    state.feedback = null;
+    state.locked = false;
+    state.cardToken += 1;
+    ime.out = "";
+    ime.cur = null;
+    if (state.dir === "mix") word._dir = Math.random() < 0.5 ? "ko-uz" : "uz-ko";
+    if (state.mode === "tf") {
+      const useWrong = Math.random() < 0.5;
+      if (useWrong) {
+        const other = distractorPool(word).find((w) => norm(w.uz) !== norm(word.uz));
+        state.tfOk = !other;
+        state.tfUz = other ? other.uz : word.uz;
+      } else {
+        state.tfOk = true;
+        state.tfUz = word.uz;
+      }
+    }
+    if (state.mode === "quiz" || state.mode === "speed" || state.mode === "listen-quiz") {
+      state.options = makeOptions(word);
+    }
+    if (state.mode === "scramble") {
+      makeScramble(word);
+    }
+  }
+
+  function loadMatchBatch(batchIdx) {
+    const start = batchIdx * 6;
+    const slice = state.matchPool.slice(start, start + 6);
+    state.matchBatch = batchIdx;
+    state.queue = slice;
+    state.matchLeft = shuffle(slice.map((w) => w.id));
+    state.matchRight = shuffle(slice.map((w) => w.id));
+    state.matchSel = null;
+    state.matchLeftDone = {};
+    state.matchRightDone = {};
+  }
+
+  function begin(queue) {
+    stopTimer();
+    let list = shuffle(queue);
+    if (state.mode !== "list" && state.limit > 0 && list.length > state.limit) {
+      list = list.slice(0, state.limit);
+    }
+    state.queue = list;
+    state.index = 0;
+    state.correct = 0;
+    state.wrongs = [];
+    state.autoPaused = false;
+    state.screen = "play";
+    if (state.mode === "match") {
+      state.matchPool = list;
+      state.matchTotalBatches = Math.max(1, Math.ceil(list.length / 6));
+      state.matchDoneTotal = 0;
+      state.matchMistakes = 0;
+      loadMatchBatch(0);
+      render();
+      return;
+    }
+    if (state.mode === "list") {
+      state.queue = queue.slice().sort((a, b) => a.lesson - b.lesson || a.num - b.num);
+      state.revealed = {};
+      state.listQuery = "";
+      render();
+      return;
+    }
+    prepareCard();
+    render();
+    armTimer();
+    const w = currentWord();
+    if (w && (state.mode === "listen" || state.mode === "listen-quiz" || state.mode === "auto")) {
+      speak(w.ko);
+    }
+  }
+
+  function armTimer() {
+    if (state.mode === "auto") {
+      if (state.autoPaused) return;
+      const totalSec = state.timer || 10;
+      const revealSec = Math.max(2, Math.round(totalSec * 0.55));
+      const token = state.cardToken;
+      if (!state.flipped) {
+        startTimer(revealSec, () => {
+          if (token !== state.cardToken || state.autoPaused) return;
+          state.flipped = true;
+          render();
+          armTimer();
+        });
+      } else {
+        const restSec = Math.max(2, totalSec - revealSec);
+        startTimer(restSec, () => {
+          if (token !== state.cardToken || state.autoPaused) return;
+          const w = currentWord();
+          if (w) bump(w, true, true);
+          state.correct += 1;
+          goNext();
+        });
+      }
+      return;
+    }
+    const seconds = state.mode === "speed" ? (state.timer || 10) : state.timer;
+    const timed = ["flash", "listen", "quiz", "type", "tf", "listen-quiz", "speed", "write-learn", "scramble"].includes(state.mode);
+    if (!timed) return;
+    startTimer(seconds, () => {
+      if (state.locked) return;
+      if (state.mode === "flash" || state.mode === "listen") {
+        state.flipped = true;
+        render();
+        return;
+      }
+      if (state.mode === "write-learn") {
+        const word = currentWord();
+        if (!word) return;
+        state.locked = true;
+        state.feedback = { ok: false, given: state.typed || "", expected: word.ko };
+        state.wrongs.push({ id: word.id, ko: word.ko, uz: word.uz, given: state.typed || "" });
+        bump(word, false);
+        blip(false);
+        render();
+        return;
+      }
+      grade(false, state.typed || "");
+    });
+  }
+
+  function grade(ok, given) {
+    if (state.locked) return;
+    const word = currentWord();
+    if (!word) return;
+    state.locked = true;
+    stopTimer();
+    if (ok) state.correct += 1;
+    else state.wrongs.push({ id: word.id, ko: word.ko, uz: word.uz, given });
+    bump(word, ok);
+    state.feedback = { ok, given, expected: answerOf(word) };
+    blip(ok);
+    render();
+    const wait = ok ? 700 : 1400;
+    const token = state.cardToken;
+    setTimeout(() => {
+      if (token !== state.cardToken) return;
+      goNext();
+    }, wait);
+  }
+
+  function goNext() {
+    if (state.index + 1 >= state.queue.length) {
+      finish();
+      return;
+    }
+    state.index += 1;
+    prepareCard();
+    render();
+    armTimer();
+    const w = currentWord();
+    if (w && (state.mode === "listen" || state.mode === "listen-quiz" || state.mode === "auto")) {
+      speak(w.ko);
+    }
+  }
+
+  function finish() {
+    stopTimer();
+    if (state.mode !== "list" && state.mode !== "auto") {
+      const s = store();
+      s.sessions.unshift({
+        at: Date.now(),
+        book: state.bookId,
+        label: scopeLabel(),
+        mode: state.mode,
+        correct: state.correct,
+        total: countedTotal(),
+      });
+      s.sessions = s.sessions.slice(0, 8);
+      saveStore(s);
+    }
+    state.screen = "result";
+    render();
+  }
+
+  function countedTotal() {
+    if (state.mode === "match") return state.matchPool.length;
+    return state.queue.length;
+  }
+
+  function scopeLabel() {
+    if (state.pool && state.poolLabel) return state.poolLabel;
+    if (!state.lessons.length) return "Butun kitob";
+    if (state.lessons.length === 1) return lessonTitle(state.lessons[0]);
+    return state.lessons.map(lessonTitle).join(" + ");
+  }
+
+  function knownCount(list) {
+    return list.filter((w) => wordStat(w.id).known).length;
+  }
+
+  function render() {
+    document.documentElement.dataset.theme = state.theme;
+    const views = { home: viewHome, book: viewBook, setup: viewSetup, play: viewPlay, result: viewResult };
+    app.innerHTML = views[state.screen]();
+    const input = app.querySelector("[data-type]");
+    if (input) {
+      input.focus();
+      const v = input.value;
+      input.setSelectionRange(v.length, v.length);
+    }
+  }
+
+  function shell(body, title, backAct) {
+    return `
+      <div class="shell">
+        <header class="topbar">
+          ${backAct ? `<button class="back-btn" data-act="${backAct}">← Orqaga</button>` : ""}
+          <div class="brand">
+            <b>${esc(title)}</b>
+            <span>Koreyscha so'zlar · flashkarta</span>
+          </div>
+          <div class="spacer"></div>
+          <button class="icon-btn" data-act="theme">${state.theme === "dark" ? "Kun" : "Tun"}</button>
+        </header>
+        ${body}
+      </div>`;
+  }
+
+  function viewHome() {
+    const s = store();
+    const known = VOCAB.words.filter((w) => s.words[w.id]?.known).length;
+    const books = VOCAB.books.map((b, idx) => {
+      const list = wordsOf(b.id);
+      const k = knownCount(list);
+      const lessonsCount = lessonsIn(b.id).length;
+      const cls = idx % 2 === 1 ? "b2" : "";
+      return `
+        <button class="book ${cls} ${b.empty ? "disabled" : ""}" data-act="open-book" data-id="${b.id}">
+          <div class="mark">${esc(b.title)}</div>
+          <strong>${esc(b.title)} kitob</strong>
+          <em>${b.empty ? "PDF hali yo'q" : `${list.length} so'z · ${lessonsCount} bo'lim`}</em>
+          <span class="muted">${b.empty ? esc(b.subtitle) : `${k} tasi yodlangan · ${esc(b.subtitle)}`}</span>
+        </button>`;
+    }).join("");
+    const last = (s.sessions || []).slice(0, 4).map((ses) => {
+      const mode = MODES.find((m) => m.id === ses.mode);
+      const pct = ses.total ? Math.round((ses.correct / ses.total) * 100) : 0;
+      return `<div class="miss"><b>${esc(ses.book)} · ${esc(ses.label)}</b><div class="muted">${esc(mode ? mode.title : ses.mode)} · ${ses.correct}/${ses.total} · ${pct}%</div></div>`;
+    }).join("") || `<p class="muted">Hali mashq yo'q. Kitobni tanlang.</p>`;
+    return shell(`
+      <section class="hero">
+        <div class="panel">
+          <h1>So'z yodlang, keyin o'zingizni tekshiring.</h1>
+          <p class="lead">1A, 1B, 2A va 2B lug'atlari darsma-dars, ikkita dars aralash yoki butun kitob bo'yicha. Vaqt: 10, 20 yoki 30 soniya.</p>
+        </div>
+        <div class="panel">
+          <div class="stats">
+            <div class="stat"><b>${known}</b><span>yodlangan so'z</span></div>
+            <div class="stat"><b>${VOCAB.words.length}</b><span>jami so'z</span></div>
+            <div class="stat"><b>${s.today.n}</b><span>bugun ko'rilgan</span></div>
+            <div class="stat"><b>${Object.values(s.words).filter((w) => w.wrong > w.correct).length}</b><span>qiyin so'z</span></div>
+          </div>
+        </div>
+      </section>
+      <div class="section-title"><h2>Kitoblar</h2></div>
+      <div class="grid-books">${books}</div>
+      <div class="section-title"><h2>So'nggi natijalar</h2><button class="ghost" data-act="reset">Natijalarni tozalash</button></div>
+      <div class="panel">${last}</div>
+    `, "Koreys lug'at");
+  }
+
+  function viewBook() {
+    const meta = bookMeta(state.bookId);
+    if (meta.empty) {
+      return shell(`<div class="panel empty"><h2>${esc(meta.title)} lug'ati hali kiritilmagan</h2><p>PDF ni yuborganingizda shu yerga darslar qo'shiladi.</p></div>`, meta.title, "home");
+    }
+    const all = wordsOf(state.bookId);
+    const cards = lessonsIn(state.bookId).map((n) => {
+      const list = all.filter((w) => w.lesson === n);
+      const k = knownCount(list);
+      const pct = Math.round((k / list.length) * 100);
+      const sel = state.lessons.includes(n);
+      if (state.mix) {
+        return `
+          <button class="lesson ${sel ? "selected" : ""}" data-act="toggle-lesson" data-n="${n}">
+            <div class="row"><strong>${esc(lessonTitle(n))}</strong><span class="check">${sel ? "✓" : ""}</span></div>
+            <span class="muted">${list.length} so'z · ${k} yodlangan</span>
+            <div class="bar"><i style="width:${pct}%"></i></div>
+          </button>`;
+      }
+      return `
+        <button class="lesson" data-act="open-lesson" data-n="${n}">
+          <div class="row"><strong>${esc(lessonTitle(n))}</strong><span class="muted">${pct}%</span></div>
+          <span class="muted">${list.length} ta so'z · ${k} tasi yodlangan</span>
+          <div class="bar"><i style="width:${pct}%"></i></div>
+        </button>`;
+    }).join("");
+    const weak = all.filter((w) => { const st = wordStat(w.id); return st.wrong > 0 && !st.known; }).length;
+    return shell(`
+      <div class="panel">
+        <strong>${esc(meta.title)} · ${all.length} so'z · ${lessonsIn(state.bookId).length} bo'lim</strong>
+        <p class="muted" style="margin:6px 0 0">${esc(meta.subtitle)}. Bitta darsni bosing, 2 ta darsni aralashtiring yoki butun kitobni oching.</p>
+      </div>
+      <div class="actions">
+        <button class="chip ${state.mix ? "on" : ""}" data-act="mix-mode">${state.mix ? "Tanlash yoqilgan" : "2 ta darsni aralashtirish"}</button>
+        <button class="chip" data-act="whole">Butun ${esc(meta.title)} aralash</button>
+        <button class="chip" data-act="weak" ${weak ? "" : "disabled"}>Qiyin so'zlar (${weak})</button>
+      </div>
+      <div class="grid-lessons">${cards}</div>
+      ${state.mix ? `<div class="sticky-actions"><button class="primary" data-act="mix-go" ${state.lessons.length === 2 ? "" : "disabled"}>${state.lessons.length === 2 ? "Shu 2 ta dars" : "Aynan 2 ta darsni belgilang"}</button></div>` : ""}
+    `, `${meta.title} darslari`, "home");
+  }
+
+  function viewSetup() {
+    const meta = bookMeta(state.bookId);
+    const list = state.pool ? state.pool : wordsOf(state.bookId, state.lessons.length ? state.lessons : null);
+    const modes = MODES.map((m, i) => {
+      const head = i === 0 || MODES[i - 1].group !== m.group ? `<div class="group-label">${m.group}</div>` : "";
+      return `${head}<button class="mode ${state.mode === m.id ? "on" : ""}" data-act="mode" data-id="${m.id}"><b>${esc(m.title)}</b><small>${esc(m.desc)}</small></button>`;
+    }).join("");
+    const showDir = !["listen", "listen-quiz", "auto", "write-learn", "scramble", "match", "list"].includes(state.mode);
+    const showTimer = state.mode !== "list" && state.mode !== "match";
+    const showLimit = state.mode !== "list" && list.length > 15;
+    const activeCount = showLimit && state.limit > 0 ? Math.min(state.limit, list.length) : list.length;
+    return shell(`
+      <div class="panel">
+        <strong>${esc(meta.title)} · ${esc(scopeLabel())}</strong>
+        <p class="muted" style="margin:6px 0 0">${list.length} ta so'z mavjud.</p>
+      </div>
+      <div class="section-title"><h2>Usul (12 xil metod)</h2></div>
+      <div class="grid-modes">${modes}</div>
+      ${showDir ? `
+        <div class="section-title"><h2>Yo'nalish</h2></div>
+        <div class="seg">
+          ${[["ko-uz", "Koreyscha → o'zbekcha"], ["uz-ko", "O'zbekcha → koreyscha"], ["mix", "Aralash"]].map(([id, label]) => `<button class="choice ${state.dir === id ? "on" : ""}" data-act="dir" data-id="${id}">${label}</button>`).join("")}
+        </div>` : ""}
+      ${showTimer ? `
+        <div class="section-title"><h2>Vaqt</h2></div>
+        <div class="seg">
+          ${[10, 20, 30, 0].map((n) => `<button class="choice ${state.timer === n ? "on" : ""}" data-act="timer" data-n="${n}">${n === 0 ? "Vaqtsiz" : `${n} soniya`}</button>`).join("")}
+        </div>
+        <p class="muted" style="margin-top:8px">${state.mode === "auto" ? "Avto-yodlashda so'z ko'rsatiladi va belgilangan vaqtda tarjimasi ochiladi." : "Flashkartada vaqt tugasa javob ochiladi. Testda vaqt tugasa javob xato hisoblanadi."}</p>` : ""}
+      ${showLimit ? `
+        <div class="section-title"><h2>Savollar soni</h2></div>
+        <div class="seg">
+          ${[15, 30, 50, 0].filter((n) => n === 0 || n < list.length).map((n) => `<button class="choice ${state.limit === n ? "on" : ""}" data-act="limit" data-n="${n}">${n === 0 ? `Hammasi (${list.length})` : `${n} ta`}</button>`).join("")}
+        </div>` : ""}
+      <div class="sticky-actions">
+        <button class="primary" data-act="start">Boshlash · ${activeCount} so'z</button>
+      </div>
+    `, "Mashq sozlash", "book");
+  }
+
+  function viewPlay() {
+    if (state.mode === "list") return viewList();
+    if (state.mode === "match") return viewMatch();
+    const word = currentWord();
+    if (!word) return shell(`<p>So'z topilmadi.</p>`, "Mashq", "setup");
+    const dir = cardDir(word);
+    const isListen = state.mode === "listen" || state.mode === "listen-quiz";
+    const prompt = isListen
+      ? (state.flipped || state.feedback ? word.ko : "Eshiting")
+      : promptOf(word);
+    const promptClass = (dir === "ko-uz" || isListen) ? "prompt ko" : "prompt uz";
+    const answer = answerOf(word);
+    const revealed = state.flipped || state.feedback;
+    const showSpeak = dir === "ko-uz" || isListen || revealed;
+    const selfGrade = (state.mode === "flash" || state.mode === "listen") && state.flipped && !state.feedback;
+
+    const choices = (state.mode === "quiz" || state.mode === "speed" || state.mode === "listen-quiz") ? `
+      <div class="options">
+        ${state.options.map((opt, i) => {
+          let cls = "option";
+          if (state.feedback) {
+            const good = answerKind(word) === "ko" ? normKo(opt) === normKo(answer) : norm(opt) === norm(answer);
+            if (good) cls += " good";
+            else if (state.picked === i) cls += " bad";
+          }
+          return `<button class="${cls}" data-act="option" data-i="${i}" ${state.locked ? "disabled" : ""}><span class="opt-num">${i + 1}</span><span>${esc(opt)}</span></button>`;
+        }).join("")}
+      </div>` : "";
+
+    const typing = (state.mode === "type" || state.mode === "write-learn") ? writerBlock(word) : "";
+
+    const scrambleBlock = state.mode === "scramble" ? `
+      <div class="scramble-wrap">
+        <div class="scramble-answer">
+          ${state.scramblePicked.length
+            ? state.scramblePicked.map((t, idx) => `<button type="button" class="tile picked ko" data-act="scramble-unpick" data-idx="${idx}" ${state.locked ? "disabled" : ""}>${esc(t.ch)}</button>`).join("")
+            : `<span class="muted">Pastdagi bo'g'inlarni tartib bilan bosing</span>`}
+        </div>
+        <div class="scramble-pool">
+          ${state.scrambleTiles.map((t) => {
+            const used = state.scramblePicked.some((p) => p.id === t.id);
+            return `<button type="button" class="tile ko ${used ? "used" : ""}" data-act="scramble-pick" data-id="${t.id}" ${used || state.locked ? "disabled" : ""}>${esc(t.ch)}</button>`;
+          }).join("")}
+        </div>
+        <div class="scramble-actions">
+          <button type="button" class="ghost" data-act="scramble-clear" ${state.locked || !state.scramblePicked.length ? "disabled" : ""}>Tozalash</button>
+          <button type="button" class="primary" data-act="scramble-check" ${state.locked || !state.scramblePicked.length ? "disabled" : ""}>Tekshirish</button>
+        </div>
+      </div>` : "";
+
+    const tf = state.mode === "tf" ? `
+      <p class="answer ko">${esc(word.ko)}</p>
+      <p class="answer">${esc(state.tfUz)}</p>
+      <div class="grade">
+        <button class="ok" data-act="tf" data-v="1" ${state.locked ? "disabled" : ""}>To'g'ri</button>
+        <button class="bad" data-act="tf" data-v="0" ${state.locked ? "disabled" : ""}>Xato</button>
+      </div>` : "";
+
+    const autoControls = state.mode === "auto" ? `
+      <div class="auto-controls">
+        <button class="ghost" data-act="auto-prev" ${state.index === 0 ? "disabled" : ""}>← Oldingi</button>
+        <button class="primary" data-act="auto-toggle">${state.autoPaused ? "Davom etish" : "Pauza"}</button>
+        <button class="ghost" data-act="auto-next">Keyingi →</button>
+      </div>` : "";
+
+    const flashBody = (state.mode === "flash" || state.mode === "listen" || state.mode === "auto") ? `
+      ${showSpeak ? `<button class="speak" data-act="speak">Talaffuz</button>` : ""}
+      <div class="${promptClass}">${esc(prompt)}</div>
+      ${revealed
+        ? `<div class="answer ${dir === "uz-ko" ? "ko" : ""}">${esc(state.mode === "listen" || state.mode === "auto" ? word.uz : answer)}</div>`
+        : `<p class="hint">${state.mode === "auto" ? "Tarjimasi tez orada ochiladi..." : (state.timer ? "Vaqt tugasa javob ochiladi. Kartani bosib ham ochish mumkin." : "Kartani bosing — javob ochiladi.")}</p>`}
+      ${selfGrade ? `<div class="grade"><button class="ok" data-act="know">Bilaman</button><button class="bad" data-act="dont">Bilmayman</button></div>` : ""}
+      ${autoControls}
+    ` : `
+      ${showSpeak ? `<button class="speak" data-act="speak">Talaffuz</button>` : ""}
+      ${state.mode === "tf" ? "" : `<div class="${promptClass}">${esc(prompt)}</div>`}
+      ${state.mode === "write-learn" ? `<p class="hint">Koreyscha yozing</p>` : ""}
+      ${tf}${choices}${typing}${scrambleBlock}
+    `;
+
+    const fb = state.feedback && state.mode !== "flash" && state.mode !== "listen" && state.mode !== "auto" ? `
+      <div class="feedback ${state.feedback.ok ? "good" : "bad"}">
+        ${state.feedback.ok ? "To'g'ri!" : `Xato. To'g'ri javob: <b class="${answerKind(word) === "ko" ? "ko" : ""}">${esc(state.feedback.expected)}</b>`}
+        ${state.mode === "write-learn" ? `<div style="margin-top:10px"><button class="primary" data-act="learn-next">Keyingisi</button></div>` : ""}
+      </div>` : "";
+
+    const timerSec = state.mode === "speed" ? (state.timer || 10) : (state.mode === "auto" ? (state.timer || 10) : state.timer);
+    return shell(`
+      <div class="play-head">
+        <span class="progress-num">${state.index + 1} / ${state.queue.length}</span>
+        <span class="muted">${esc(bookMeta(state.bookId).title)} · ${esc(scopeLabel())} · to'g'ri ${state.correct}</span>
+        <span class="timer-pill" data-timer-sec>${timerSec ? `${timerSec}s` : "∞"}</span>
+      </div>
+      <div class="card" data-act="${(state.mode === "flash" || state.mode === "listen") && !state.flipped ? "flip" : ""}">
+        <div class="timer" data-timer></div>
+        ${flashBody}
+      </div>
+      ${fb}
+    `, modeTitle(), "setup");
+  }
+
+  function writerBlock(word) {
+    const korean = answerKind(word) === "ko" || state.mode === "write-learn";
+    return `
+      <div class="writer">
+        <input data-type="1" value="${esc(state.typed)}" placeholder="${korean ? "Koreyscha yozing" : "O'zbekcha yozing"}" autocomplete="off" autocapitalize="off" spellcheck="false" ${state.locked ? "disabled" : ""} />
+        <button class="primary" data-act="check-type" ${state.locked ? "disabled" : ""}>Tekshirish</button>
+        ${korean ? hangulKeys() : ""}
+      </div>`;
+  }
+
+  function hangulKeys() {
+    const row1 = "ㅂㅈㄷㄱㅅㅛㅕㅑㅐㅔ";
+    const row2 = "ㅁㄴㅇㄹㅎㅗㅓㅏㅣ";
+    const row3 = "ㅋㅌㅊㅍㅠㅜㅡ";
+    const extra = ["ㄲ", "ㄸ", "ㅃ", "ㅆ", "ㅉ", "ㅒ", "ㅖ", "ㅘ", "ㅙ", "ㅚ", "ㅝ", "ㅞ", "ㅟ", "ㅢ"];
+    const row = (chars, cls = "") => `<div class="row ${cls}">${[...chars].map((ch) => `<button type="button" class="key" data-act="jamo" data-ch="${ch}">${ch}</button>`).join("")}</div>`;
+    return `
+      <div class="keys">
+        ${row(row1, "keys-10")}
+        ${row(row2, "keys-9")}
+        ${row(row3, "keys-7")}
+        <div class="row keys-extra">${extra.map((ch) => `<button type="button" class="key" data-act="jamo" data-ch="${ch}">${ch}</button>`).join("")}</div>
+        <div class="row">
+          <button type="button" class="key wide" data-act="ime-back">O'chirish</button>
+          <button type="button" class="key wide" data-act="ime-space">Bo'sh joy</button>
+        </div>
+      </div>`;
+  }
+
+  function viewMatch() {
+    const byId = Object.fromEntries(state.queue.map((w) => [w.id, w]));
+    const col = (ids, done, side) => ids.map((id) => `
+      <button class="${done[id] ? "done" : ""} ${state.matchSel === id && side === "L" ? "on" : ""}" data-act="match" data-side="${side}" data-id="${id}" ${done[id] ? "disabled" : ""}>
+        <span class="${side === "L" ? "ko" : ""}">${esc(side === "L" ? byId[id].ko : byId[id].uz)}</span>
+      </button>`).join("");
+    const doneInBatch = Object.keys(state.matchLeftDone).length;
+    const totalDone = state.matchDoneTotal + doneInBatch;
+    return shell(`
+      <div class="play-head">
+        <span class="progress-num">${totalDone} / ${state.matchPool.length}</span>
+        <span class="muted">Bosqich ${state.matchBatch + 1} / ${state.matchTotalBatches} · Avval koreyscha, keyin ma'nosi</span>
+      </div>
+      <div class="match">
+        <div class="match-col">${col(state.matchLeft, state.matchLeftDone, "L")}</div>
+        <div class="match-col">${col(state.matchRight, state.matchRightDone, "R")}</div>
+      </div>
+    `, "Juftlik", "setup");
+  }
+
+  function viewList() {
+    const q = state.listQuery.trim().toLowerCase();
+    const allOpen = state.queue.length > 0 && state.queue.every((w) => state.revealed[w.id]);
+    const rows = state.queue.filter((w) => !q || `${w.ko} ${w.uz}`.toLowerCase().includes(q)).map((w) => {
+      const open = state.revealed[w.id];
+      return `
+        <div class="word-row">
+          <button class="speak" data-act="speak-id" data-id="${w.id}" aria-label="Talaffuz">▶</button>
+          <button class="word-btn" data-act="reveal" data-id="${w.id}">
+            <b class="ko">${esc(w.ko)}</b>
+            <div class="${open ? "" : "hidden-mean"}">${esc(w.uz)}</div>
+          </button>
+          <span class="muted">${esc(lessonTitle(w.lesson))}</span>
+        </div>`;
+    }).join("");
+    return shell(`
+      <div class="list-tools">
+        <input data-search value="${esc(state.listQuery)}" placeholder="So'z qidirish (koreyscha / o'zbekcha)" />
+        <button class="ghost" data-act="reveal-all">${allOpen ? "Hammasini yashirish" : "Hammasini ochish"}</button>
+      </div>
+      <div class="panel" style="padding:6px 12px">${rows || `<p class="empty">So'z topilmadi</p>`}</div>
+    `, `Ro'yxat · ${state.queue.length}`, "setup");
+  }
+
+  function viewResult() {
+    const total = countedTotal() || 1;
+    const isMatch = state.mode === "match";
+    const isPassive = state.mode === "list" || state.mode === "auto";
+    const pct = isMatch
+      ? Math.max(0, Math.round(((total - state.matchMistakes) / total) * 100))
+      : isPassive
+        ? 100
+        : Math.round((state.correct / total) * 100);
+    const misses = state.wrongs.map((w) => `
+      <div class="miss">
+        <b class="ko">${esc(w.ko)}</b> — ${esc(w.uz)}
+        ${w.given ? `<div class="muted">Sizning javob: ${esc(w.given)}</div>` : ""}
+      </div>`).join("");
+    const title = isPassive ? "Mashq yakunlandi" : "Natija";
+    return shell(`
+      <div class="panel" style="text-align:center">
+        ${isPassive ? `<h2>${total} ta so'z ko'rib chiqildi</h2><p class="muted">${esc(bookMeta(state.bookId).title)} · ${esc(scopeLabel())}</p>` : `
+          <div class="score-ring" style="--p:${pct}"><span>${pct}%</span></div>
+          <h2 style="margin:0">${isMatch ? `${total} ta juftlik topildi (${state.matchMistakes} xato)` : `${state.correct} / ${total} to'g'ri`}</h2>
+          <p class="muted">${esc(bookMeta(state.bookId).title)} · ${esc(scopeLabel())}</p>`}
+      </div>
+      ${misses ? `<div class="section-title"><h2>Xatolar (${state.wrongs.length})</h2></div><div class="panel">${misses}</div>` : ""}
+      <div class="actions" style="margin-top:14px">
+        ${state.wrongs.length ? `<button class="primary" data-act="retry-wrong">Xatolarni qayta ishlash</button>` : ""}
+        <button class="ghost" data-act="again">Qaytadan</button>
+        <button class="ghost" data-act="setup">Usulni o'zgartirish</button>
+        <button class="ghost" data-act="book">Darslarga</button>
+      </div>
+    `, title, "book");
+  }
+
+  function modeTitle() {
+    return (MODES.find((m) => m.id === state.mode) || {}).title || "Mashq";
+  }
+
+  function syncType(value, fromIme) {
+    state.typed = value;
+    const input = app.querySelector("[data-type]");
+    if (input && input.value !== value) input.value = value;
+    if (!fromIme) { ime.out = value; ime.cur = null; }
+  }
+
+  app.addEventListener("click", (e) => {
+    const t = e.target.closest("[data-act]");
+    if (!t) return;
+    const act = t.dataset.act;
+    if (act === "theme") {
+      state.theme = state.theme === "dark" ? "light" : "dark";
+      const s = store(); s.theme = state.theme; saveStore(s); render(); return;
+    }
+    if (act === "home") { state.screen = "home"; state.mix = false; state.pool = null; state.poolLabel = ""; stopTimer(); render(); return; }
+    if (act === "book") { state.screen = "book"; state.mix = false; state.lessons = []; state.pool = null; state.poolLabel = ""; stopTimer(); render(); return; }
+    if (act === "setup") { state.screen = "setup"; stopTimer(); render(); return; }
+    if (act === "open-book") {
+      state.bookId = t.dataset.id;
+      state.lessons = [];
+      state.mix = false;
+      state.pool = null;
+      state.poolLabel = "";
+      state.limit = 0;
+      state.screen = "book";
+      render();
+      return;
+    }
+    if (act === "open-lesson") {
+      state.lessons = [Number(t.dataset.n)];
+      state.pool = null;
+      state.poolLabel = "";
+      state.limit = 0;
+      state.screen = "setup";
+      render();
+      return;
+    }
+    if (act === "mix-mode") {
+      state.mix = !state.mix;
+      state.lessons = [];
+      render();
+      return;
+    }
+    if (act === "toggle-lesson") {
+      const n = Number(t.dataset.n);
+      if (state.lessons.includes(n)) state.lessons = state.lessons.filter((x) => x !== n);
+      else if (state.lessons.length < 2) state.lessons = [...state.lessons, n];
+      else state.lessons = [state.lessons[1], n];
+      render();
+      return;
+    }
+    if (act === "mix-go") {
+      if (state.lessons.length !== 2) return;
+      state.pool = null;
+      state.poolLabel = "";
+      state.limit = 0;
+      state.screen = "setup";
+      render();
+      return;
+    }
+    if (act === "whole") {
+      state.lessons = [];
+      state.mix = false;
+      state.pool = null;
+      state.poolLabel = "";
+      state.limit = 30;
+      state.screen = "setup";
+      render();
+      return;
+    }
+    if (act === "weak") {
+      const weak = wordsOf(state.bookId).filter((w) => { const st = wordStat(w.id); return st.wrong > 0 && !st.known; });
+      if (!weak.length) return;
+      state.lessons = [];
+      state.pool = weak;
+      state.poolLabel = "Qiyin so'zlar";
+      state.limit = 0;
+      state.screen = "setup";
+      render();
+      return;
+    }
+    if (act === "mode") {
+      state.mode = t.dataset.id;
+      if (state.mode === "speed" && state.timer === 0) state.timer = 10;
+      render();
+      return;
+    }
+    if (act === "dir") { state.dir = t.dataset.id; render(); return; }
+    if (act === "timer") { state.timer = Number(t.dataset.n); render(); return; }
+    if (act === "limit") { state.limit = Number(t.dataset.n); render(); return; }
+    if (act === "start") {
+      const source = state.pool || wordsOf(state.bookId, state.lessons);
+      begin(source);
+      return;
+    }
+    if (act === "flip") { state.flipped = true; stopTimer(); render(); return; }
+    if (act === "know" || act === "dont") {
+      const word = currentWord();
+      const ok = act === "know";
+      if (ok) state.correct += 1;
+      else state.wrongs.push({ id: word.id, ko: word.ko, uz: word.uz, given: "" });
+      bump(word, ok, ok);
+      blip(ok);
+      goNext();
+      return;
+    }
+    if (act === "auto-toggle") {
+      state.autoPaused = !state.autoPaused;
+      if (state.autoPaused) stopTimer();
+      else armTimer();
+      render();
+      return;
+    }
+    if (act === "auto-next") {
+      goNext();
+      return;
+    }
+    if (act === "auto-prev") {
+      if (state.index > 0) {
+        state.index -= 1;
+        prepareCard();
+        render();
+        armTimer();
+        const w = currentWord();
+        if (w) speak(w.ko);
+      }
+      return;
+    }
+    if (act === "speak") {
+      const w = currentWord();
+      if (w) speak(w.ko);
+      return;
+    }
+    if (act === "speak-id") { const w = state.queue.find((x) => x.id === t.dataset.id); if (w) speak(w.ko); return; }
+    if (act === "option") {
+      if (state.locked) return;
+      const word = currentWord();
+      const i = Number(t.dataset.i);
+      state.picked = i;
+      const opt = state.options[i];
+      const ok = answerKind(word) === "ko" ? normKo(opt) === normKo(answerOf(word)) : norm(opt) === norm(answerOf(word));
+      grade(ok, opt);
+      return;
+    }
+    if (act === "tf") {
+      if (state.locked) return;
+      const said = t.dataset.v === "1";
+      grade(said === state.tfOk, said ? "To'g'ri" : "Xato");
+      return;
+    }
+    if (act === "scramble-pick") {
+      if (state.locked) return;
+      const id = Number(t.dataset.id);
+      const tile = state.scrambleTiles.find((x) => x.id === id);
+      if (!tile || state.scramblePicked.some((p) => p.id === id)) return;
+      state.scramblePicked.push(tile);
+      render();
+      return;
+    }
+    if (act === "scramble-unpick") {
+      if (state.locked) return;
+      const idx = Number(t.dataset.idx);
+      state.scramblePicked.splice(idx, 1);
+      render();
+      return;
+    }
+    if (act === "scramble-clear") {
+      if (state.locked) return;
+      state.scramblePicked = [];
+      render();
+      return;
+    }
+    if (act === "scramble-check") {
+      if (state.locked) return;
+      const built = state.scramblePicked.map((p) => p.ch).join("");
+      const ok = normKo(built) === normKo(state.scrambleTarget);
+      grade(ok, built);
+      return;
+    }
+    if (act === "learn-next") { goNext(); return; }
+    if (act === "check-type") {
+      if (state.locked) return;
+      const word = currentWord();
+      const expected = state.mode === "write-learn" ? word.ko : answerOf(word);
+      const kind = state.mode === "write-learn" ? "ko" : answerKind(word);
+      const ok = answersMatch(state.typed, expected, kind);
+      if (state.mode === "write-learn") {
+        state.locked = true;
+        stopTimer();
+        state.feedback = { ok, given: state.typed, expected: word.ko };
+        if (ok) state.correct += 1;
+        else state.wrongs.push({ id: word.id, ko: word.ko, uz: word.uz, given: state.typed });
+        bump(word, ok);
+        blip(ok);
+        render();
+        return;
+      }
+      grade(ok, state.typed);
+      return;
+    }
+    if (act === "jamo") {
+      if (state.locked) return;
+      ime.push(t.dataset.ch);
+      syncType(ime.text(), true);
+      return;
+    }
+    if (act === "ime-back") { ime.back(); syncType(ime.text(), true); return; }
+    if (act === "ime-space") { ime.push(" "); syncType(ime.text(), true); return; }
+    if (act === "match") {
+      const id = t.dataset.id;
+      const side = t.dataset.side;
+      if (side === "L") { state.matchSel = id; render(); return; }
+      if (!state.matchSel) return;
+      const word = state.queue.find((w) => w.id === state.matchSel);
+      if (state.matchSel === id) {
+        state.matchLeftDone[id] = true;
+        state.matchRightDone[id] = true;
+        state.correct += 1;
+        blip(true);
+        bump(word, true, true);
+        state.matchSel = null;
+        render();
+        if (Object.keys(state.matchLeftDone).length === state.queue.length) {
+          state.matchDoneTotal += state.queue.length;
+          if (state.matchBatch + 1 < state.matchTotalBatches) {
+            const nextIdx = state.matchBatch + 1;
+            setTimeout(() => {
+              loadMatchBatch(nextIdx);
+              render();
+            }, 380);
+          } else {
+            finish();
+          }
+        }
+      } else {
+        blip(false);
+        state.matchMistakes += 1;
+        if (word) {
+          bump(word, false);
+          if (!state.wrongs.some((x) => x.id === word.id)) {
+            state.wrongs.push({ id: word.id, ko: word.ko, uz: word.uz, given: "" });
+          }
+        }
+        state.matchSel = null;
+        t.classList.add("bad");
+        setTimeout(() => render(), 280);
+      }
+      return;
+    }
+    if (act === "reveal") {
+      state.revealed[t.dataset.id] = !state.revealed[t.dataset.id];
+      render();
+      return;
+    }
+    if (act === "reveal-all") {
+      const allOpen = state.queue.length > 0 && state.queue.every((w) => state.revealed[w.id]);
+      state.queue.forEach((w) => { state.revealed[w.id] = !allOpen; });
+      render();
+      return;
+    }
+    if (act === "retry-wrong") {
+      const ids = new Set(state.wrongs.map((w) => w.id));
+      const list = VOCAB.words.filter((w) => ids.has(w.id));
+      state.mode = state.mode === "list" || state.mode === "match" || state.mode === "auto" ? "flash" : state.mode;
+      state.pool = list;
+      state.poolLabel = "Xatolarni tuzatish";
+      begin(list);
+      return;
+    }
+    if (act === "again") {
+      begin(state.pool || wordsOf(state.bookId, state.lessons));
+      return;
+    }
+    if (act === "reset") {
+      if (confirm("Yodlangan so'zlar va natijalar o'chirilsinmi?")) {
+        const theme = state.theme;
+        localStorage.removeItem(storeKey);
+        state.theme = theme;
+        render();
+      }
+    }
+  });
+
+  app.addEventListener("input", (e) => {
+    if (e.target.matches("[data-type]")) {
+      ime.out = e.target.value;
+      ime.cur = null;
+      state.typed = e.target.value;
+    }
+    if (e.target.matches("[data-search]")) {
+      state.listQuery = e.target.value;
+      const q = state.listQuery.trim().toLowerCase();
+      app.querySelectorAll(".word-row").forEach((row) => {
+        const text = row.innerText.toLowerCase();
+        row.style.display = !q || text.includes(q) ? "" : "none";
+      });
+    }
+  });
+
+  app.addEventListener("keydown", (e) => {
+    if (e.target.matches("[data-type]") && e.key === "Enter") {
+      e.preventDefault();
+      app.querySelector("[data-act='check-type']")?.click();
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (state.screen !== "play") return;
+    if (e.target.matches("input")) return;
+    if ((state.mode === "flash" || state.mode === "listen") && e.key === " ") {
+      e.preventDefault();
+      if (!state.flipped) { state.flipped = true; stopTimer(); render(); }
+    }
+    if (state.mode === "auto" && e.key === " ") {
+      e.preventDefault();
+      app.querySelector("[data-act='auto-toggle']")?.click();
+    }
+    if (e.key === "1" && state.flipped && (state.mode === "flash" || state.mode === "listen")) {
+      app.querySelector("[data-act='know']")?.click();
+    }
+    if (e.key === "2" && state.flipped && (state.mode === "flash" || state.mode === "listen")) {
+      app.querySelector("[data-act='dont']")?.click();
+    }
+    if (["1", "2", "3", "4"].includes(e.key) && ["quiz", "speed", "listen-quiz"].includes(state.mode) && !state.locked) {
+      app.querySelector(`[data-act='option'][data-i='${Number(e.key) - 1}']`)?.click();
+    }
+    if ((e.key === "r" || e.key === "R") && currentWord()) {
+      app.querySelector("[data-act='speak']")?.click();
+    }
+  });
+
+  const saved = store();
+  state.theme = saved.theme || "light";
+  render();
+})();
