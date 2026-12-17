@@ -2,8 +2,12 @@
 (() => {
   const VOCAB = window.VOCAB;
   if (window.ENGLISH_VOCAB) {
-    VOCAB.books.push(...window.ENGLISH_VOCAB.books);
-    VOCAB.words.push(...window.ENGLISH_VOCAB.words);
+    for (const book of window.ENGLISH_VOCAB.books) {
+      if (!VOCAB.books.some((item) => item.id === book.id)) VOCAB.books.push(book);
+    }
+    for (const word of window.ENGLISH_VOCAB.words) {
+      if (!VOCAB.words.some((item) => item.id === word.id)) VOCAB.words.push(word);
+    }
   }
   const CHO = [..."ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"];
   const JUNG = [..."ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ"];
