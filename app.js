@@ -1,5 +1,10 @@
 /* global VOCAB */
 (() => {
+  const VOCAB = window.VOCAB;
+  if (window.ENGLISH_VOCAB) {
+    VOCAB.books.push(...window.ENGLISH_VOCAB.books);
+    VOCAB.words.push(...window.ENGLISH_VOCAB.words);
+  }
   const CHO = [..."ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"];
   const JUNG = [..."ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ"];
   const JONG = ["", ..."ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ"];
@@ -92,6 +97,7 @@
     return VOCAB.words.filter((w) => w.book === bookId && (!lessons || lessons.length === 0 || lessons.includes(w.lesson)));
   }
   function bookMeta(id) { return VOCAB.books.find((b) => b.id === id); }
+  function isEnglishBook(id = state.bookId) { return String(id || "").startsWith("E"); }
   function lessonTitle(n) { return n === 0 ? "Kirish so'zlari" : `${n}-dars`; }
   function lessonsIn(bookId) {
     const set = new Set(wordsOf(bookId).map((w) => w.lesson));
@@ -219,7 +225,7 @@
     if (!clean) return;
     window.speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(clean);
-    u.lang = "ko-KR";
+    u.lang = state.bookId?.startsWith("E") ? "en-US" : "ko-KR";
     u.rate = 0.92;
     window.speechSynthesis.speak(u);
   }
@@ -628,7 +634,7 @@
           ${backAct ? `<button class="back-btn" data-act="${backAct}">← Orqaga</button>` : ""}
           <div class="brand">
             <b>${esc(title)}</b>
-            <span>Koreyscha so'zlar · flashkarta</span>
+            <span>${isEnglishBook() ? "Inglizcha lug'at" : "Koreyscha so'zlar"} · flashkarta</span>
           </div>
           <div class="spacer"></div>
           <button class="icon-btn" data-act="theme">${state.theme === "dark" ? "Kun" : "Tun"}</button>
@@ -662,7 +668,7 @@
       <section class="hero">
         <div class="panel">
           <h1>So'z yodlang, keyin o'zingizni tekshiring.</h1>
-          <p class="lead">1A, 1B, 2A va 2B lug'atlari darsma-dars, ikkita dars aralash yoki butun kitob bo'yicha. Vaqt: 5, 10, 15 yoki 20 soniya.</p>
+          <p class="lead">Koreyscha lug'atlar va 4000 Essential English Words 1–4 kitoblari darsma-dars mashq qilinadi. Vaqt: 5, 10, 15 yoki 20 soniya.</p>
         </div>
         <div class="panel">
           <div class="stats">
@@ -725,7 +731,8 @@
   function viewSetup() {
     const meta = bookMeta(state.bookId);
     const list = state.pool ? state.pool : wordsOf(state.bookId, state.lessons.length ? state.lessons : null);
-    const modes = MODES.map((m, i) => {
+    const availableModes = isEnglishBook() ? MODES.filter((m) => m.id !== "scramble") : MODES;
+    const modes = availableModes.map((m, i) => {
       const head = i === 0 || MODES[i - 1].group !== m.group ? `<div class="group-label">${m.group}</div>` : "";
       return `${head}<button class="mode ${state.mode === m.id ? "on" : ""}" data-act="mode" data-id="${m.id}"><b>${esc(m.title)}</b><small>${esc(m.desc)}</small></button>`;
     }).join("");
@@ -743,7 +750,10 @@
       ${showDir ? `
         <div class="section-title"><h2>Yo'nalish</h2></div>
         <div class="seg">
-          ${[["ko-uz", "Koreyscha → o'zbekcha"], ["uz-ko", "O'zbekcha → koreyscha"], ["mix", "Aralash"]].map(([id, label]) => `<button class="choice ${state.dir === id ? "on" : ""}" data-act="dir" data-id="${id}">${label}</button>`).join("")}
+          ${(isEnglishBook()
+            ? [["ko-uz", "Inglizcha → o'zbekcha"], ["uz-ko", "O'zbekcha → inglizcha"], ["mix", "Aralash"]]
+            : [["ko-uz", "Koreyscha → o'zbekcha"], ["uz-ko", "O'zbekcha → koreyscha"], ["mix", "Aralash"]]
+          ).map(([id, label]) => `<button class="choice ${state.dir === id ? "on" : ""}" data-act="dir" data-id="${id}">${label}</button>`).join("")}
         </div>` : ""}
       ${showTimer ? `
         <div class="section-title"><h2>Vaqt</h2></div>
@@ -772,7 +782,9 @@
     const prompt = isListen
       ? (state.flipped || state.feedback ? word.ko : "Eshiting")
       : promptOf(word);
-    const promptClass = (dir === "ko-uz" || isListen) ? "prompt ko" : "prompt uz";
+    const promptClass = isEnglishBook()
+      ? "prompt en"
+      : ((dir === "ko-uz" || isListen) ? "prompt ko" : "prompt uz");
     const answer = answerOf(word);
     const revealed = state.flipped || state.feedback;
     const showSpeak = dir === "ko-uz" || isListen || revealed;
@@ -865,11 +877,12 @@
 
   function writerBlock(word) {
     const korean = answerKind(word) === "ko" || state.mode === "write-learn";
+    const english = isEnglishBook();
     return `
       <div class="writer">
-        <input data-type="1" value="${esc(state.typed)}" placeholder="${korean ? "Koreyscha yozing" : "O'zbekcha yozing"}" autocomplete="off" autocapitalize="off" spellcheck="false" ${state.locked ? "disabled" : ""} />
+        <input data-type="1" value="${esc(state.typed)}" placeholder="${korean ? (english ? "Inglizcha yozing" : "Koreyscha yozing") : "O'zbekcha yozing"}" autocomplete="off" autocapitalize="off" spellcheck="false" ${state.locked ? "disabled" : ""} />
         <button class="primary" data-act="check-type" ${state.locked ? "disabled" : ""}>Tekshirish</button>
-        ${korean ? hangulKeys() : ""}
+        ${korean && !english ? hangulKeys() : ""}
       </div>`;
   }
 
@@ -992,6 +1005,7 @@
     if (act === "setup") { state.screen = "setup"; stopTimer(); render(); return; }
     if (act === "open-book") {
       state.bookId = t.dataset.id;
+      if (isEnglishBook() && state.mode === "scramble") state.mode = "flash";
       state.lessons = [];
       state.mix = false;
       state.pool = null;
