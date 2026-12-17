@@ -47,24 +47,38 @@ def parse_toc_units(text):
 
 def parse_definitions(text):
     translations = {}
-    pos_pattern = re.compile(r"(?:adj\.|noun|n\.|v\.|adv\.|prep\.|pron\.|conj\.|interj\.|phr\.|art\.)")
+    pos_labels = {
+        "adj", "adj.", "n", "n.", "v", "v.", "adv", "adv.",
+        "prep", "prep.", "pron", "pron.", "conj", "conj.",
+        "interj", "interj.", "phr", "phr.", "art", "art.", "noun", "noun.",
+    }
+    unit_words = {
+        word.lower()
+        for words in parse_toc_units(text).values()
+        for word in words
+    }
 
     for raw in text.splitlines():
-        line = raw.strip()
-        match = re.match(r"^r\s+([A-Za-z][A-Za-z'-]*)\s+\[[^\]]*\]\s+(.+)$", line)
-        if not match:
-            match = re.match(r".*\br\s+([A-Za-z][A-Za-z'-]*)\s+\[[^\]]*\]\s+(.+)$", line)
-        if not match:
+        bracket = re.search(r"\[([^\]]*)\]\s*(.*)$", raw)
+        if not bracket:
             continue
 
-        word = match.group(1).lower()
-        remainder = match.group(2).strip()
-        pos_match = pos_pattern.match(remainder)
-        if pos_match:
-            remainder = remainder[pos_match.end():].strip()
-        remainder = re.sub(r"[\r\n]+", " ", remainder)
-        remainder = re.sub(r"\s{2,}", " ", remainder)
-        if remainder:
+        prefix_letters = "".join(re.findall(r"[A-Za-z]", raw[:bracket.start()])).lower()
+        candidates = [
+            target for target in unit_words
+            if prefix_letters == target or prefix_letters.endswith(target)
+        ]
+        if not candidates:
+            continue
+
+        word = max(candidates, key=len)
+        remainder = bracket.group(2).strip()
+        parts = remainder.split(maxsplit=1)
+        if parts and parts[0].lower() in pos_labels and len(parts) > 1:
+            remainder = parts[1]
+        remainder = re.sub(r"^[*]+\s*", "", remainder)
+        remainder = re.sub(r"\s+", " ", remainder).strip()
+        if remainder and remainder.lower() != word:
             translations[word] = remainder
     return translations
 
@@ -96,7 +110,7 @@ def main():
                     "lesson": unit,
                     "num": index,
                     "ko": clean_word,
-                    "uz": translations.get(clean_word, clean_word),
+                    "uz": translations.get(clean_word, "Tarjima topilmadi"),
                 })
 
         print(f"E{book_number}: {len(units)} units, {sum(map(len, units.values()))} target words, {sum(1 for w in all_words if w['book'] == book_id and w['uz'] != w['ko'])} translated")

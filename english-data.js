@@ -44,7 +44,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 1,
       "ko": "agree",
-      "uz": "agree"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-1-2",
@@ -52,7 +52,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 2,
       "ko": "angry",
-      "uz": "angry"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-1-3",
@@ -60,7 +60,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 3,
       "ko": "arrive",
-      "uz": "arrive"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-1-4",
@@ -68,7 +68,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 4,
       "ko": "attack",
-      "uz": "attack"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-1-5",
@@ -92,7 +92,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 7,
       "ko": "cruel",
-      "uz": "cruel"
+      "uz": "shafqatsiz, berahm"
     },
     {
       "id": "E1-1-8",
@@ -116,7 +116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 10,
       "ko": "hunt",
-      "uz": "hunt"
+      "uz": "v.ov qilmoq, ovlamoq"
     },
     {
       "id": "E1-1-11",
@@ -124,7 +124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 11,
       "ko": "lot",
-      "uz": "lot"
+      "uz": "juda ko'p"
     },
     {
       "id": "E1-1-12",
@@ -132,7 +132,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 12,
       "ko": "middle",
-      "uz": "middle"
+      "uz": "o'rta"
     },
     {
       "id": "E1-1-13",
@@ -164,7 +164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 16,
       "ko": "reply",
-      "uz": "reply"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-1-17",
@@ -180,7 +180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 18,
       "ko": "trick",
-      "uz": "trick"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-1-19",
@@ -228,7 +228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 4,
       "ko": "create",
-      "uz": "create"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-2-5",
@@ -252,7 +252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 7,
       "ko": "kill",
-      "uz": "kill"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-2-8",
@@ -268,7 +268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 9,
       "ko": "laugh",
-      "uz": "laugh"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-2-10",
@@ -276,7 +276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 10,
       "ko": "loud",
-      "uz": "loud"
+      "uz": "shovqinli, baland"
     },
     {
       "id": "E1-2-11",
@@ -284,7 +284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 11,
       "ko": "nervous",
-      "uz": "nervous"
+      "uz": "xavotirlangan, xavotirga tushgan"
     },
     {
       "id": "E1-2-12",
@@ -292,7 +292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 12,
       "ko": "noise",
-      "uz": "noise"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-2-13",
@@ -364,7 +364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 1,
       "ko": "among",
-      "uz": "among"
+      "uz": "] prep. orasida, ichida"
     },
     {
       "id": "E1-3-2",
@@ -372,7 +372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 2,
       "ko": "chart",
-      "uz": "diagramma"
+      "uz": "n.diagramma"
     },
     {
       "id": "E1-3-3",
@@ -428,7 +428,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 9,
       "ko": "grade",
-      "uz": "grade"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-3-10",
@@ -492,7 +492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 17,
       "ko": "suppose",
-      "uz": "suppose"
+      "uz": "v.deb o'ylamoq, taxmin qilmoq"
     },
     {
       "id": "E1-3-18",
@@ -500,7 +500,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 18,
       "ko": "universe",
-      "uz": "universe"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-3-19",
@@ -508,7 +508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 19,
       "ko": "view",
-      "uz": "* qaramoq, ko'rmoq"
+      "uz": "qaramoq, ko'rmoq"
     },
     {
       "id": "E1-4-0",
@@ -596,7 +596,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 10,
       "ko": "issue",
-      "uz": "issue"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-4-11",
@@ -604,7 +604,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 11,
       "ko": "none",
-      "uz": "none"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-4-12",
@@ -644,7 +644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 16,
       "ko": "shake",
-      "uz": "shake"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-4-17",
@@ -652,7 +652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 17,
       "ko": "spread",
-      "uz": "spread"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-4-18",
@@ -668,7 +668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 19,
       "ko": "village",
-      "uz": "village"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-5-0",
@@ -684,7 +684,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 1,
       "ko": "badly",
-      "uz": "badly"
+      "uz": "yomon; jiddiy"
     },
     {
       "id": "E1-5-2",
@@ -692,7 +692,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 2,
       "ko": "belong",
-      "uz": "belong"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-5-3",
@@ -700,7 +700,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 3,
       "ko": "continue",
-      "uz": "V. davom etmoq/ettirmoq"
+      "uz": "davom etmoq/ettirmoq"
     },
     {
       "id": "E1-5-4",
@@ -708,7 +708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 4,
       "ko": "error",
-      "uz": "error"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-5-5",
@@ -716,7 +716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 5,
       "ko": "experience",
-      "uz": "experience"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-5-6",
@@ -724,7 +724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 6,
       "ko": "field",
-      "uz": "field"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-5-7",
@@ -748,7 +748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 9,
       "ko": "likely",
-      "uz": "likely"
+      "uz": "ehtimol, balki, mumkin"
     },
     {
       "id": "E1-5-10",
@@ -788,7 +788,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 14,
       "ko": "reside",
-      "uz": "*muayyan yashamoq, istiqomat qilmoq"
+      "uz": "muayyan yashamoq, istiqomat qilmoq"
     },
     {
       "id": "E1-5-15",
@@ -796,7 +796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 15,
       "ko": "result",
-      "uz": "result"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-5-16",
@@ -812,7 +812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 17,
       "ko": "since",
-      "uz": "since"
+      "uz": "-dan beri/buyon"
     },
     {
       "id": "E1-5-18",
@@ -852,7 +852,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 2,
       "ko": "choice",
-      "uz": "tanlash imkoniyati"
+      "uz": "n.tanlash imkoniyati"
     },
     {
       "id": "E1-6-3",
@@ -868,7 +868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 4,
       "ko": "dead",
-      "uz": "dead"
+      "uz": "o'lgan, o'lik"
     },
     {
       "id": "E1-6-5",
@@ -892,7 +892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 7,
       "ko": "face",
-      "uz": "face"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-6-8",
@@ -940,7 +940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 13,
       "ko": "reach",
-      "uz": "reach"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-6-14",
@@ -972,7 +972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 17,
       "ko": "voice",
-      "uz": "ovoz, tovush"
+      "uz": "n.ovoz, tovush"
     },
     {
       "id": "E1-6-18",
@@ -988,7 +988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 19,
       "ko": "wise",
-      "uz": "wise"
+      "uz": "aqlli, dono"
     },
     {
       "id": "E1-7-0",
@@ -1004,7 +1004,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 1,
       "ko": "announce",
-      "uz": "announce"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-7-2",
@@ -1076,7 +1076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 10,
       "ko": "famous",
-      "uz": "famous"
+      "uz": "mashhur, taniqli"
     },
     {
       "id": "E1-7-11",
@@ -1092,7 +1092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 12,
       "ko": "harm",
-      "uz": "harm"
+      "uz": "n.jabr, jarohat"
     },
     {
       "id": "E1-7-13",
@@ -1100,7 +1100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 13,
       "ko": "lay",
-      "uz": "lay"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-7-14",
@@ -1108,7 +1108,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 14,
       "ko": "peace",
-      "uz": "peace"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-7-15",
@@ -1132,7 +1132,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 17,
       "ko": "sense",
-      "uz": "sense"
+      "uz": "sezmoq, his qilmoq"
     },
     {
       "id": "E1-7-18",
@@ -1164,7 +1164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 1,
       "ko": "arrange",
-      "uz": "joy-joyiga qo'ymoq, tartibga keltirmoq"
+      "uz": "v.joy-joyiga qo'ymoq, tartibga keltirmoq"
     },
     {
       "id": "E1-8-2",
@@ -1220,7 +1220,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 8,
       "ko": "hang",
-      "uz": "hang"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-8-9",
@@ -1252,7 +1252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 12,
       "ko": "propose",
-      "uz": "propose"
+      "uz": "M.taklif qilmoq"
     },
     {
       "id": "E1-8-13",
@@ -1268,7 +1268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 14,
       "ko": "release",
-      "uz": "* qo'yib yubormoq, ozod qilmoq"
+      "uz": "qo'yib yubormoq, ozod qilmoq"
     },
     {
       "id": "E1-8-15",
@@ -1292,7 +1292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 17,
       "ko": "success",
-      "uz": "success"
+      "uz": "muvaffaqiyat, yutuq"
     },
     {
       "id": "E1-8-18",
@@ -1300,7 +1300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 18,
       "ko": "tear",
-      "uz": "yirtmoq"
+      "uz": "v.yirtmoq"
     },
     {
       "id": "E1-8-19",
@@ -1324,7 +1324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 1,
       "ko": "beach",
-      "uz": "beach"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-9-2",
@@ -1332,7 +1332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 2,
       "ko": "damage",
-      "uz": "damage"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-9-3",
@@ -1372,7 +1372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 7,
       "ko": "identify",
-      "uz": "identify"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-9-8",
@@ -1388,7 +1388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 9,
       "ko": "ocean",
-      "uz": "ocean"
+      "uz": "okean, ummon"
     },
     {
       "id": "E1-9-10",
@@ -1452,7 +1452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 17,
       "ko": "taste",
-      "uz": "taste"
+      "uz": "ta'm, maza"
     },
     {
       "id": "E1-9-18",
@@ -1476,7 +1476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 0,
       "ko": "benefit",
-      "uz": "benefit"
+      "uz": "foyda, ustun jihat"
     },
     {
       "id": "E1-10-1",
@@ -1484,7 +1484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 1,
       "ko": "certain",
-      "uz": "certain"
+      "uz": "ishonchi komil"
     },
     {
       "id": "E1-10-2",
@@ -1492,7 +1492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 2,
       "ko": "chance",
-      "uz": "chance"
+      "uz": "imkoniyat, shans"
     },
     {
       "id": "E1-10-3",
@@ -1500,7 +1500,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 3,
       "ko": "effect",
-      "uz": "effect"
+      "uz": "ta'sir, samara"
     },
     {
       "id": "E1-10-4",
@@ -1508,7 +1508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 4,
       "ko": "essential",
-      "uz": "essential"
+      "uz": "juda muhim, zarur(iy)"
     },
     {
       "id": "E1-10-5",
@@ -1516,7 +1516,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 5,
       "ko": "far",
-      "uz": "far"
+      "uz": "uzoq, olis"
     },
     {
       "id": "E1-10-6",
@@ -1524,7 +1524,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 6,
       "ko": "focus",
-      "uz": "focus"
+      "uz": "diqqatini qaratmoq"
     },
     {
       "id": "E1-10-7",
@@ -1532,7 +1532,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 7,
       "ko": "function",
-      "uz": "function"
+      "uz": "funksiya, vazifa"
     },
     {
       "id": "E1-10-8",
@@ -1540,7 +1540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 8,
       "ko": "grass",
-      "uz": "grass"
+      "uz": "maysa, o't"
     },
     {
       "id": "E1-10-9",
@@ -1548,7 +1548,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 9,
       "ko": "guard",
-      "uz": "guard"
+      "uz": "qo'riqlamoq"
     },
     {
       "id": "E1-10-10",
@@ -1556,7 +1556,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 10,
       "ko": "image",
-      "uz": "image"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-10-11",
@@ -1588,7 +1588,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 14,
       "ko": "remain",
-      "uz": "qolmoq"
+      "uz": "v.qolmoq"
     },
     {
       "id": "E1-10-15",
@@ -1628,7 +1628,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 19,
       "ko": "trouble",
-      "uz": "trouble"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-11-0",
@@ -1636,7 +1636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 0,
       "ko": "anymore",
-      "uz": "anymore"
+      "uz": "ortiq, boshqa"
     },
     {
       "id": "E1-11-1",
@@ -1644,7 +1644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 1,
       "ko": "asleep",
-      "uz": "asleep"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-11-2",
@@ -1652,7 +1652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 2,
       "ko": "berry",
-      "uz": "berry"
+      "uz": "n.malina"
     },
     {
       "id": "E1-11-3",
@@ -1676,7 +1676,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 5,
       "ko": "conversation",
-      "uz": "conversation"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-11-6",
@@ -1692,7 +1692,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 7,
       "ko": "decision",
-      "uz": "decision"
+      "uz": "qaror"
     },
     {
       "id": "E1-11-8",
@@ -1700,7 +1700,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 8,
       "ko": "either",
-      "uz": "either"
+      "uz": "ikkisidan biri"
     },
     {
       "id": "E1-11-9",
@@ -1708,7 +1708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 9,
       "ko": "forest",
-      "uz": "forest"
+      "uz": "o'rmon"
     },
     {
       "id": "E1-11-10",
@@ -1748,7 +1748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 14,
       "ko": "sail",
-      "uz": "sail"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-11-15",
@@ -1780,7 +1780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 18,
       "ko": "truth",
-      "uz": "truth"
+      "uz": "haqiqat"
     },
     {
       "id": "E1-11-19",
@@ -1796,7 +1796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 0,
       "ko": "alone",
-      "uz": "alone"
+      "uz": "yolg'iz"
     },
     {
       "id": "E1-12-1",
@@ -1812,7 +1812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 2,
       "ko": "article",
-      "uz": "article"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-12-3",
@@ -1820,7 +1820,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 3,
       "ko": "artist",
-      "uz": "rassom"
+      "uz": "n.rassom"
     },
     {
       "id": "E1-12-4",
@@ -1828,7 +1828,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 4,
       "ko": "attitude",
-      "uz": "attitude"
+      "uz": "munosabat, muomala"
     },
     {
       "id": "E1-12-5",
@@ -1836,7 +1836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 5,
       "ko": "compare",
-      "uz": "taqqoslamoq, solishtirmoq"
+      "uz": "v.taqqoslamoq, solishtirmoq"
     },
     {
       "id": "E1-12-6",
@@ -1844,7 +1844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 6,
       "ko": "judge",
-      "uz": "judge"
+      "uz": "baho bermoq"
     },
     {
       "id": "E1-12-7",
@@ -1900,7 +1900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 13,
       "ko": "profit",
-      "uz": "profit"
+      "uz": "foyda"
     },
     {
       "id": "E1-12-14",
@@ -1916,7 +1916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 15,
       "ko": "shape",
-      "uz": "shape"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-12-16",
@@ -1964,7 +1964,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 1,
       "ko": "burn",
-      "uz": "burn"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-13-2",
@@ -1972,7 +1972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 2,
       "ko": "cell",
-      "uz": "cell"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-13-3",
@@ -2020,7 +2020,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 8,
       "ko": "feed",
-      "uz": "feed"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-13-9",
@@ -2028,7 +2028,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 9,
       "ko": "hole",
-      "uz": "hole"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-13-10",
@@ -2036,7 +2036,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 10,
       "ko": "increase",
-      "uz": "increase"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-13-11",
@@ -2044,7 +2044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 11,
       "ko": "lord",
-      "uz": "lord"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-13-12",
@@ -2060,7 +2060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 13,
       "ko": "position",
-      "uz": "position"
+      "uz": "pozitsiya, holat"
     },
     {
       "id": "E1-13-14",
@@ -2068,7 +2068,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 14,
       "ko": "raise",
-      "uz": "raise"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-13-15",
@@ -2084,7 +2084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 16,
       "ko": "sight",
-      "uz": "sight"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-13-17",
@@ -2100,7 +2100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 18,
       "ko": "structure",
-      "uz": "structure"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-13-19",
@@ -2116,7 +2116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 0,
       "ko": "coach",
-      "uz": "coach"
+      "uz": "murabbiy, trener"
     },
     {
       "id": "E1-14-1",
@@ -2124,7 +2124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 1,
       "ko": "control",
-      "uz": "control"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-14-2",
@@ -2148,7 +2148,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 4,
       "ko": "exam",
-      "uz": "imtihon"
+      "uz": "n.imtihon"
     },
     {
       "id": "E1-14-5",
@@ -2228,7 +2228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 14,
       "ko": "scene",
-      "uz": "scene"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-14-15",
@@ -2236,7 +2236,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 15,
       "ko": "sheet",
-      "uz": "sheet"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-14-16",
@@ -2252,7 +2252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 17,
       "ko": "store",
-      "uz": "store"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-14-18",
@@ -2276,7 +2276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 0,
       "ko": "across",
-      "uz": "across"
+      "uz": "narigi tomoniga/-da"
     },
     {
       "id": "E1-15-1",
@@ -2284,7 +2284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 1,
       "ko": "breathe",
-      "uz": "breathe"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-15-2",
@@ -2324,7 +2324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 6,
       "ko": "fear",
-      "uz": "qo'rquv, vahima"
+      "uz": "n.qo'rquv, vahima"
     },
     {
       "id": "E1-15-7",
@@ -2364,7 +2364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 11,
       "ko": "observe",
-      "uz": "observe"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-15-12",
@@ -2388,7 +2388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 14,
       "ko": "race",
-      "uz": "race"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-15-15",
@@ -2420,7 +2420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 18,
       "ko": "wonder",
-      "uz": "wonder"
+      "uz": "bilishni xoxlamoq"
     },
     {
       "id": "E1-15-19",
@@ -2444,7 +2444,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 1,
       "ko": "ancient",
-      "uz": "ancient"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-16-2",
@@ -2452,7 +2452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 2,
       "ko": "board",
-      "uz": "board"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-16-3",
@@ -2468,7 +2468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 4,
       "ko": "clue",
-      "uz": "clue"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-16-5",
@@ -2476,7 +2476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 5,
       "ko": "concert",
-      "uz": "concert"
+      "uz": "konsert"
     },
     {
       "id": "E1-16-6",
@@ -2500,7 +2500,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 8,
       "ko": "exist",
-      "uz": "exist"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-16-9",
@@ -2532,7 +2532,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 12,
       "ko": "maybe",
-      "uz": "maybe"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-16-13",
@@ -2540,7 +2540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 13,
       "ko": "officer",
-      "uz": "officer"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-16-14",
@@ -2572,7 +2572,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 17,
       "ko": "publish",
-      "uz": "publish"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-16-18",
@@ -2612,7 +2612,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 2,
       "ko": "beat",
-      "uz": "beat"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-17-3",
@@ -2644,7 +2644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 6,
       "ko": "disappear",
-      "uz": "disappear"
+      "uz": "ko'rinmay ketmoq; nari ketmoq"
     },
     {
       "id": "E1-17-7",
@@ -2668,7 +2668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 9,
       "ko": "flow",
-      "uz": "flow"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-17-10",
@@ -2676,7 +2676,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 10,
       "ko": "forward",
-      "uz": "forward"
+      "uz": "oldinga"
     },
     {
       "id": "E1-17-11",
@@ -2708,7 +2708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 14,
       "ko": "puddle",
-      "uz": "puddle"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-17-15",
@@ -2756,7 +2756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 0,
       "ko": "argue",
-      "uz": "V. tortishmoq, janjallashmoq"
+      "uz": "tortishmoq, janjallashmoq"
     },
     {
       "id": "E1-18-1",
@@ -2764,7 +2764,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 1,
       "ko": "communicate",
-      "uz": "suhbat qurmoq"
+      "uz": "v.suhbat qurmoq"
     },
     {
       "id": "E1-18-2",
@@ -2780,7 +2780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 3,
       "ko": "depend",
-      "uz": "depend"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-18-4",
@@ -2804,7 +2804,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 6,
       "ko": "exact",
-      "uz": "exact"
+      "uz": "aniq"
     },
     {
       "id": "E1-18-7",
@@ -2812,7 +2812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 7,
       "ko": "fresh",
-      "uz": "fresh"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-18-8",
@@ -2836,7 +2836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 10,
       "ko": "item",
-      "uz": "item"
+      "uz": "buyum, narsa"
     },
     {
       "id": "E1-18-11",
@@ -2844,7 +2844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 11,
       "ko": "offer",
-      "uz": "offer"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-18-12",
@@ -2892,7 +2892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 17,
       "ko": "select",
-      "uz": "select"
+      "uz": "tanlamoq"
     },
     {
       "id": "E1-18-18",
@@ -2908,7 +2908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 19,
       "ko": "treat",
-      "uz": "treat"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-19-0",
@@ -2964,7 +2964,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 6,
       "ko": "explore",
-      "uz": "explore"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-19-7",
@@ -3012,7 +3012,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 12,
       "ko": "lawyer",
-      "uz": "lawyer"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-19-13",
@@ -3020,7 +3020,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 13,
       "ko": "mention",
-      "uz": "V. suhbatlashmoq; ta'kidlamoq"
+      "uz": "suhbatlashmoq; ta'kidlamoq"
     },
     {
       "id": "E1-19-14",
@@ -3036,7 +3036,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 15,
       "ko": "social",
-      "uz": "social"
+      "uz": "ijtimoiy"
     },
     {
       "id": "E1-19-16",
@@ -3076,7 +3076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 0,
       "ko": "achieve",
-      "uz": "achieve"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-20-1",
@@ -3092,7 +3092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 2,
       "ko": "already",
-      "uz": "already"
+      "uz": "allaqachon"
     },
     {
       "id": "E1-20-3",
@@ -3108,7 +3108,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 4,
       "ko": "bit",
-      "uz": "bit"
+      "uz": "bo'lak, parcha, burda"
     },
     {
       "id": "E1-20-5",
@@ -3124,7 +3124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 6,
       "ko": "destroy",
-      "uz": "destroy"
+      "uz": "vayron qilmoq, xarob qilmoq"
     },
     {
       "id": "E1-20-7",
@@ -3164,7 +3164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 11,
       "ko": "meat",
-      "uz": "meat"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-20-12",
@@ -3180,7 +3180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 13,
       "ko": "real",
-      "uz": "real"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-20-14",
@@ -3188,7 +3188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 14,
       "ko": "reflect",
-      "uz": "reflect"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-20-15",
@@ -3204,7 +3204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 16,
       "ko": "serve",
-      "uz": "serve"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-20-17",
@@ -3220,7 +3220,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 18,
       "ko": "war",
-      "uz": "war"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-20-19",
@@ -3236,7 +3236,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 0,
       "ko": "appear",
-      "uz": "appear"
+      "uz": "dek ko'rinmoq"
     },
     {
       "id": "E1-21-1",
@@ -3268,7 +3268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 4,
       "ko": "clerk",
-      "uz": "clerk"
+      "uz": "do'kon yordamchisi"
     },
     {
       "id": "E1-21-5",
@@ -3276,7 +3276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 5,
       "ko": "effort",
-      "uz": "effort"
+      "uz": "harakat, urinish"
     },
     {
       "id": "E1-21-6",
@@ -3292,7 +3292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 7,
       "ko": "excellent",
-      "uz": "excellent"
+      "uz": "juda yaxshi, a'lo"
     },
     {
       "id": "E1-21-8",
@@ -3308,7 +3308,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 9,
       "ko": "hurry",
-      "uz": "hurry"
+      "uz": "shoshilmoq"
     },
     {
       "id": "E1-21-10",
@@ -3332,7 +3332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 12,
       "ko": "leave",
-      "uz": "leave"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-21-13",
@@ -3348,7 +3348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 14,
       "ko": "nurse",
-      "uz": "hamshira"
+      "uz": "n.hamshira"
     },
     {
       "id": "E1-21-15",
@@ -3364,7 +3364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 16,
       "ko": "pain",
-      "uz": "pain"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-21-17",
@@ -3404,7 +3404,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 1,
       "ko": "amaze",
-      "uz": "amaze"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-22-2",
@@ -3412,7 +3412,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 2,
       "ko": "charge",
-      "uz": "narx"
+      "uz": "n.narx"
     },
     {
       "id": "E1-22-3",
@@ -3452,7 +3452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 7,
       "ko": "earn",
-      "uz": "* pul ishlab topmoq"
+      "uz": "pul ishlab topmoq"
     },
     {
       "id": "E1-22-8",
@@ -3476,7 +3476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 10,
       "ko": "manage",
-      "uz": "manage"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-22-11",
@@ -3492,7 +3492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 12,
       "ko": "occur",
-      "uz": "occur"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-22-13",
@@ -3516,7 +3516,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 15,
       "ko": "receive",
-      "uz": "* olmoq, qabul qilib olmoq"
+      "uz": "olmoq, qabul qilib olmoq"
     },
     {
       "id": "E1-22-16",
@@ -3532,7 +3532,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 17,
       "ko": "set",
-      "uz": "* qo'ymoq"
+      "uz": "qo'ymoq"
     },
     {
       "id": "E1-22-18",
@@ -3540,7 +3540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 18,
       "ko": "steal",
-      "uz": "steal"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-22-19",
@@ -3612,7 +3612,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 7,
       "ko": "match",
-      "uz": "match"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-23-8",
@@ -3636,7 +3636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 10,
       "ko": "passenger",
-      "uz": "passenger"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-23-11",
@@ -3652,7 +3652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 12,
       "ko": "poem",
-      "uz": "poem"
+      "uz": "sher, to'rtlik"
     },
     {
       "id": "E1-23-13",
@@ -3668,7 +3668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 14,
       "ko": "remove",
-      "uz": "* olib tashlamoq"
+      "uz": "olib tashlamoq"
     },
     {
       "id": "E1-23-15",
@@ -3676,7 +3676,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 15,
       "ko": "safety",
-      "uz": "safety"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-23-16",
@@ -3700,7 +3700,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 18,
       "ko": "swim",
-      "uz": "suzmoq, cho'milmoq"
+      "uz": "v.suzmoq, cho'milmoq"
     },
     {
       "id": "E1-23-19",
@@ -3716,7 +3716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 0,
       "ko": "block",
-      "uz": "block"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-24-1",
@@ -3724,7 +3724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 1,
       "ko": "cheer",
-      "uz": "cheer"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-24-2",
@@ -3732,7 +3732,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 2,
       "ko": "complex",
-      "uz": "complex"
+      "uz": "murakkab, mushkul"
     },
     {
       "id": "E1-24-3",
@@ -3740,7 +3740,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 3,
       "ko": "critic",
-      "uz": "critic"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-24-4",
@@ -3756,7 +3756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 5,
       "ko": "exercise",
-      "uz": "exercise"
+      "uz": "mashq qilmoq"
     },
     {
       "id": "E1-24-6",
@@ -3772,7 +3772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 7,
       "ko": "friendship",
-      "uz": "do'stlik"
+      "uz": "n.do'stlik"
     },
     {
       "id": "E1-24-8",
@@ -3796,7 +3796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 10,
       "ko": "passage",
-      "uz": "passage"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-24-11",
@@ -3812,7 +3812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 12,
       "ko": "pressure",
-      "uz": "bosim"
+      "uz": "n.bosim"
     },
     {
       "id": "E1-24-13",
@@ -3868,7 +3868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 19,
       "ko": "unite",
-      "uz": "birlashmoq"
+      "uz": "v.birlashmoq"
     },
     {
       "id": "E1-25-0",
@@ -3876,7 +3876,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 0,
       "ko": "associate",
-      "uz": "associate"
+      "uz": "/.bog'lamoq"
     },
     {
       "id": "E1-25-1",
@@ -3884,7 +3884,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 1,
       "ko": "environment",
-      "uz": "environment"
+      "uz": "tabiat, atrof-muhit"
     },
     {
       "id": "E1-25-2",
@@ -3892,7 +3892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 2,
       "ko": "factory",
-      "uz": "factory"
+      "uz": "fabrika, zavod"
     },
     {
       "id": "E1-25-3",
@@ -3900,7 +3900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 3,
       "ko": "feature",
-      "uz": "feature"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-25-4",
@@ -3908,7 +3908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 4,
       "ko": "instance",
-      "uz": "instance"
+      "uz": "namuna, misol"
     },
     {
       "id": "E1-25-5",
@@ -3916,7 +3916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 5,
       "ko": "involve",
-      "uz": "involve"
+      "uz": "jalb etmoq"
     },
     {
       "id": "E1-25-6",
@@ -3924,7 +3924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 6,
       "ko": "medicine",
-      "uz": "medicine"
+      "uz": "dori-darmon"
     },
     {
       "id": "E1-25-7",
@@ -3932,7 +3932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 7,
       "ko": "mix",
-      "uz": "mix"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-25-8",
@@ -3940,7 +3940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 8,
       "ko": "organize",
-      "uz": "organize"
+      "uz": "tashkillashtirmoq"
     },
     {
       "id": "E1-25-9",
@@ -3948,7 +3948,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 9,
       "ko": "period",
-      "uz": "period"
+      "uz": "davr, zamon"
     },
     {
       "id": "E1-25-10",
@@ -3972,7 +3972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 12,
       "ko": "range",
-      "uz": "range"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-25-13",
@@ -3980,7 +3980,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 13,
       "ko": "recognize",
-      "uz": "recognize"
+      "uz": "tanimoq, bilmoq"
     },
     {
       "id": "E1-25-14",
@@ -3988,7 +3988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 14,
       "ko": "regular",
-      "uz": "regular"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-25-15",
@@ -3996,7 +3996,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 15,
       "ko": "sign",
-      "uz": "belgi, ishora"
+      "uz": "n.belgi, ishora"
     },
     {
       "id": "E1-25-16",
@@ -4036,7 +4036,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 0,
       "ko": "advice",
-      "uz": "advice"
+      "uz": "maslahat"
     },
     {
       "id": "E1-26-1",
@@ -4044,7 +4044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 1,
       "ko": "along",
-      "uz": "along"
+      "uz": "] prep.bo'ylab"
     },
     {
       "id": "E1-26-2",
@@ -4052,7 +4052,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 2,
       "ko": "attention",
-      "uz": "attention"
+      "uz": "diqqat, e'tibor"
     },
     {
       "id": "E1-26-3",
@@ -4060,7 +4060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 3,
       "ko": "attract",
-      "uz": "attract"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-26-4",
@@ -4092,7 +4092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 7,
       "ko": "further",
-      "uz": "further"
+      "uz": "uzunroq, uzoqroq"
     },
     {
       "id": "E1-26-8",
@@ -4116,7 +4116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 10,
       "ko": "neither",
-      "uz": "neither"
+      "uz": "hech qaysisi, hech biri"
     },
     {
       "id": "E1-26-11",
@@ -4140,7 +4140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 13,
       "ko": "prove",
-      "uz": "prove"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-26-14",
@@ -4148,7 +4148,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 14,
       "ko": "react",
-      "uz": "V. hodisaga munosabat bildirmoq"
+      "uz": "hodisaga munosabat bildirmoq"
     },
     {
       "id": "E1-26-15",
@@ -4172,7 +4172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 17,
       "ko": "society",
-      "uz": "society"
+      "uz": "jamiyat"
     },
     {
       "id": "E1-26-18",
@@ -4212,7 +4212,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 2,
       "ko": "coast",
-      "uz": "coast"
+      "uz": "sohil, qirg'oq"
     },
     {
       "id": "E1-27-3",
@@ -4228,7 +4228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 4,
       "ko": "desert",
-      "uz": "desert"
+      "uz": "n.cho'l"
     },
     {
       "id": "E1-27-5",
@@ -4252,7 +4252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 7,
       "ko": "examine",
-      "uz": "V. tekshirib ko'rmoq"
+      "uz": "tekshirib ko'rmoq"
     },
     {
       "id": "E1-27-8",
@@ -4260,7 +4260,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 8,
       "ko": "false",
-      "uz": "false"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-27-9",
@@ -4268,7 +4268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 9,
       "ko": "gift",
-      "uz": "gift"
+      "uz": "n."
     },
     {
       "id": "E1-27-10",
@@ -4276,7 +4276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 10,
       "ko": "hunger",
-      "uz": "hunger"
+      "uz": "ochlik"
     },
     {
       "id": "E1-27-11",
@@ -4292,7 +4292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 12,
       "ko": "journey",
-      "uz": "journey"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-27-13",
@@ -4372,7 +4372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 2,
       "ko": "boring",
-      "uz": "boring"
+      "uz": "] adj. zeriklarli"
     },
     {
       "id": "E1-28-3",
@@ -4380,7 +4380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 3,
       "ko": "cancel",
-      "uz": "cancel"
+      "uz": "bekor qilmoq"
     },
     {
       "id": "E1-28-4",
@@ -4412,7 +4412,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 7,
       "ko": "list",
-      "uz": "list"
+      "uz": "ro'yhat"
     },
     {
       "id": "E1-28-8",
@@ -4452,7 +4452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 12,
       "ko": "predict",
-      "uz": "predict"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-28-13",
@@ -4460,7 +4460,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 13,
       "ko": "professor",
-      "uz": "professor"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-28-14",
@@ -4468,7 +4468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 14,
       "ko": "rush",
-      "uz": "rush"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-28-15",
@@ -4484,7 +4484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 16,
       "ko": "share",
-      "uz": "share"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-28-17",
@@ -4556,7 +4556,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 5,
       "ko": "cool",
-      "uz": "cool"
+      "uz": "salqin, jindak sovuq"
     },
     {
       "id": "E1-29-6",
@@ -4564,7 +4564,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 6,
       "ko": "gain",
-      "uz": "gain"
+      "uz": "v.olmoq, oshirmoq"
     },
     {
       "id": "E1-29-7",
@@ -4596,7 +4596,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 10,
       "ko": "mean",
-      "uz": "mean"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-29-11",
@@ -4628,7 +4628,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 14,
       "ko": "respect",
-      "uz": "respect"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-29-15",
@@ -4636,7 +4636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 15,
       "ko": "rich",
-      "uz": "rich"
+      "uz": "boy, badavlat"
     },
     {
       "id": "E1-29-16",
@@ -4644,7 +4644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 16,
       "ko": "skill",
-      "uz": "skill"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-29-17",
@@ -4668,7 +4668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 19,
       "ko": "vote",
-      "uz": "V. ovoz bermoq"
+      "uz": "ovoz bermoq"
     },
     {
       "id": "E1-30-0",
@@ -4700,7 +4700,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 3,
       "ko": "belief",
-      "uz": "belief"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-30-4",
@@ -4716,7 +4716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 5,
       "ko": "common",
-      "uz": "common"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-30-6",
@@ -4756,7 +4756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 10,
       "ko": "honesty",
-      "uz": "honesty"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-30-11",
@@ -4772,7 +4772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 12,
       "ko": "independent",
-      "uz": "independent"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E1-30-13",
@@ -4812,7 +4812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 17,
       "ko": "scan",
-      "uz": "scan"
+      "uz": "qarab chiqmoq"
     },
     {
       "id": "E1-30-18",
@@ -4820,7 +4820,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 18,
       "ko": "section",
-      "uz": "section"
+      "uz": "qism, bo'lim"
     },
     {
       "id": "E1-30-19",
@@ -4836,7 +4836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 0,
       "ko": "anxious",
-      "uz": "anxious"
+      "uz": "xavotirlangn, tashvishlangan"
     },
     {
       "id": "E2-1-1",
@@ -4844,7 +4844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 1,
       "ko": "awful",
-      "uz": "awful"
+      "uz": "juda yomon"
     },
     {
       "id": "E2-1-2",
@@ -4852,7 +4852,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 2,
       "ko": "consist",
-      "uz": "consist"
+      "uz": "iborat bo'lmoq"
     },
     {
       "id": "E2-1-3",
@@ -4860,7 +4860,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 3,
       "ko": "desire",
-      "uz": "desire"
+      "uz": "xoxlamoq, istamoq"
     },
     {
       "id": "E2-1-4",
@@ -4868,7 +4868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 4,
       "ko": "eager",
-      "uz": "eager"
+      "uz": "chanqoq, sabrsiz"
     },
     {
       "id": "E2-1-5",
@@ -4876,7 +4876,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 5,
       "ko": "household",
-      "uz": "household"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-1-6",
@@ -4884,7 +4884,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 6,
       "ko": "intent",
-      "uz": "intent"
+      "uz": "niyat, maqsad"
     },
     {
       "id": "E2-1-7",
@@ -4892,7 +4892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 7,
       "ko": "landscape",
-      "uz": "landscape"
+      "uz": "landshaft, manzara"
     },
     {
       "id": "E2-1-8",
@@ -4900,7 +4900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 8,
       "ko": "lift",
-      "uz": "lift"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-1-9",
@@ -4908,7 +4908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 9,
       "ko": "load",
-      "uz": "load"
+      "uz": "yuklamoq"
     },
     {
       "id": "E2-1-10",
@@ -4916,7 +4916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 10,
       "ko": "mm",
-      "uz": "mm"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-1-11",
@@ -4924,7 +4924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 11,
       "ko": "wm",
-      "uz": "wm"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-1-12",
@@ -4932,7 +4932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 12,
       "ko": "lung",
-      "uz": "lung"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-1-13",
@@ -4988,7 +4988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 19,
       "ko": "seek",
-      "uz": "seek"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-1-20",
@@ -5004,7 +5004,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 21,
       "ko": "spill",
-      "uz": "spill"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-2-0",
@@ -5012,7 +5012,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 0,
       "ko": "bring",
-      "uz": "bring"
+      "uz": "keltirmoq, olib kelmoq"
     },
     {
       "id": "E2-2-1",
@@ -5020,7 +5020,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 1,
       "ko": "castle",
-      "uz": "castle"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-2-2",
@@ -5044,7 +5044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 4,
       "ko": "ensure",
-      "uz": "ensure"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-2-5",
@@ -5068,7 +5068,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 7,
       "ko": "land",
-      "uz": "land"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-2-8",
@@ -5124,7 +5124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 14,
       "ko": "steam",
-      "uz": "steam"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-2-15",
@@ -5132,7 +5132,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 15,
       "ko": "submit",
-      "uz": "submit"
+      "uz": "bo'ysunmoq, aytganini qilmoq"
     },
     {
       "id": "E2-2-16",
@@ -5156,7 +5156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 18,
       "ko": "weed",
-      "uz": "weed"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-2-19",
@@ -5164,7 +5164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 19,
       "ko": "wing",
-      "uz": "wing"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-3-0",
@@ -5172,7 +5172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 0,
       "ko": "arrow",
-      "uz": "arrow"
+      "uz": "o'q, yoy"
     },
     {
       "id": "E2-3-1",
@@ -5188,7 +5188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 2,
       "ko": "bow",
-      "uz": "bow"
+      "uz": "kamon"
     },
     {
       "id": "E2-3-3",
@@ -5204,7 +5204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 4,
       "ko": "chief",
-      "uz": "chief"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-3-5",
@@ -5252,7 +5252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 10,
       "ko": "laughter",
-      "uz": "laughter"
+      "uz": "kulgi, shodlik"
     },
     {
       "id": "E2-3-11",
@@ -5276,7 +5276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 13,
       "ko": "obey",
-      "uz": "bo'ysunmoq, itoat etmoq"
+      "uz": "v.bo'ysunmoq, itoat etmoq"
     },
     {
       "id": "E2-3-14",
@@ -5284,7 +5284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 14,
       "ko": "secure",
-      "uz": "V. olmoq, qo'lga kiritmoq"
+      "uz": "olmoq, qo'lga kiritmoq"
     },
     {
       "id": "E2-3-15",
@@ -5300,7 +5300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 16,
       "ko": "trust",
-      "uz": "trust"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-3-17",
@@ -5308,7 +5308,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 17,
       "ko": "twist",
-      "uz": "twist"
+      "uz": "aylantirib bog'lamoq"
     },
     {
       "id": "E2-3-18",
@@ -5316,7 +5316,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 18,
       "ko": "unless",
-      "uz": "unless"
+      "uz": "magan taqdirda"
     },
     {
       "id": "E2-3-19",
@@ -5324,7 +5324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 19,
       "ko": "weapon",
-      "uz": "weapon"
+      "uz": "qurol-yarog'"
     },
     {
       "id": "E2-4-0",
@@ -5332,7 +5332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 0,
       "ko": "chest",
-      "uz": "chest"
+      "uz": "bag'r, ko'ks"
     },
     {
       "id": "E2-4-1",
@@ -5340,7 +5340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 1,
       "ko": "confidence",
-      "uz": "confidence"
+      "uz": "ishonch, dadillik"
     },
     {
       "id": "E2-4-2",
@@ -5348,7 +5348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 2,
       "ko": "consequence",
-      "uz": "consequence"
+      "uz": "natija, oqibat"
     },
     {
       "id": "E2-4-3",
@@ -5356,7 +5356,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 3,
       "ko": "disaster",
-      "uz": "disaster"
+      "uz": "falokat, halokat"
     },
     {
       "id": "E2-4-4",
@@ -5364,7 +5364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 4,
       "ko": "disturb",
-      "uz": "disturb"
+      "uz": "v.tashvishga solmoq"
     },
     {
       "id": "E2-4-5",
@@ -5372,7 +5372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 5,
       "ko": "estimate",
-      "uz": "estimate"
+      "uz": "tahminan hisoblamoq"
     },
     {
       "id": "E2-4-6",
@@ -5380,7 +5380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 6,
       "ko": "honor",
-      "uz": "honor"
+      "uz": "sharaflamoq, hurmat qilmoq"
     },
     {
       "id": "E2-4-7",
@@ -5404,7 +5404,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 9,
       "ko": "narrow",
-      "uz": "narrow"
+      "uz": "tor"
     },
     {
       "id": "E2-4-10",
@@ -5412,7 +5412,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 10,
       "ko": "pale",
-      "uz": "pale"
+      "uz": "xira"
     },
     {
       "id": "E2-4-11",
@@ -5420,7 +5420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 11,
       "ko": "rough",
-      "uz": "rough"
+      "uz": "g'adir-budur, dag'al"
     },
     {
       "id": "E2-4-12",
@@ -5428,7 +5428,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 12,
       "ko": "satisfy",
-      "uz": "satisfy"
+      "uz": "qoniqtirmoq, mamnun qilmoq"
     },
     {
       "id": "E2-4-13",
@@ -5436,7 +5436,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 13,
       "ko": "scream",
-      "uz": "scream"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-4-14",
@@ -5444,7 +5444,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 14,
       "ko": "sensitive",
-      "uz": "sensitive"
+      "uz": "adj.sezuvchan, ta'sirchan"
     },
     {
       "id": "E2-4-15",
@@ -5452,7 +5452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 15,
       "ko": "shade",
-      "uz": "shade"
+      "uz": "soya"
     },
     {
       "id": "E2-4-16",
@@ -5460,7 +5460,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 16,
       "ko": "supplement",
-      "uz": "supplement"
+      "uz": "to'ldirmoq, qo'shmoq"
     },
     {
       "id": "E2-4-17",
@@ -5468,7 +5468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 17,
       "ko": "terror",
-      "uz": "terror"
+      "uz": "dahshat, qo'rquv"
     },
     {
       "id": "E2-4-18",
@@ -5476,7 +5476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 18,
       "ko": "threat",
-      "uz": "threat"
+      "uz": "xatar, xavf"
     },
     {
       "id": "E2-4-19",
@@ -5484,7 +5484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 19,
       "ko": "victim",
-      "uz": "victim"
+      "uz": "h. qurbon"
     },
     {
       "id": "E2-5-0",
@@ -5508,7 +5508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 2,
       "ko": "boot",
-      "uz": "boot"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-5-3",
@@ -5580,7 +5580,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 11,
       "ko": "pure",
-      "uz": "pure"
+      "uz": "sof, musaffo"
     },
     {
       "id": "E2-5-12",
@@ -5612,7 +5612,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 15,
       "ko": "sink",
-      "uz": "V. cho'kmoq"
+      "uz": "cho'kmoq"
     },
     {
       "id": "E2-5-16",
@@ -5644,7 +5644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 19,
       "ko": "wrap",
-      "uz": "wrap"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-6-0",
@@ -5660,7 +5660,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 1,
       "ko": "anger",
-      "uz": "anger"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-6-2",
@@ -5676,7 +5676,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 3,
       "ko": "brief",
-      "uz": "brief"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-6-4",
@@ -5684,7 +5684,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 4,
       "ko": "chase",
-      "uz": "chase"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-6-5",
@@ -5716,7 +5716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 8,
       "ko": "favor",
-      "uz": "yordam, muruvvat"
+      "uz": "n.yordam, muruvvat"
     },
     {
       "id": "E2-6-9",
@@ -5724,7 +5724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 9,
       "ko": "fee",
-      "uz": "fee"
+      "uz": "to'lov, badal"
     },
     {
       "id": "E2-6-10",
@@ -5732,7 +5732,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 10,
       "ko": "forever",
-      "uz": "forever"
+      "uz": "abadiy, umrbod"
     },
     {
       "id": "E2-6-11",
@@ -5740,7 +5740,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 11,
       "ko": "guy",
-      "uz": "guy"
+      "uz": "erkak kishi"
     },
     {
       "id": "E2-6-12",
@@ -5748,7 +5748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 12,
       "ko": "lovely",
-      "uz": "lovely"
+      "uz": "yoqimli, go'zal"
     },
     {
       "id": "E2-6-13",
@@ -5756,7 +5756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 13,
       "ko": "mood",
-      "uz": "mood"
+      "uz": "kayfiyat"
     },
     {
       "id": "E2-6-14",
@@ -5764,7 +5764,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 14,
       "ko": "palace",
-      "uz": "palace"
+      "uz": "qasr, saroy"
     },
     {
       "id": "E2-6-15",
@@ -5772,7 +5772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 15,
       "ko": "permit",
-      "uz": "permit"
+      "uz": "ruxsat etmoq"
     },
     {
       "id": "E2-6-16",
@@ -5780,7 +5780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 16,
       "ko": "protest",
-      "uz": "protest"
+      "uz": "norozilik bildirmoq"
     },
     {
       "id": "E2-6-17",
@@ -5788,7 +5788,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 17,
       "ko": "sculpture",
-      "uz": "sculpture"
+      "uz": "haykal"
     },
     {
       "id": "E2-6-18",
@@ -5796,7 +5796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 18,
       "ko": "tribe",
-      "uz": "tribe"
+      "uz": "qabila"
     },
     {
       "id": "E2-6-19",
@@ -5804,7 +5804,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 19,
       "ko": "youth",
-      "uz": "youth"
+      "uz": "yoshlik payt"
     },
     {
       "id": "E2-7-0",
@@ -5836,7 +5836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 3,
       "ko": "colleague",
-      "uz": "colleague"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-7-4",
@@ -5844,7 +5844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 4,
       "ko": "colony",
-      "uz": "koloniya, mustamlaka"
+      "uz": "n.koloniya, mustamlaka"
     },
     {
       "id": "E2-7-5",
@@ -5852,7 +5852,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 5,
       "ko": "debate",
-      "uz": "debate"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-7-6",
@@ -5892,7 +5892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 10,
       "ko": "mission",
-      "uz": "mission"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-7-11",
@@ -5916,7 +5916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 13,
       "ko": "overseas",
-      "uz": "overseas"
+      "uz": "okean orti"
     },
     {
       "id": "E2-7-14",
@@ -5932,7 +5932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 15,
       "ko": "route",
-      "uz": "marshrut, yo'nalish"
+      "uz": "n.marshrut, yo'nalish"
     },
     {
       "id": "E2-7-16",
@@ -5940,7 +5940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 16,
       "ko": "ruins",
-      "uz": "ruins"
+      "uz": "xaroba"
     },
     {
       "id": "E2-7-17",
@@ -5956,7 +5956,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 18,
       "ko": "significant",
-      "uz": "significant"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-7-19",
@@ -5972,7 +5972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 0,
       "ko": "broad",
-      "uz": "broad"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-8-1",
@@ -5980,7 +5980,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 1,
       "ko": "bush",
-      "uz": "bush"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-8-2",
@@ -5996,7 +5996,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 3,
       "ko": "cheat",
-      "uz": "cheat"
+      "uz": "g'irromlik qilmoq"
     },
     {
       "id": "E2-8-4",
@@ -6052,7 +6052,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 10,
       "ko": "delight",
-      "uz": "delight"
+      "uz": "zavq, shavq"
     },
     {
       "id": "E2-8-11",
@@ -6060,7 +6060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 11,
       "ko": "destination",
-      "uz": "destination"
+      "uz": "manzil"
     },
     {
       "id": "E2-8-12",
@@ -6068,7 +6068,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 12,
       "ko": "dictate",
-      "uz": "dictate"
+      "uz": "aytib yozdirmoq"
     },
     {
       "id": "E2-8-13",
@@ -6076,7 +6076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 13,
       "ko": "edge",
-      "uz": "edge"
+      "uz": "chet, qirra"
     },
     {
       "id": "E2-8-14",
@@ -6084,7 +6084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 14,
       "ko": "path",
-      "uz": "path"
+      "uz": "so'qmoq"
     },
     {
       "id": "E2-8-15",
@@ -6092,7 +6092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 15,
       "ko": "resort",
-      "uz": "resort"
+      "uz": "asos qilib olmoq, asoslanmoq"
     },
     {
       "id": "E2-8-16",
@@ -6100,7 +6100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 16,
       "ko": "shadow",
-      "uz": "shadow"
+      "uz": "soya, ko'lanka"
     },
     {
       "id": "E2-8-17",
@@ -6108,7 +6108,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 17,
       "ko": "succeed",
-      "uz": "succeed"
+      "uz": "muvaffaqiyat qozonmoq"
     },
     {
       "id": "E2-8-18",
@@ -6116,7 +6116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 18,
       "ko": "suspect",
-      "uz": "suspect"
+      "uz": "-deb hisoblamoq"
     },
     {
       "id": "E2-8-19",
@@ -6124,7 +6124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 19,
       "ko": "valley",
-      "uz": "valley"
+      "uz": "vodiy"
     },
     {
       "id": "E2-9-0",
@@ -6140,7 +6140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 1,
       "ko": "aid",
-      "uz": "aid"
+      "uz": "yordam bermoq"
     },
     {
       "id": "E2-9-2",
@@ -6156,7 +6156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 3,
       "ko": "authority",
-      "uz": "authority"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-9-4",
@@ -6164,7 +6164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 4,
       "ko": "capital",
-      "uz": "capital"
+      "uz": "poytaxt"
     },
     {
       "id": "E2-9-5",
@@ -6180,7 +6180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 6,
       "ko": "defend",
-      "uz": "defend"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-9-7",
@@ -6228,7 +6228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 12,
       "ko": "govern",
-      "uz": "govern"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-9-13",
@@ -6244,7 +6244,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 14,
       "ko": "relieve",
-      "uz": "relieve"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-9-15",
@@ -6292,7 +6292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 0,
       "ko": "citizen",
-      "uz": "citizen"
+      "uz": "fuqaro"
     },
     {
       "id": "E2-10-1",
@@ -6316,7 +6316,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 3,
       "ko": "enormous",
-      "uz": "enormous"
+      "uz": "ulkan, juda katta"
     },
     {
       "id": "E2-10-4",
@@ -6324,7 +6324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 4,
       "ko": "extraordinary",
-      "uz": "extraordinary"
+      "uz": "g'ayritabiiy, turfa"
     },
     {
       "id": "E2-10-5",
@@ -6332,7 +6332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 5,
       "ko": "fog",
-      "uz": "fog"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-10-6",
@@ -6340,7 +6340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 6,
       "ko": "funeral",
-      "uz": "funeral"
+      "uz": "dafn marosimi"
     },
     {
       "id": "E2-10-7",
@@ -6364,7 +6364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 9,
       "ko": "income",
-      "uz": "income"
+      "uz": "daromad"
     },
     {
       "id": "E2-10-10",
@@ -6396,7 +6396,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 13,
       "ko": "reveal",
-      "uz": "reveal"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-10-14",
@@ -6404,7 +6404,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 14,
       "ko": "rid",
-      "uz": "rid"
+      "uz": "xalos qilmoq"
     },
     {
       "id": "E2-10-15",
@@ -6420,7 +6420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 16,
       "ko": "tale",
-      "uz": "tale"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-10-17",
@@ -6428,7 +6428,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 17,
       "ko": "trap",
-      "uz": "trap"
+      "uz": "v.tutqunlikda saqlamoq"
     },
     {
       "id": "E2-10-18",
@@ -6444,7 +6444,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 19,
       "ko": "violent",
-      "uz": "violent"
+      "uz": "zo'ravon, quturgan"
     },
     {
       "id": "E2-11-0",
@@ -6452,7 +6452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 0,
       "ko": "admission",
-      "uz": "admission"
+      "uz": "ruxsat, kirish"
     },
     {
       "id": "E2-11-1",
@@ -6476,7 +6476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 3,
       "ko": "chemistry",
-      "uz": "chemistry"
+      "uz": "kimyo"
     },
     {
       "id": "E2-11-4",
@@ -6484,7 +6484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 4,
       "ko": "despite",
-      "uz": "despite"
+      "uz": "ga qaramasdan"
     },
     {
       "id": "E2-11-5",
@@ -6508,7 +6508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 7,
       "ko": "fame",
-      "uz": "shon-shuhrat, obro'"
+      "uz": "n.shon-shuhrat, obro'"
     },
     {
       "id": "E2-11-8",
@@ -6524,7 +6524,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 9,
       "ko": "genius",
-      "uz": "juda aqlli, ziyrak"
+      "uz": "n.juda aqlli, ziyrak"
     },
     {
       "id": "E2-11-10",
@@ -6548,7 +6548,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 12,
       "ko": "interfere",
-      "uz": "interfere"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-11-13",
@@ -6580,7 +6580,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 16,
       "ko": "shelf",
-      "uz": "shelf"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-11-17",
@@ -6596,7 +6596,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 18,
       "ko": "super",
-      "uz": "super"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-11-19",
@@ -6604,7 +6604,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 19,
       "ko": "wet",
-      "uz": "wet"
+      "uz": "nam, xo'l"
     },
     {
       "id": "E2-12-0",
@@ -6620,7 +6620,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 1,
       "ko": "afford",
-      "uz": "* qurbi yetmoq"
+      "uz": "qurbi yetmoq"
     },
     {
       "id": "E2-12-2",
@@ -6628,7 +6628,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 2,
       "ko": "bake",
-      "uz": "bake"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-12-3",
@@ -6636,7 +6636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 3,
       "ko": "bean",
-      "uz": "no'xat, loviya"
+      "uz": "n.no'xat, loviya"
     },
     {
       "id": "E2-12-4",
@@ -6644,7 +6644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 4,
       "ko": "candle",
-      "uz": "candle"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-12-5",
@@ -6652,7 +6652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 5,
       "ko": "convert",
-      "uz": "convert"
+      "uz": "ga aylantirmoq, ga o'zgartirmoq"
     },
     {
       "id": "E2-12-6",
@@ -6668,7 +6668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 7,
       "ko": "decrease",
-      "uz": "*kamaytirmoq, pasaymoq"
+      "uz": "kamaytirmoq, pasaymoq"
     },
     {
       "id": "E2-12-8",
@@ -6684,7 +6684,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 9,
       "ko": "fund",
-      "uz": "fund"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-12-10",
@@ -6716,7 +6716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 13,
       "ko": "mess",
-      "uz": "mess"
+      "uz": "kir, tartibsizlik"
     },
     {
       "id": "E2-12-14",
@@ -6724,7 +6724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 14,
       "ko": "metal",
-      "uz": "metal"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-12-15",
@@ -6764,7 +6764,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 19,
       "ko": "sue",
-      "uz": "sue"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-13-0",
@@ -6772,7 +6772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 0,
       "ko": "anxiety",
-      "uz": "anxiety"
+      "uz": "tashvish, xavotir"
     },
     {
       "id": "E2-13-1",
@@ -6780,7 +6780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 1,
       "ko": "army",
-      "uz": "army"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-13-2",
@@ -6796,7 +6796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 3,
       "ko": "carve",
-      "uz": "carve"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-13-4",
@@ -6828,7 +6828,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 7,
       "ko": "guarantee",
-      "uz": "guarantee"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-13-8",
@@ -6860,7 +6860,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 11,
       "ko": "lend",
-      "uz": "lend"
+      "uz": "berib turmoq"
     },
     {
       "id": "E2-13-12",
@@ -6868,7 +6868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 12,
       "ko": "peak",
-      "uz": "peak"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-13-13",
@@ -6900,7 +6900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 16,
       "ko": "quit",
-      "uz": "V. to'xtatmoq"
+      "uz": "to'xtatmoq"
     },
     {
       "id": "E2-13-17",
@@ -6924,7 +6924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 19,
       "ko": "tutor",
-      "uz": "tutor"
+      "uz": "repetitor"
     },
     {
       "id": "E2-14-0",
@@ -7004,7 +7004,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 9,
       "ko": "ignore",
-      "uz": "ignore"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-14-10",
@@ -7020,7 +7020,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 11,
       "ko": "physics",
-      "uz": "physics"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-14-12",
@@ -7036,7 +7036,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 13,
       "ko": "remind",
-      "uz": "remind"
+      "uz": "v.eslatmoq"
     },
     {
       "id": "E2-14-14",
@@ -7052,7 +7052,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 15,
       "ko": "severe",
-      "uz": "severe"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-14-16",
@@ -7060,7 +7060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 16,
       "ko": "talent",
-      "uz": "talent"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-14-17",
@@ -7084,7 +7084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 19,
       "ko": "vision",
-      "uz": "ko'rish qobiliyati"
+      "uz": "n.ko'rish qobiliyati"
     },
     {
       "id": "E2-15-0",
@@ -7100,7 +7100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 1,
       "ko": "boss",
-      "uz": "boss"
+      "uz": "ho'jayin"
     },
     {
       "id": "E2-15-2",
@@ -7140,7 +7140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 6,
       "ko": "dig",
-      "uz": "dig"
+      "uz": "yer kovlamoq"
     },
     {
       "id": "E2-15-7",
@@ -7172,7 +7172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 10,
       "ko": "elevate",
-      "uz": "elevate"
+      "uz": "v.balandroqqa qo'ymoq"
     },
     {
       "id": "E2-15-11",
@@ -7180,7 +7180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 11,
       "ko": "flavor",
-      "uz": "flavor"
+      "uz": "ta'm, maza"
     },
     {
       "id": "E2-15-12",
@@ -7188,7 +7188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 12,
       "ko": "foundation",
-      "uz": "foundation"
+      "uz": "jamg'arma"
     },
     {
       "id": "E2-15-13",
@@ -7196,7 +7196,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 13,
       "ko": "generation",
-      "uz": "generation"
+      "uz": "avlod"
     },
     {
       "id": "E2-15-14",
@@ -7204,7 +7204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 14,
       "ko": "handle",
-      "uz": "handle"
+      "uz": "band, tutqich"
     },
     {
       "id": "E2-15-15",
@@ -7212,7 +7212,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 15,
       "ko": "layer",
-      "uz": "layer"
+      "uz": "qatlam, qat"
     },
     {
       "id": "E2-15-16",
@@ -7220,7 +7220,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 16,
       "ko": "mud",
-      "uz": "mud"
+      "uz": "loy"
     },
     {
       "id": "E2-15-17",
@@ -7228,7 +7228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 17,
       "ko": "smooth",
-      "uz": "smooth"
+      "uz": "a. tekis"
     },
     {
       "id": "E2-15-18",
@@ -7236,7 +7236,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 18,
       "ko": "soil",
-      "uz": "soil"
+      "uz": "tuproq"
     },
     {
       "id": "E2-15-19",
@@ -7244,7 +7244,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 19,
       "ko": "unique",
-      "uz": "unique"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-15-20",
@@ -7260,7 +7260,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 21,
       "ko": "deny",
-      "uz": "deny"
+      "uz": "inkor qilmoq"
     },
     {
       "id": "E2-15-22",
@@ -7276,7 +7276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 23,
       "ko": "emphasize",
-      "uz": "emphasize"
+      "uz": "ta'kidlamoq"
     },
     {
       "id": "E2-15-24",
@@ -7284,7 +7284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 24,
       "ko": "fever",
-      "uz": "fever"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-15-25",
@@ -7300,7 +7300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 26,
       "ko": "freeze",
-      "uz": "freeze"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-15-27",
@@ -7308,7 +7308,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 27,
       "ko": "gesture",
-      "uz": "gesture"
+      "uz": "imo-ishora"
     },
     {
       "id": "E2-15-28",
@@ -7340,7 +7340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 31,
       "ko": "moreover",
-      "uz": "moreover"
+      "uz": "bundan tashqari"
     },
     {
       "id": "E2-15-32",
@@ -7372,7 +7372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 35,
       "ko": "rely",
-      "uz": "rely"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-15-36",
@@ -7380,7 +7380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 36,
       "ko": "shock",
-      "uz": "V. hayratda qoldirmoq"
+      "uz": "hayratda qoldirmoq"
     },
     {
       "id": "E2-15-37",
@@ -7388,7 +7388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 37,
       "ko": "shy",
-      "uz": "shy"
+      "uz": "uyatchan, tortinchoq"
     },
     {
       "id": "E2-15-38",
@@ -7412,7 +7412,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 40,
       "ko": "hi",
-      "uz": "hi"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-17-0",
@@ -7420,7 +7420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 0,
       "ko": "aim",
-      "uz": "aim"
+      "uz": "maqsad"
     },
     {
       "id": "E2-17-1",
@@ -7428,7 +7428,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 1,
       "ko": "attach",
-      "uz": "* mahkamlamoq"
+      "uz": "mahkamlamoq"
     },
     {
       "id": "E2-17-2",
@@ -7452,7 +7452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 4,
       "ko": "classic",
-      "uz": "classic"
+      "uz": "odatiy"
     },
     {
       "id": "E2-17-5",
@@ -7460,7 +7460,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 5,
       "ko": "commute",
-      "uz": "*ishgacha uzoq yo'l yurmoq"
+      "uz": "ishgacha uzoq yo'l yurmoq"
     },
     {
       "id": "E2-17-6",
@@ -7508,7 +7508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 11,
       "ko": "height",
-      "uz": "height"
+      "uz": "bo'y"
     },
     {
       "id": "E2-17-12",
@@ -7540,7 +7540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 15,
       "ko": "mechanic",
-      "uz": "mechanic"
+      "uz": "mexanik"
     },
     {
       "id": "E2-17-16",
@@ -7548,7 +7548,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 16,
       "ko": "prime",
-      "uz": "prime"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-17-17",
@@ -7556,7 +7556,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 17,
       "ko": "shift",
-      "uz": "shift"
+      "uz": "joyini o'zgartirmoq"
     },
     {
       "id": "E2-17-18",
@@ -7572,7 +7572,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 19,
       "ko": "sincere",
-      "uz": "sincere"
+      "uz": "samimiy"
     },
     {
       "id": "E2-18-0",
@@ -7604,7 +7604,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 3,
       "ko": "ceiling",
-      "uz": "ceiling"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-18-4",
@@ -7612,7 +7612,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 4,
       "ko": "convince",
-      "uz": "* ishontirmoq"
+      "uz": "ishontirmoq"
     },
     {
       "id": "E2-18-5",
@@ -7620,7 +7620,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 5,
       "ko": "curious",
-      "uz": "curious"
+      "uz": "qiziquvchan, qiziqqon"
     },
     {
       "id": "E2-18-6",
@@ -7628,7 +7628,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 6,
       "ko": "delay",
-      "uz": "delay"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-18-7",
@@ -7652,7 +7652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 9,
       "ko": "faith",
-      "uz": "ishonch"
+      "uz": "n.ishonch"
     },
     {
       "id": "E2-18-10",
@@ -7660,7 +7660,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 10,
       "ko": "grain",
-      "uz": "grain"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-18-11",
@@ -7668,7 +7668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 11,
       "ko": "greet",
-      "uz": "greet"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-18-12",
@@ -7700,7 +7700,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 15,
       "ko": "monk",
-      "uz": "monk"
+      "uz": "k] n. rohib"
     },
     {
       "id": "E2-18-16",
@@ -7708,7 +7708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 16,
       "ko": "odd",
-      "uz": "odd"
+      "uz": "g'alati, g'ayrioddiy"
     },
     {
       "id": "E2-18-17",
@@ -7716,7 +7716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 17,
       "ko": "pause",
-      "uz": "pause"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-18-18",
@@ -7724,7 +7724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 18,
       "ko": "priest",
-      "uz": "priest"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-18-19",
@@ -7748,7 +7748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 1,
       "ko": "beg",
-      "uz": "beg"
+      "uz": "sadaqa so'ramoq"
     },
     {
       "id": "E2-19-2",
@@ -7820,7 +7820,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 10,
       "ko": "interpret",
-      "uz": "interpret"
+      "uz": "izohlamoq, tushuntirib bermoq"
     },
     {
       "id": "E2-19-11",
@@ -7828,7 +7828,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 11,
       "ko": "kindly",
-      "uz": "kindly"
+      "uz": "muloyimlik bilan"
     },
     {
       "id": "E2-19-12",
@@ -7844,7 +7844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 13,
       "ko": "nest",
-      "uz": "nest"
+      "uz": "uya, in"
     },
     {
       "id": "E2-19-14",
@@ -7852,7 +7852,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 14,
       "ko": "origin",
-      "uz": "origin"
+      "uz": "kelib chiqish"
     },
     {
       "id": "E2-19-15",
@@ -7860,7 +7860,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 15,
       "ko": "reception",
-      "uz": "reception"
+      "uz": "to'y marosimi"
     },
     {
       "id": "E2-19-16",
@@ -7868,7 +7868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 16,
       "ko": "reject",
-      "uz": "reject"
+      "uz": "rad etmoq"
     },
     {
       "id": "E2-19-17",
@@ -7900,7 +7900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 0,
       "ko": "accomplish",
-      "uz": "accomplish"
+      "uz": "bajarmoq, a'do etmoq"
     },
     {
       "id": "E2-20-1",
@@ -7908,7 +7908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 1,
       "ko": "approve",
-      "uz": "approve"
+      "uz": "yoqtirmoq, to'g'ri deb qabul qilmoq"
     },
     {
       "id": "E2-20-2",
@@ -7916,7 +7916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 2,
       "ko": "approximate",
-      "uz": "approximate"
+      "uz": "deyarli tog'ri"
     },
     {
       "id": "E2-20-3",
@@ -7924,7 +7924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 3,
       "ko": "barrier",
-      "uz": "barrier"
+      "uz": "to'siq, g'ov"
     },
     {
       "id": "E2-20-4",
@@ -7932,7 +7932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 4,
       "ko": "detect",
-      "uz": "detect"
+      "uz": "sezmoq, bilib qolmoq"
     },
     {
       "id": "E2-20-5",
@@ -7940,7 +7940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 5,
       "ko": "duty",
-      "uz": "duty"
+      "uz": "burch, vazifa"
     },
     {
       "id": "E2-20-6",
@@ -7948,7 +7948,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 6,
       "ko": "elementary",
-      "uz": "elementary"
+      "uz": "boshlang'ich"
     },
     {
       "id": "E2-20-7",
@@ -7956,7 +7956,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 7,
       "ko": "failure",
-      "uz": "failure"
+      "uz": "muvaffaqiyatsizlik"
     },
     {
       "id": "E2-20-8",
@@ -7964,7 +7964,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 8,
       "ko": "gradual",
-      "uz": "gradual"
+      "uz": "bosqichma-bosqich"
     },
     {
       "id": "E2-20-9",
@@ -7972,7 +7972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 9,
       "ko": "immigrant",
-      "uz": "immigrant"
+      "uz": "imigrant"
     },
     {
       "id": "E2-20-10",
@@ -7988,7 +7988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 11,
       "ko": "instant",
-      "uz": "on, lahza"
+      "uz": "n.on, lahza"
     },
     {
       "id": "E2-20-12",
@@ -8012,7 +8012,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 14,
       "ko": "rank",
-      "uz": "rank"
+      "uz": "martaba, unvon"
     },
     {
       "id": "E2-20-15",
@@ -8084,7 +8084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 3,
       "ko": "float",
-      "uz": "V. suv ustida suzmoq"
+      "uz": "suv ustida suzmoq"
     },
     {
       "id": "E2-21-4",
@@ -8116,7 +8116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 7,
       "ko": "miner",
-      "uz": "miner"
+      "uz": "konchi, shaxtyor"
     },
     {
       "id": "E2-21-8",
@@ -8124,7 +8124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 8,
       "ko": "mineral",
-      "uz": "mineral"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-21-9",
@@ -8140,7 +8140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 10,
       "ko": "permission",
-      "uz": "ruxsat"
+      "uz": "n.ruxsat"
     },
     {
       "id": "E2-21-11",
@@ -8156,7 +8156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 12,
       "ko": "presence",
-      "uz": "presence"
+      "uz": "bor bo'lish, mavjudlik"
     },
     {
       "id": "E2-21-13",
@@ -8164,7 +8164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 13,
       "ko": "raw",
-      "uz": "raw"
+      "uz": "xom, pishmagan"
     },
     {
       "id": "E2-21-14",
@@ -8172,7 +8172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 14,
       "ko": "satellite",
-      "uz": "satellite"
+      "uz": "sun'iy yo'ldosh"
     },
     {
       "id": "E2-21-15",
@@ -8180,7 +8180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 15,
       "ko": "scale",
-      "uz": "scale"
+      "uz": "kattalik, ko'lam"
     },
     {
       "id": "E2-21-16",
@@ -8188,7 +8188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 16,
       "ko": "skip",
-      "uz": "skip"
+      "uz": "bajarmaslik, qilmaslik"
     },
     {
       "id": "E2-21-17",
@@ -8196,7 +8196,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 17,
       "ko": "stretch",
-      "uz": "* cho'zmoq"
+      "uz": "cho'zmoq"
     },
     {
       "id": "E2-21-18",
@@ -8204,7 +8204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 18,
       "ko": "telescope",
-      "uz": "telescope"
+      "uz": "teleskop"
     },
     {
       "id": "E2-21-19",
@@ -8220,7 +8220,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 0,
       "ko": "alarm",
-      "uz": "alarm"
+      "uz": "signalizatsiya"
     },
     {
       "id": "E2-22-1",
@@ -8236,7 +8236,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 2,
       "ko": "arrest",
-      "uz": "arrest"
+      "uz": "hibisga olmoq"
     },
     {
       "id": "E2-22-3",
@@ -8244,7 +8244,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 3,
       "ko": "award",
-      "uz": "award"
+      "uz": "mukofot, sovrin"
     },
     {
       "id": "E2-22-4",
@@ -8252,7 +8252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 4,
       "ko": "breed",
-      "uz": "breed"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-22-5",
@@ -8260,7 +8260,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 5,
       "ko": "bucket",
-      "uz": "bucket"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-22-6",
@@ -8268,7 +8268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 6,
       "ko": "contest",
-      "uz": "contest"
+      "uz": "n.musobaqa"
     },
     {
       "id": "E2-22-7",
@@ -8284,7 +8284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 8,
       "ko": "garage",
-      "uz": "garage"
+      "uz": "garaj"
     },
     {
       "id": "E2-22-9",
@@ -8292,7 +8292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 9,
       "ko": "journalist",
-      "uz": "journalist"
+      "uz": "jurnalist"
     },
     {
       "id": "E2-22-10",
@@ -8300,7 +8300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 10,
       "ko": "pup",
-      "uz": "pup"
+      "uz": "kuchuk"
     },
     {
       "id": "E2-22-11",
@@ -8308,7 +8308,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 11,
       "ko": "qualify",
-      "uz": "qualify"
+      "uz": "keyingi bosqichga o'tmoq"
     },
     {
       "id": "E2-22-12",
@@ -8316,7 +8316,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 12,
       "ko": "repair",
-      "uz": "repair"
+      "uz": "ta'mirlamoq, tuzatmoq"
     },
     {
       "id": "E2-22-13",
@@ -8324,7 +8324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 13,
       "ko": "resume",
-      "uz": "resume"
+      "uz": "davom ettirmoq"
     },
     {
       "id": "E2-22-14",
@@ -8332,7 +8332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 14,
       "ko": "rob",
-      "uz": "rob"
+      "uz": "v.o'g'irlamoq"
     },
     {
       "id": "E2-22-15",
@@ -8340,7 +8340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 15,
       "ko": "slip",
-      "uz": "slip"
+      "uz": "v.sirpanib ketmoq"
     },
     {
       "id": "E2-22-16",
@@ -8348,7 +8348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 16,
       "ko": "somewhat",
-      "uz": "somewhat"
+      "uz": "bir oz, andak"
     },
     {
       "id": "E2-22-17",
@@ -8356,7 +8356,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 17,
       "ko": "stable",
-      "uz": "stable"
+      "uz": "adj.mustahkam"
     },
     {
       "id": "E2-22-18",
@@ -8364,7 +8364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 18,
       "ko": "tissue",
-      "uz": "tissue"
+      "uz": "n.salfetka"
     },
     {
       "id": "E2-22-19",
@@ -8372,7 +8372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 19,
       "ko": "yard",
-      "uz": "yard"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-23-0",
@@ -8388,7 +8388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 1,
       "ko": "annoy",
-      "uz": "annoy"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-23-2",
@@ -8452,7 +8452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 9,
       "ko": "heal",
-      "uz": "heal"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-23-10",
@@ -8468,7 +8468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 11,
       "ko": "manner",
-      "uz": "o'zini tutish tarzi"
+      "uz": "n.o'zini tutish tarzi"
     },
     {
       "id": "E2-23-12",
@@ -8484,7 +8484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 13,
       "ko": "roof",
-      "uz": "roof"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-23-14",
@@ -8492,7 +8492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 14,
       "ko": "shortage",
-      "uz": "shortage"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-23-15",
@@ -8508,7 +8508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 16,
       "ko": "stock",
-      "uz": "stock"
+      "uz": "zahira, zapas"
     },
     {
       "id": "E2-23-17",
@@ -8540,7 +8540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 20,
       "ko": "hhhhi",
-      "uz": "hhhhi"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-24-0",
@@ -8564,7 +8564,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 2,
       "ko": "chew",
-      "uz": "chew"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-24-3",
@@ -8636,7 +8636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 11,
       "ko": "nutrient",
-      "uz": "nutrient"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-24-12",
@@ -8644,7 +8644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 12,
       "ko": "overcome",
-      "uz": "ustun kelmoq, yengib o'tmoq"
+      "uz": "v.ustun kelmoq, yengib o'tmoq"
     },
     {
       "id": "E2-24-13",
@@ -8652,7 +8652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 13,
       "ko": "recall",
-      "uz": "recall"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-24-14",
@@ -8660,7 +8660,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 14,
       "ko": "regret",
-      "uz": "* afsuslanmoq, pushaymon qilmoq"
+      "uz": "afsuslanmoq, pushaymon qilmoq"
     },
     {
       "id": "E2-24-15",
@@ -8692,7 +8692,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 18,
       "ko": "tough",
-      "uz": "tough"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-24-19",
@@ -8708,7 +8708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 20,
       "ko": "admit",
-      "uz": "admit"
+      "uz": "tan olmoq"
     },
     {
       "id": "E2-24-21",
@@ -8732,7 +8732,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 23,
       "ko": "cabin",
-      "uz": "cabin"
+      "uz": "kulba"
     },
     {
       "id": "E2-24-24",
@@ -8740,7 +8740,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 24,
       "ko": "cash",
-      "uz": "cash"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-24-25",
@@ -8796,7 +8796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 31,
       "ko": "mere",
-      "uz": "mere"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-24-32",
@@ -8804,7 +8804,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 32,
       "ko": "is",
-      "uz": "is"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-25-0",
@@ -8836,7 +8836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 3,
       "ko": "rude",
-      "uz": "rude"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-25-4",
@@ -8844,7 +8844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 4,
       "ko": "settle",
-      "uz": "settle"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-25-5",
@@ -8868,7 +8868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 7,
       "ko": "yell",
-      "uz": "yell"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-26-0",
@@ -8876,7 +8876,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 0,
       "ko": "accuse",
-      "uz": "accuse"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-26-1",
@@ -8884,7 +8884,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 1,
       "ko": "adjust",
-      "uz": "V. o'zgartirmoq"
+      "uz": "o'zgartirmoq"
     },
     {
       "id": "E2-26-2",
@@ -8892,7 +8892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 2,
       "ko": "amuse",
-      "uz": "amuse"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-26-3",
@@ -8900,7 +8900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 3,
       "ko": "coral",
-      "uz": "coral"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-26-4",
@@ -8908,7 +8908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 4,
       "ko": "cotton",
-      "uz": "cotton"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-26-5",
@@ -8924,7 +8924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 6,
       "ko": "deck",
-      "uz": "deck"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-26-7",
@@ -8932,7 +8932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 7,
       "ko": "engage",
-      "uz": "engage"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-26-8",
@@ -8956,7 +8956,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 10,
       "ko": "grand",
-      "uz": "grand"
+      "uz": "hashamatli"
     },
     {
       "id": "E2-26-11",
@@ -8964,7 +8964,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 11,
       "ko": "hurricane",
-      "uz": "hurricane"
+      "uz": "kuchli dovul"
     },
     {
       "id": "E2-26-12",
@@ -8972,7 +8972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 12,
       "ko": "loss",
-      "uz": "loss"
+      "uz": "yo'qotish, boy berish"
     },
     {
       "id": "E2-26-13",
@@ -8980,7 +8980,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 13,
       "ko": "plain",
-      "uz": "plain"
+      "uz": "oddiy"
     },
     {
       "id": "E2-26-14",
@@ -8988,7 +8988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 14,
       "ko": "reef",
-      "uz": "reef"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-26-15",
@@ -8996,7 +8996,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 15,
       "ko": "shut",
-      "uz": "shut"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-26-16",
@@ -9004,7 +9004,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 16,
       "ko": "strict",
-      "uz": "strict"
+      "uz": "qattiqqo'l, ta'labchan"
     },
     {
       "id": "E2-26-17",
@@ -9012,7 +9012,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 17,
       "ko": "surf",
-      "uz": "surf"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-26-18",
@@ -9020,7 +9020,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 18,
       "ko": "task",
-      "uz": "task"
+      "uz": "vazifa, ish"
     },
     {
       "id": "E2-26-19",
@@ -9028,7 +9028,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 19,
       "ko": "zone",
-      "uz": "zone"
+      "uz": "hudud, zona"
     },
     {
       "id": "E2-27-0",
@@ -9036,7 +9036,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 0,
       "ko": "apology",
-      "uz": "apology"
+      "uz": "uzr, kechirim"
     },
     {
       "id": "E2-27-1",
@@ -9044,7 +9044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 1,
       "ko": "bold",
-      "uz": "bold"
+      "uz": "qo'rqmas"
     },
     {
       "id": "E2-27-2",
@@ -9052,7 +9052,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 2,
       "ko": "capture",
-      "uz": "capture"
+      "uz": "v.ushlamoq, tutmoq"
     },
     {
       "id": "E2-27-3",
@@ -9060,7 +9060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 3,
       "ko": "cardinal",
-      "uz": "cardinal"
+      "uz": "eng muhim"
     },
     {
       "id": "E2-27-4",
@@ -9068,7 +9068,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 4,
       "ko": "duke",
-      "uz": "duke"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-27-5",
@@ -9076,7 +9076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 5,
       "ko": "expose",
-      "uz": "expose"
+      "uz": "v.oshkor qilmoq"
     },
     {
       "id": "E2-27-6",
@@ -9084,7 +9084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 6,
       "ko": "guilty",
-      "uz": "guilty"
+      "uz": "adj.aybdor"
     },
     {
       "id": "E2-27-7",
@@ -9092,7 +9092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 7,
       "ko": "hire",
-      "uz": "hire"
+      "uz": "v.yollamoq"
     },
     {
       "id": "E2-27-8",
@@ -9100,7 +9100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 8,
       "ko": "innocent",
-      "uz": "innocent"
+      "uz": "aybsiz, beayb"
     },
     {
       "id": "E2-27-9",
@@ -9108,7 +9108,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 9,
       "ko": "jail",
-      "uz": "jail"
+      "uz": "turma, qamoq"
     },
     {
       "id": "E2-27-10",
@@ -9116,7 +9116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 10,
       "ko": "minister",
-      "uz": "minister"
+      "uz": "vazir"
     },
     {
       "id": "E2-27-11",
@@ -9124,7 +9124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 11,
       "ko": "ordinary",
-      "uz": "ordinary"
+      "uz": "odatiy"
     },
     {
       "id": "E2-27-12",
@@ -9132,7 +9132,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 12,
       "ko": "permanent",
-      "uz": "permanent"
+      "uz": "o'zgarmas, abadiy"
     },
     {
       "id": "E2-27-13",
@@ -9140,7 +9140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 13,
       "ko": "preserve",
-      "uz": "preserve"
+      "uz": "ehtiyot qilmoq, saqlamoq"
     },
     {
       "id": "E2-27-14",
@@ -9148,7 +9148,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 14,
       "ko": "pronounce",
-      "uz": "pronounce"
+      "uz": "talaffuz qilmoq"
     },
     {
       "id": "E2-27-15",
@@ -9156,7 +9156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 15,
       "ko": "resemble",
-      "uz": "resemble"
+      "uz": "o'xshamoq"
     },
     {
       "id": "E2-27-16",
@@ -9164,7 +9164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 16,
       "ko": "symptom",
-      "uz": "symptom"
+      "uz": "n.simptom, alomat"
     },
     {
       "id": "E2-27-17",
@@ -9172,7 +9172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 17,
       "ko": "tobacco",
-      "uz": "tobacco"
+      "uz": "tamaki"
     },
     {
       "id": "E2-27-18",
@@ -9180,7 +9180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 18,
       "ko": "twin",
-      "uz": "twin"
+      "uz": "egizaklar"
     },
     {
       "id": "E2-27-19",
@@ -9188,7 +9188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 19,
       "ko": "witch",
-      "uz": "witch"
+      "uz": "jodugar"
     },
     {
       "id": "E2-27-20",
@@ -9196,7 +9196,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 20,
       "ko": "fry",
-      "uz": "fry"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-27-21",
@@ -9204,7 +9204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 21,
       "ko": "ip",
-      "uz": "ip"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-27-22",
@@ -9252,7 +9252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 27,
       "ko": "cast",
-      "uz": "cast"
+      "uz": "otmoq, uloqtirmoq"
     },
     {
       "id": "E2-27-28",
@@ -9276,7 +9276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 30,
       "ko": "inn",
-      "uz": "inn"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-27-31",
@@ -9284,7 +9284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 31,
       "ko": "net",
-      "uz": "net"
+      "uz": "to'r"
     },
     {
       "id": "E2-27-32",
@@ -9292,7 +9292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 32,
       "ko": "philosophy",
-      "uz": "philosophy"
+      "uz": "falsafa"
     },
     {
       "id": "E2-29-0",
@@ -9300,7 +9300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 0,
       "ko": "pot",
-      "uz": "pot"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-29-1",
@@ -9324,7 +9324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 3,
       "ko": "sort",
-      "uz": "sort"
+      "uz": "tur, nav"
     },
     {
       "id": "E2-29-4",
@@ -9340,7 +9340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 5,
       "ko": "tight",
-      "uz": "tight"
+      "uz": "tarang, qattiq"
     },
     {
       "id": "E2-29-6",
@@ -9348,7 +9348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 6,
       "ko": "virtual",
-      "uz": "virtual"
+      "uz": "virtual, haqiqiyga o'xshash"
     },
     {
       "id": "E2-29-7",
@@ -9356,7 +9356,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 7,
       "ko": "weigh",
-      "uz": "weigh"
+      "uz": "v.vaznga ega bo'lmoq"
     },
     {
       "id": "E2-29-8",
@@ -9364,7 +9364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 8,
       "ko": "whisper",
-      "uz": "whisper"
+      "uz": "pichirlamoq, pichirlab gapirmoq"
     },
     {
       "id": "E2-30-0",
@@ -9372,7 +9372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 0,
       "ko": "abstract",
-      "uz": "abstract"
+      "uz": "mavhum"
     },
     {
       "id": "E2-30-1",
@@ -9380,7 +9380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 1,
       "ko": "annual",
-      "uz": "annual"
+      "uz": "yillik"
     },
     {
       "id": "E2-30-2",
@@ -9388,7 +9388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 2,
       "ko": "clay",
-      "uz": "clay"
+      "uz": "gil"
     },
     {
       "id": "E2-30-3",
@@ -9404,7 +9404,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 4,
       "ko": "curtain",
-      "uz": "curtain"
+      "uz": "n.parda"
     },
     {
       "id": "E2-30-5",
@@ -9412,7 +9412,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 5,
       "ko": "deserve",
-      "uz": "deserve"
+      "uz": "sazovor bo'lmoq"
     },
     {
       "id": "E2-30-6",
@@ -9420,7 +9420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 6,
       "ko": "feather",
-      "uz": "feather"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-30-7",
@@ -9428,7 +9428,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 7,
       "ko": "fertile",
-      "uz": "fertile"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-30-8",
@@ -9444,7 +9444,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 9,
       "ko": "furniture",
-      "uz": "furniture"
+      "uz": "mebel"
     },
     {
       "id": "E2-30-10",
@@ -9452,7 +9452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 10,
       "ko": "grave",
-      "uz": "grave"
+      "uz": "qabr"
     },
     {
       "id": "E2-30-11",
@@ -9460,7 +9460,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 11,
       "ko": "r",
-      "uz": "r"
+      "uz": "juda yaxshi"
     },
     {
       "id": "E2-30-12",
@@ -9468,7 +9468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 12,
       "ko": "ideal",
-      "uz": "ideal"
+      "uz": "ideal, bekamisko'st"
     },
     {
       "id": "E2-30-13",
@@ -9476,7 +9476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 13,
       "ko": "intelligence",
-      "uz": "intelligence"
+      "uz": "o'qimishlilik, ziyolilik"
     },
     {
       "id": "E2-30-14",
@@ -9484,7 +9484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 14,
       "ko": "nowadays",
-      "uz": "nowadays"
+      "uz": "xozirda, xozirgi paytda"
     },
     {
       "id": "E2-30-15",
@@ -9492,7 +9492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 15,
       "ko": "obtain",
-      "uz": "obtain"
+      "uz": "qo'lga kiritmoq"
     },
     {
       "id": "E2-30-16",
@@ -9500,7 +9500,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 16,
       "ko": "religious",
-      "uz": "religious"
+      "uz": "diniy"
     },
     {
       "id": "E2-30-17",
@@ -9508,7 +9508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 17,
       "ko": "romantic",
-      "uz": "romantic"
+      "uz": "romantik, ishqiy"
     },
     {
       "id": "E2-30-18",
@@ -9516,7 +9516,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 18,
       "ko": "shell",
-      "uz": "shell"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-30-19",
@@ -9524,7 +9524,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 19,
       "ko": "shore",
-      "uz": "shore"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-30-20",
@@ -9532,7 +9532,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 20,
       "ko": "wheel",
-      "uz": "wheel"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-30-21",
@@ -9540,7 +9540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 21,
       "ko": "appeal",
-      "uz": "appeal"
+      "uz": "qiziqtirmoq, jalb qilmoq"
     },
     {
       "id": "E2-30-22",
@@ -9548,7 +9548,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 22,
       "ko": "assume",
-      "uz": "assume"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-30-23",
@@ -9556,7 +9556,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 23,
       "ko": "borrow",
-      "uz": "borrow"
+      "uz": "qarzga olmoq"
     },
     {
       "id": "E2-30-24",
@@ -9580,7 +9580,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 26,
       "ko": "dull",
-      "uz": "dull"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-30-27",
@@ -9596,7 +9596,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 28,
       "ko": "fare",
-      "uz": "yo'l haqi"
+      "uz": "n.yo'l haqi"
     },
     {
       "id": "E2-30-29",
@@ -9620,7 +9620,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 31,
       "ko": "mm",
-      "uz": "mm"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-30-32",
@@ -9692,7 +9692,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 40,
       "ko": "treasure",
-      "uz": "treasure"
+      "uz": "xazina"
     },
     {
       "id": "E2-30-41",
@@ -9708,7 +9708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 42,
       "ko": "s",
-      "uz": "s"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-30-43",
@@ -9716,7 +9716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 43,
       "ko": "n",
-      "uz": "n"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-30-44",
@@ -9724,7 +9724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 44,
       "ko": "is",
-      "uz": "is"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-30-45",
@@ -9732,7 +9732,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 45,
       "ko": "e",
-      "uz": "samimiy"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-30-46",
@@ -9740,7 +9740,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 46,
       "ko": "vs",
-      "uz": "vs"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E2-30-47",
@@ -9748,7 +9748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 47,
       "ko": "introduction",
-      "uz": "introduction"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-1-0",
@@ -9756,7 +9756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 0,
       "ko": "arise",
-      "uz": "arise"
+      "uz": "paydo bo'lmoq, tug'ilmoq"
     },
     {
       "id": "E3-1-1",
@@ -9764,7 +9764,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 1,
       "ko": "benefactor",
-      "uz": "benefactor"
+      "uz": "muruvvat ko'rsatuvchi"
     },
     {
       "id": "E3-1-2",
@@ -9772,7 +9772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 2,
       "ko": "blacksmith",
-      "uz": "blacksmith"
+      "uz": "temirchi"
     },
     {
       "id": "E3-1-3",
@@ -9780,7 +9780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 3,
       "ko": "charitable",
-      "uz": "charitable"
+      "uz": "marhamatli"
     },
     {
       "id": "E3-1-4",
@@ -9788,7 +9788,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 4,
       "ko": "chimney",
-      "uz": "chimney"
+      "uz": "mo'ri"
     },
     {
       "id": "E3-1-5",
@@ -9796,7 +9796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 5,
       "ko": "compensate",
-      "uz": "compensate"
+      "uz": "pul to'lamoq"
     },
     {
       "id": "E3-1-6",
@@ -9804,7 +9804,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 6,
       "ko": "encounter",
-      "uz": "encounter"
+      "uz": "ro'baro kelmoq, duch kelmoq"
     },
     {
       "id": "E3-1-7",
@@ -9812,7 +9812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 7,
       "ko": "exceed",
-      "uz": "exceed"
+      "uz": "oshirib yubormoq"
     },
     {
       "id": "E3-1-8",
@@ -9820,7 +9820,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 8,
       "ko": "forge",
-      "uz": "forge"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-1-9",
@@ -9828,7 +9828,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 9,
       "ko": "humble",
-      "uz": "humble"
+      "uz": "kamtar, tavozeli"
     },
     {
       "id": "E3-1-10",
@@ -9836,7 +9836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 10,
       "ko": "iron",
-      "uz": "iron"
+      "uz": "metal, temir"
     },
     {
       "id": "E3-1-11",
@@ -9844,7 +9844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 11,
       "ko": "ladder",
-      "uz": "ladder"
+      "uz": "narvon, shoti"
     },
     {
       "id": "E3-1-12",
@@ -9852,7 +9852,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 12,
       "ko": "modest",
-      "uz": "modest"
+      "uz": "kamtar, kamtarin"
     },
     {
       "id": "E3-1-13",
@@ -9860,7 +9860,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 13,
       "ko": "occupy",
-      "uz": "occupy"
+      "uz": "yashamoq, turmoq"
     },
     {
       "id": "E3-1-14",
@@ -9868,7 +9868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 14,
       "ko": "penny",
-      "uz": "penny"
+      "uz": "sent"
     },
     {
       "id": "E3-1-15",
@@ -9876,7 +9876,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 15,
       "ko": "preach",
-      "uz": "preach"
+      "uz": "va'z o'qimoq"
     },
     {
       "id": "E3-1-16",
@@ -9884,7 +9884,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 16,
       "ko": "prosper",
-      "uz": "prosper"
+      "uz": "muvaffaqiyatli rivojlanmoq"
     },
     {
       "id": "E3-1-17",
@@ -9892,7 +9892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 17,
       "ko": "province",
-      "uz": "province"
+      "uz": "viloyat, provinsiya"
     },
     {
       "id": "E3-1-18",
@@ -9900,7 +9900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 18,
       "ko": "satisfaction",
-      "uz": "satisfaction"
+      "uz": "qoniqish, mamnuniyat"
     },
     {
       "id": "E3-1-19",
@@ -9908,7 +9908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 19,
       "ko": "sustain",
-      "uz": "sustain"
+      "uz": "ta'minlamoq"
     },
     {
       "id": "E3-2-0",
@@ -9916,7 +9916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 0,
       "ko": "acquire",
-      "uz": "acquire"
+      "uz": "topib olmoq, orttirmoq"
     },
     {
       "id": "E3-2-1",
@@ -9924,7 +9924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 1,
       "ko": "awkward",
-      "uz": "awkward"
+      "uz": "noqulay, xijolatli j"
     },
     {
       "id": "E3-2-2",
@@ -9932,7 +9932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 2,
       "ko": "caretaker",
-      "uz": "caretaker"
+      "uz": "qarovchi, g'amxo'r"
     },
     {
       "id": "E3-2-3",
@@ -9940,7 +9940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 3,
       "ko": "deceive",
-      "uz": "deceive"
+      "uz": "aldamoq, yolg'on gapirmoq"
     },
     {
       "id": "E3-2-4",
@@ -9948,7 +9948,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 4,
       "ko": "discourage",
-      "uz": "discourage"
+      "uz": "umidsizlantirmoq, fikridan qaytarmoq"
     },
     {
       "id": "E3-2-5",
@@ -9956,7 +9956,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 5,
       "ko": "fake",
-      "uz": "fake"
+      "uz": "sun'iy, yasama"
     },
     {
       "id": "E3-2-6",
@@ -9964,7 +9964,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 6,
       "ko": "hatred",
-      "uz": "hatred"
+      "uz": "nafrat, yoqtirmaslik"
     },
     {
       "id": "E3-2-7",
@@ -9972,7 +9972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 7,
       "ko": "hut",
-      "uz": "hut"
+      "uz": "kulba, chayla"
     },
     {
       "id": "E3-2-8",
@@ -9980,7 +9980,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 8,
       "ko": "inferior",
-      "uz": "inferior"
+      "uz": "past sifatli, sifati yomon"
     },
     {
       "id": "E3-2-9",
@@ -9988,7 +9988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 9,
       "ko": "lodge",
-      "uz": "lodge"
+      "uz": "ovchilar uyi"
     },
     {
       "id": "E3-2-10",
@@ -9996,7 +9996,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 10,
       "ko": "neglect",
-      "uz": "neglect"
+      "uz": "mensimay qaramoq, beparvo bo'lmoq"
     },
     {
       "id": "E3-2-11",
@@ -10004,7 +10004,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 11,
       "ko": "newcomer",
-      "uz": "newcomer"
+      "uz": "n>yangi kelgan kishi"
     },
     {
       "id": "E3-2-12",
@@ -10012,7 +10012,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 12,
       "ko": "offense",
-      "uz": "offense"
+      "uz": "jinoyat, qonunbuzarlik"
     },
     {
       "id": "E3-2-13",
@@ -10020,7 +10020,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 13,
       "ko": "overlook",
-      "uz": "overlook"
+      "uz": "ahamiyat bermaslik"
     },
     {
       "id": "E3-2-14",
@@ -10028,7 +10028,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 14,
       "ko": "repay",
-      "uz": "repay"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-2-15",
@@ -10036,7 +10036,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 15,
       "ko": "ridiculous",
-      "uz": "ridiculous"
+      "uz": "be'mani, kulgili"
     },
     {
       "id": "E3-2-16",
@@ -10044,7 +10044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 16,
       "ko": "satisfactory",
-      "uz": "satisfactory"
+      "uz": "qoniqarli"
     },
     {
       "id": "E3-2-17",
@@ -10052,7 +10052,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 17,
       "ko": "shepherd",
-      "uz": "shepherd"
+      "uz": "cho'pon, podachi"
     },
     {
       "id": "E3-2-18",
@@ -10060,7 +10060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 18,
       "ko": "venture",
-      "uz": "venture"
+      "uz": "xatarli joyga bormoq"
     },
     {
       "id": "E3-2-19",
@@ -10068,7 +10068,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 19,
       "ko": "wheat",
-      "uz": "wheat"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-3-0",
@@ -10076,7 +10076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 0,
       "ko": "alley",
-      "uz": "alley"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-3-1",
@@ -10084,7 +10084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 1,
       "ko": "ax",
-      "uz": "ax"
+      "uz": "bolta"
     },
     {
       "id": "E3-3-2",
@@ -10092,7 +10092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 2,
       "ko": "bunch",
-      "uz": "bunch"
+      "uz": "bir bosh, bir dasta"
     },
     {
       "id": "E3-3-3",
@@ -10100,7 +10100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 3,
       "ko": "chore",
-      "uz": "chore"
+      "uz": "majburiy yumush"
     },
     {
       "id": "E3-3-4",
@@ -10108,7 +10108,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 4,
       "ko": "decent",
-      "uz": "decent"
+      "uz": "qoniqarli, juda yaxshi"
     },
     {
       "id": "E3-3-5",
@@ -10116,7 +10116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 5,
       "ko": "disgrace",
-      "uz": "disgrace"
+      "uz": "uyat, sharmandalik"
     },
     {
       "id": "E3-3-6",
@@ -10124,7 +10124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 6,
       "ko": "elbow",
-      "uz": "elbow"
+      "uz": "tirsak"
     },
     {
       "id": "E3-3-7",
@@ -10132,7 +10132,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 7,
       "ko": "grateful",
-      "uz": "grateful"
+      "uz": "minnatdor"
     },
     {
       "id": "E3-3-8",
@@ -10140,7 +10140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 8,
       "ko": "irritate",
-      "uz": "irritate"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-3-9",
@@ -10148,7 +10148,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 9,
       "ko": "kid",
-      "uz": "kid"
+      "uz": "hazillashmoq"
     },
     {
       "id": "E3-3-10",
@@ -10156,7 +10156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 10,
       "ko": "loose",
-      "uz": "loose"
+      "uz": "bo'sh, mahkamlanmagan"
     },
     {
       "id": "E3-3-11",
@@ -10164,7 +10164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 11,
       "ko": "offend",
-      "uz": "offend"
+      "uz": "xafa qilmoq, ranjitmoq"
     },
     {
       "id": "E3-3-12",
@@ -10172,7 +10172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 12,
       "ko": "overnight",
-      "uz": "overnight"
+      "uz": "tuni bilan"
     },
     {
       "id": "E3-3-13",
@@ -10180,7 +10180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 13,
       "ko": "persist",
-      "uz": "persist"
+      "uz": "davom ettirmoq, qat'iy turmoq"
     },
     {
       "id": "E3-3-14",
@@ -10188,7 +10188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 14,
       "ko": "pine",
-      "uz": "pine"
+      "uz": "qarag'ay"
     },
     {
       "id": "E3-3-15",
@@ -10196,7 +10196,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 15,
       "ko": "scar",
-      "uz": "scar"
+      "uz": "chandiq"
     },
     {
       "id": "E3-3-16",
@@ -10204,7 +10204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 16,
       "ko": "sensation",
-      "uz": "sensation"
+      "uz": "his, tuyg'u"
     },
     {
       "id": "E3-3-17",
@@ -10212,7 +10212,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 17,
       "ko": "sled",
-      "uz": "sled"
+      "uz": "chana"
     },
     {
       "id": "E3-3-18",
@@ -10220,7 +10220,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 18,
       "ko": "tease",
-      "uz": "tease"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-3-19",
@@ -10228,7 +10228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 19,
       "ko": "valentine",
-      "uz": "valentine"
+      "uz": "mashuqa, yor"
     },
     {
       "id": "E3-4-0",
@@ -10236,7 +10236,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 0,
       "ko": "bloom",
-      "uz": "bloom"
+      "uz": "gullamoq"
     },
     {
       "id": "E3-4-1",
@@ -10244,7 +10244,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 1,
       "ko": "compact",
-      "uz": "compact"
+      "uz": "ixcham"
     },
     {
       "id": "E3-4-2",
@@ -10252,7 +10252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 2,
       "ko": "curl",
-      "uz": "curl"
+      "uz": "zulf, gajak"
     },
     {
       "id": "E3-4-3",
@@ -10260,7 +10260,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 3,
       "ko": "decay",
-      "uz": "decay"
+      "uz": "chirimoq, yemirilmoq"
     },
     {
       "id": "E3-4-4",
@@ -10268,7 +10268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 4,
       "ko": "dessert",
-      "uz": "dessert"
+      "uz": "desert"
     },
     {
       "id": "E3-4-5",
@@ -10276,7 +10276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 5,
       "ko": "dip",
-      "uz": "dip"
+      "uz": "botirmoq"
     },
     {
       "id": "E3-4-6",
@@ -10284,7 +10284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 6,
       "ko": "distant",
-      "uz": "distant"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-4-7",
@@ -10292,7 +10292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 7,
       "ko": "eclipse",
-      "uz": "eclipse"
+      "uz": "quyosh tutilishi, oy tutilishi"
     },
     {
       "id": "E3-4-8",
@@ -10300,7 +10300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 8,
       "ko": "fairy",
-      "uz": "fairy"
+      "uz": "sohira, elf"
     },
     {
       "id": "E3-4-9",
@@ -10308,7 +10308,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 9,
       "ko": "grace",
-      "uz": "grace"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-4-10",
@@ -10316,7 +10316,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 10,
       "ko": "leisure",
-      "uz": "leisure"
+      "uz": "bo'sh vaqt"
     },
     {
       "id": "E3-4-11",
@@ -10324,7 +10324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 11,
       "ko": "mankind",
-      "uz": "mankind"
+      "uz": "insoniyat"
     },
     {
       "id": "E3-4-12",
@@ -10332,7 +10332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 12,
       "ko": "passion",
-      "uz": "passion"
+      "uz": "kuchli ehtiros"
     },
     {
       "id": "E3-4-13",
@@ -10340,7 +10340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 13,
       "ko": "pillow",
-      "uz": "pillow"
+      "uz": "yostiq"
     },
     {
       "id": "E3-4-14",
@@ -10348,7 +10348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 14,
       "ko": "pulse",
-      "uz": "pulse"
+      "uz": "puls, tomir urishi"
     },
     {
       "id": "E3-4-15",
@@ -10356,7 +10356,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 15,
       "ko": "refresh",
-      "uz": "refresh"
+      "uz": "tetiklashtirmoq"
     },
     {
       "id": "E3-4-16",
@@ -10364,7 +10364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 16,
       "ko": "sneeze",
-      "uz": "sneeze"
+      "uz": "aksirmoq, chuchkirmoq"
     },
     {
       "id": "E3-4-17",
@@ -10372,7 +10372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 17,
       "ko": "spice",
-      "uz": "spice"
+      "uz": "ziravor"
     },
     {
       "id": "E3-4-18",
@@ -10380,7 +10380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 18,
       "ko": "whistle",
-      "uz": "whistle"
+      "uz": "hushtak chalmoq"
     },
     {
       "id": "E3-4-19",
@@ -10388,7 +10388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 19,
       "ko": "wool",
-      "uz": "wool"
+      "uz": "jun, yung"
     },
     {
       "id": "E3-5-0",
@@ -10396,7 +10396,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 0,
       "ko": "acquaint",
-      "uz": "acquaint"
+      "uz": "tanishtirmoq"
     },
     {
       "id": "E3-5-1",
@@ -10404,7 +10404,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 1,
       "ko": "cemetery",
-      "uz": "cemetery"
+      "uz": "qabriston, mozor"
     },
     {
       "id": "E3-5-2",
@@ -10412,7 +10412,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 2,
       "ko": "curse",
-      "uz": "curse"
+      "uz": "qarg'amoq, la'natlamoq"
     },
     {
       "id": "E3-5-3",
@@ -10420,7 +10420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 3,
       "ko": "disguise",
-      "uz": "disguise"
+      "uz": "niqob, maska"
     },
     {
       "id": "E3-5-4",
@@ -10428,7 +10428,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 4,
       "ko": "fancy",
-      "uz": "fancy"
+      "uz": "antiqa, ajoyib"
     },
     {
       "id": "E3-5-5",
@@ -10436,7 +10436,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 5,
       "ko": "flashlight",
-      "uz": "flashlight"
+      "uz": "fonar, fonus"
     },
     {
       "id": "E3-5-6",
@@ -10444,7 +10444,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 6,
       "ko": "hood",
-      "uz": "hood"
+      "uz": "kapyushon"
     },
     {
       "id": "E3-5-7",
@@ -10452,7 +10452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 7,
       "ko": "inhabitant",
-      "uz": "inhabitant"
+      "uz": "istiqomat qiluvchi"
     },
     {
       "id": "E3-5-8",
@@ -10460,7 +10460,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 8,
       "ko": "nourish",
-      "uz": "nourish"
+      "uz": "ovqatlantirmoq, ovqat bermoq"
     },
     {
       "id": "E3-5-9",
@@ -10468,7 +10468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 9,
       "ko": "pirate",
-      "uz": "pirate"
+      "uz": "dengiz qaroqchisi"
     },
     {
       "id": "E3-5-10",
@@ -10476,7 +10476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 10,
       "ko": "publication",
-      "uz": "publication"
+      "uz": "nashr qilingan asar"
     },
     {
       "id": "E3-5-11",
@@ -10484,7 +10484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 11,
       "ko": "riddle",
-      "uz": "riddle"
+      "uz": "topishmoq"
     },
     {
       "id": "E3-5-12",
@@ -10492,7 +10492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 12,
       "ko": "rot",
-      "uz": "rot"
+      "uz": "chirimoq"
     },
     {
       "id": "E3-5-13",
@@ -10500,7 +10500,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 13,
       "ko": "scare",
-      "uz": "scare"
+      "uz": "qo'rqitmoq"
     },
     {
       "id": "E3-5-14",
@@ -10508,7 +10508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 14,
       "ko": "shortly",
-      "uz": "shortly"
+      "uz": "tez orada"
     },
     {
       "id": "E3-5-15",
@@ -10516,7 +10516,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 15,
       "ko": "skeleton",
-      "uz": "skeleton"
+      "uz": "skelet"
     },
     {
       "id": "E3-5-16",
@@ -10524,7 +10524,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 16,
       "ko": "spoil",
-      "uz": "spoil"
+      "uz": "achimoq, aynimoq"
     },
     {
       "id": "E3-5-17",
@@ -10532,7 +10532,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 17,
       "ko": "starve",
-      "uz": "starve"
+      "uz": "och qolmoq, ochdan o'lmoq"
     },
     {
       "id": "E3-5-18",
@@ -10540,7 +10540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 18,
       "ko": "thrill",
-      "uz": "thrill"
+      "uz": "hayajon"
     },
     {
       "id": "E3-5-19",
@@ -10548,7 +10548,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 19,
       "ko": "wicked",
-      "uz": "wicked"
+      "uz": "yovuz, vaxshiy"
     },
     {
       "id": "E3-6-0",
@@ -10556,7 +10556,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 0,
       "ko": "alert",
-      "uz": "alert"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-6-1",
@@ -10564,7 +10564,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 1,
       "ko": "broadcast",
-      "uz": "broadcast"
+      "uz": "teleko'rsatuv, radioeshittirish"
     },
     {
       "id": "E3-6-2",
@@ -10572,7 +10572,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 2,
       "ko": "bulletin",
-      "uz": "bulletin"
+      "uz": "qisqa yangiliklar"
     },
     {
       "id": "E3-6-3",
@@ -10580,7 +10580,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 3,
       "ko": "bump",
-      "uz": "bump"
+      "uz": "g'urra, shish"
     },
     {
       "id": "E3-6-4",
@@ -10588,7 +10588,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 4,
       "ko": "chop",
-      "uz": "chop"
+      "uz": "to'g'ramoq"
     },
     {
       "id": "E3-6-5",
@@ -10596,7 +10596,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 5,
       "ko": "closet",
-      "uz": "closet"
+      "uz": "devoriy shkaf"
     },
     {
       "id": "E3-6-6",
@@ -10604,7 +10604,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 6,
       "ko": "console",
-      "uz": "console"
+      "uz": "taskin bermoq, yupatmoq"
     },
     {
       "id": "E3-6-7",
@@ -10612,7 +10612,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 7,
       "ko": "district",
-      "uz": "district"
+      "uz": "tuman, okrug"
     },
     {
       "id": "E3-6-8",
@@ -10620,7 +10620,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 8,
       "ko": "drawer",
-      "uz": "drawer"
+      "uz": "g'aladon, tortma"
     },
     {
       "id": "E3-6-9",
@@ -10628,7 +10628,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 9,
       "ko": "endure",
-      "uz": "endure"
+      "uz": "chidamoq, sabr qilmoq"
     },
     {
       "id": "E3-6-10",
@@ -10636,7 +10636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 10,
       "ko": "execute",
-      "uz": "execute"
+      "uz": "qatl etmoq"
     },
     {
       "id": "E3-6-11",
@@ -10644,7 +10644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 11,
       "ko": "grasp",
-      "uz": "grasp"
+      "uz": "ushlamoq, tutmoq"
     },
     {
       "id": "E3-6-12",
@@ -10652,7 +10652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 12,
       "ko": "rear",
-      "uz": "rear"
+      "uz": "orqa taraf"
     },
     {
       "id": "E3-6-13",
@@ -10660,7 +10660,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 13,
       "ko": "senator",
-      "uz": "senator"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-6-14",
@@ -10668,7 +10668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 14,
       "ko": "skull",
-      "uz": "skull"
+      "uz": "bosh suyagi"
     },
     {
       "id": "E3-6-15",
@@ -10676,7 +10676,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 15,
       "ko": "stir",
-      "uz": "stir"
+      "uz": "aralashtirmoq"
     },
     {
       "id": "E3-6-16",
@@ -10684,7 +10684,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 16,
       "ko": "tap",
-      "uz": "tap"
+      "uz": "asta urmoq, bosmoq"
     },
     {
       "id": "E3-6-17",
@@ -10692,7 +10692,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 17,
       "ko": "tremendous",
-      "uz": "tremendous"
+      "uz": "juda katta, ulkan"
     },
     {
       "id": "E3-6-18",
@@ -10700,7 +10700,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 18,
       "ko": "underneath",
-      "uz": "underneath"
+      "uz": "tagida, ostida"
     },
     {
       "id": "E3-6-19",
@@ -10708,7 +10708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 19,
       "ko": "worm",
-      "uz": "worm"
+      "uz": "chuvalchang"
     },
     {
       "id": "E3-7-0",
@@ -10716,7 +10716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 0,
       "ko": "abandon",
-      "uz": "abandon"
+      "uz": "tashlab ketmoq, tark etmoq"
     },
     {
       "id": "E3-7-1",
@@ -10724,7 +10724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 1,
       "ko": "ambitious",
-      "uz": "ambitious"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-7-2",
@@ -10732,7 +10732,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 2,
       "ko": "bark",
-      "uz": "bark"
+      "uz": "vovullamoq"
     },
     {
       "id": "E3-7-3",
@@ -10740,7 +10740,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 3,
       "ko": "bay",
-      "uz": "bay"
+      "uz": "qo'ltiq, ko'rfaz"
     },
     {
       "id": "E3-7-4",
@@ -10748,7 +10748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 4,
       "ko": "brilliant",
-      "uz": "brilliant"
+      "uz": "aqlli, intelligent"
     },
     {
       "id": "E3-7-5",
@@ -10756,7 +10756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 5,
       "ko": "chin",
-      "uz": "chin"
+      "uz": "jag', chakak"
     },
     {
       "id": "E3-7-6",
@@ -10764,7 +10764,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 6,
       "ko": "complaint",
-      "uz": "complaint"
+      "uz": "shikoyat, arz"
     },
     {
       "id": "E3-7-7",
@@ -10772,7 +10772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 7,
       "ko": "deaf",
-      "uz": "deaf"
+      "uz": "kar, qulog'i og'ir"
     },
     {
       "id": "E3-7-8",
@@ -10780,7 +10780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 8,
       "ko": "enthusiastic",
-      "uz": "enthusiastic"
+      "uz": "zavqlangan"
     },
     {
       "id": "E3-7-9",
@@ -10788,7 +10788,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 9,
       "ko": "expedition",
-      "uz": "expedition"
+      "uz": "ekspeditsiya"
     },
     {
       "id": "E3-7-10",
@@ -10796,7 +10796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 10,
       "ko": "horizon",
-      "uz": "horizon"
+      "uz": "gorizont, ufq"
     },
     {
       "id": "E3-7-11",
@@ -10804,7 +10804,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 11,
       "ko": "loyal",
-      "uz": "loyal"
+      "uz": "sodiq, vafodor"
     },
     {
       "id": "E3-7-12",
@@ -10812,7 +10812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 12,
       "ko": "mayor",
-      "uz": "mayor"
+      "uz": "hokim"
     },
     {
       "id": "E3-7-13",
@@ -10820,7 +10820,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 13,
       "ko": "mutual",
-      "uz": "mutual"
+      "uz": "o'zaro, ikki taraflama"
     },
     {
       "id": "E3-7-14",
@@ -10828,7 +10828,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 14,
       "ko": "overweight",
-      "uz": "overweight"
+      "uz": "juda semiz"
     },
     {
       "id": "E3-7-15",
@@ -10836,7 +10836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 15,
       "ko": "refuge",
-      "uz": "refuge"
+      "uz": "pana joy, xavfsiz joy"
     },
     {
       "id": "E3-7-16",
@@ -10844,7 +10844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 16,
       "ko": "restore",
-      "uz": "restore"
+      "uz": "oldingi joyiga qo'ymoq"
     },
     {
       "id": "E3-7-17",
@@ -10852,7 +10852,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 17,
       "ko": "rub",
-      "uz": "rub"
+      "uz": "ishqalamoq, ishqamoq"
     },
     {
       "id": "E3-7-18",
@@ -10860,7 +10860,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 18,
       "ko": "senses",
-      "uz": "senses"
+      "uz": "sezgi"
     },
     {
       "id": "E3-7-19",
@@ -10868,7 +10868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 19,
       "ko": "veterinarian",
-      "uz": "veterinarian"
+      "uz": "veterinar"
     },
     {
       "id": "E3-8-0",
@@ -10876,7 +10876,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 0,
       "ko": "anniversary",
-      "uz": "anniversary"
+      "uz": "yillik, yubiley"
     },
     {
       "id": "E3-8-1",
@@ -10884,7 +10884,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 1,
       "ko": "arithmetic",
-      "uz": "arithmetic"
+      "uz": "arifmetika"
     },
     {
       "id": "E3-8-2",
@@ -10892,7 +10892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 2,
       "ko": "ashamed",
-      "uz": "ashamed"
+      "uz": "uyalgan"
     },
     {
       "id": "E3-8-3",
@@ -10900,7 +10900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 3,
       "ko": "burst",
-      "uz": "burst"
+      "uz": "portlamoq"
     },
     {
       "id": "E3-8-4",
@@ -10908,7 +10908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 4,
       "ko": "carpenter",
-      "uz": "carpenter"
+      "uz": "duradgor"
     },
     {
       "id": "E3-8-5",
@@ -10916,7 +10916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 5,
       "ko": "coal",
-      "uz": "coal"
+      "uz": "ko'mir"
     },
     {
       "id": "E3-8-6",
@@ -10924,7 +10924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 6,
       "ko": "couch",
-      "uz": "couch"
+      "uz": "kushetka, divan"
     },
     {
       "id": "E3-8-7",
@@ -10932,7 +10932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 7,
       "ko": "drip",
-      "uz": "drip"
+      "uz": "tommoq, tomchilamoq"
     },
     {
       "id": "E3-8-8",
@@ -10940,7 +10940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 8,
       "ko": "elegant",
-      "uz": "elegant"
+      "uz": "orasta, xushbichim"
     },
     {
       "id": "E3-8-9",
@@ -10948,7 +10948,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 9,
       "ko": "fabric",
-      "uz": "fabric"
+      "uz": "mato, gazlama"
     },
     {
       "id": "E3-8-10",
@@ -10956,7 +10956,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 10,
       "ko": "highlands",
-      "uz": "highlands"
+      "uz": "yassi tog'lik"
     },
     {
       "id": "E3-8-11",
@@ -10964,7 +10964,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 11,
       "ko": "ivory",
-      "uz": "ivory"
+      "uz": "muguz"
     },
     {
       "id": "E3-8-12",
@@ -10972,7 +10972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 12,
       "ko": "mill",
-      "uz": "mill"
+      "uz": "tegirmon"
     },
     {
       "id": "E3-8-13",
@@ -10980,7 +10980,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 13,
       "ko": "needle",
-      "uz": "needle"
+      "uz": "igna, nina"
     },
     {
       "id": "E3-8-14",
@@ -10988,7 +10988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 14,
       "ko": "polish",
-      "uz": "polish"
+      "uz": "pardoz bermoq"
     },
     {
       "id": "E3-8-15",
@@ -10996,7 +10996,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 15,
       "ko": "sew",
-      "uz": "sew"
+      "uz": "tikmoq"
     },
     {
       "id": "E3-8-16",
@@ -11004,7 +11004,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 16,
       "ko": "shed",
-      "uz": "shed"
+      "uz": "omborxona"
     },
     {
       "id": "E3-8-17",
@@ -11012,7 +11012,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 17,
       "ko": "thread",
-      "uz": "thread"
+      "uz": "ip"
     },
     {
       "id": "E3-8-18",
@@ -11020,7 +11020,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 18,
       "ko": "trim",
-      "uz": "trim"
+      "uz": "ozroq kesmoq"
     },
     {
       "id": "E3-8-19",
@@ -11028,7 +11028,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 19,
       "ko": "upwards",
-      "uz": "upwards"
+      "uz": "yuqoriga, tepaga"
     },
     {
       "id": "E3-9-0",
@@ -11036,7 +11036,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 0,
       "ko": "ail",
-      "uz": "ail"
+      "uz": "bezovta qilmoq, og'ritmoq"
     },
     {
       "id": "E3-9-1",
@@ -11044,7 +11044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 1,
       "ko": "ally",
-      "uz": "ally"
+      "uz": "ittifoqchi"
     },
     {
       "id": "E3-9-2",
@@ -11052,7 +11052,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 2,
       "ko": "boast",
-      "uz": "boast"
+      "uz": "maqtanmoq"
     },
     {
       "id": "E3-9-3",
@@ -11060,7 +11060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 3,
       "ko": "bounce",
-      "uz": "bounce"
+      "uz": "uchirib yubormoq"
     },
     {
       "id": "E3-9-4",
@@ -11068,7 +11068,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 4,
       "ko": "bully",
-      "uz": "bully"
+      "uz": "bezori"
     },
     {
       "id": "E3-9-5",
@@ -11076,7 +11076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 5,
       "ko": "carbohydrate",
-      "uz": "carbohydrate"
+      "uz": "uglevod"
     },
     {
       "id": "E3-9-6",
@@ -11084,7 +11084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 6,
       "ko": "crawl",
-      "uz": "crawl"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-9-7",
@@ -11092,7 +11092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 7,
       "ko": "defeat",
-      "uz": "defeat"
+      "uz": "mag'lub etmoq"
     },
     {
       "id": "E3-9-8",
@@ -11100,7 +11100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 8,
       "ko": "dial",
-      "uz": "dial"
+      "uz": "tsiferblat"
     },
     {
       "id": "E3-9-9",
@@ -11108,7 +11108,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 9,
       "ko": "dominant",
-      "uz": "dominant"
+      "uz": "hukmron, ustun"
     },
     {
       "id": "E3-9-10",
@@ -11116,7 +11116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 10,
       "ko": "mercy",
-      "uz": "mercy"
+      "uz": "rahm-shavqat"
     },
     {
       "id": "E3-9-11",
@@ -11124,7 +11124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 11,
       "ko": "nod",
-      "uz": "nod"
+      "uz": "bosh qimirlatmoq"
     },
     {
       "id": "E3-9-12",
@@ -11132,7 +11132,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 12,
       "ko": "opponent",
-      "uz": "opponent"
+      "uz": "raqib"
     },
     {
       "id": "E3-9-13",
@@ -11140,7 +11140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 13,
       "ko": "quarrel",
-      "uz": "quarrel"
+      "uz": "janjallashmoq, tortishmoq"
     },
     {
       "id": "E3-9-14",
@@ -11148,7 +11148,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 14,
       "ko": "rival",
-      "uz": "rival"
+      "uz": "musobaqadosh, raqib"
     },
     {
       "id": "E3-9-15",
@@ -11156,7 +11156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 15,
       "ko": "sore",
-      "uz": "sore"
+      "uz": "nosog', xasta"
     },
     {
       "id": "E3-9-16",
@@ -11164,7 +11164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 16,
       "ko": "sting",
-      "uz": "sting"
+      "uz": "sanchmoq, sanchilmoq"
     },
     {
       "id": "E3-9-17",
@@ -11172,7 +11172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 17,
       "ko": "strain",
-      "uz": "strain"
+      "uz": "zo'r bermoq, qattiq urinmoq"
     },
     {
       "id": "E3-9-18",
@@ -11180,7 +11180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 18,
       "ko": "torture",
-      "uz": "torture"
+      "uz": "azob, qiynoq"
     },
     {
       "id": "E3-9-19",
@@ -11188,7 +11188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 19,
       "ko": "wrestle",
-      "uz": "wrestle"
+      "uz": "kurashmoq, bel olishmoq"
     },
     {
       "id": "E3-10-0",
@@ -11196,7 +11196,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 0,
       "ko": "absence",
-      "uz": "absence"
+      "uz": "yo'qlik"
     },
     {
       "id": "E3-10-1",
@@ -11204,7 +11204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 1,
       "ko": "aloud",
-      "uz": "aloud"
+      "uz": "ovoz chiqarib, baralla"
     },
     {
       "id": "E3-10-2",
@@ -11212,7 +11212,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 2,
       "ko": "bald",
-      "uz": "bald"
+      "uz": "kal"
     },
     {
       "id": "E3-10-3",
@@ -11220,7 +11220,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 3,
       "ko": "blanket",
-      "uz": "blanket"
+      "uz": "adyol"
     },
     {
       "id": "E3-10-4",
@@ -11228,7 +11228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 4,
       "ko": "creep",
-      "uz": "creep"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-10-5",
@@ -11236,7 +11236,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 5,
       "ko": "divorce",
-      "uz": "divorce"
+      "uz": "nihokdan ajralish"
     },
     {
       "id": "E3-10-6",
@@ -11244,7 +11244,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 6,
       "ko": "imitate",
-      "uz": "imitate"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-10-7",
@@ -11252,7 +11252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 7,
       "ko": "infant",
-      "uz": "infant"
+      "uz": "go'dak, chaqaloq"
     },
     {
       "id": "E3-10-8",
@@ -11260,7 +11260,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 8,
       "ko": "kidnap",
-      "uz": "kidnap"
+      "uz": "odam o'g'irlamoq"
     },
     {
       "id": "E3-10-9",
@@ -11268,7 +11268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 9,
       "ko": "nap",
-      "uz": "nap"
+      "uz": "qisqa uyqu"
     },
     {
       "id": "E3-10-10",
@@ -11276,7 +11276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 10,
       "ko": "nowhere",
-      "uz": "nowhere"
+      "uz": "hech qayerda"
     },
     {
       "id": "E3-10-11",
@@ -11284,7 +11284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 11,
       "ko": "pat",
-      "uz": "pat"
+      "uz": "sekin-sekin urib ko'rmoq"
     },
     {
       "id": "E3-10-12",
@@ -11292,7 +11292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 12,
       "ko": "relief",
-      "uz": "relief"
+      "uz": "yengillik"
     },
     {
       "id": "E3-10-13",
@@ -11300,7 +11300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 13,
       "ko": "reproduce",
-      "uz": "reproduce"
+      "uz": "nusxasini yaratmoq"
     },
     {
       "id": "E3-10-14",
@@ -11308,7 +11308,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 14,
       "ko": "rhyme",
-      "uz": "rhyme"
+      "uz": "qofiya"
     },
     {
       "id": "E3-10-15",
@@ -11316,7 +11316,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 15,
       "ko": "suck",
-      "uz": "suck"
+      "uz": "so'rmoq, simirmoq"
     },
     {
       "id": "E3-10-16",
@@ -11324,7 +11324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 16,
       "ko": "urgent",
-      "uz": "urgent"
+      "uz": "shoshilinch, muhim"
     },
     {
       "id": "E3-10-17",
@@ -11332,7 +11332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 17,
       "ko": "vanish",
-      "uz": "vanish"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-10-18",
@@ -11340,7 +11340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 18,
       "ko": "wagon",
-      "uz": "wagon"
+      "uz": "arava"
     },
     {
       "id": "E3-10-19",
@@ -11348,7 +11348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 19,
       "ko": "wrinkle",
-      "uz": "wrinkle"
+      "uz": "ajin"
     },
     {
       "id": "E3-11-0",
@@ -11356,7 +11356,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 0,
       "ko": "abnormal",
-      "uz": "abnormal"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-11-1",
@@ -11364,7 +11364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 1,
       "ko": "bamboo",
-      "uz": "bamboo"
+      "uz": "bambuk"
     },
     {
       "id": "E3-11-2",
@@ -11372,7 +11372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 2,
       "ko": "blossom",
-      "uz": "blossom"
+      "uz": "gul"
     },
     {
       "id": "E3-11-3",
@@ -11380,7 +11380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 3,
       "ko": "compass",
-      "uz": "compass"
+      "uz": "kompas"
     },
     {
       "id": "E3-11-4",
@@ -11388,7 +11388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 4,
       "ko": "dialect",
-      "uz": "dialect"
+      "uz": "sheva, dialekt"
     },
     {
       "id": "E3-11-5",
@@ -11396,7 +11396,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 5,
       "ko": "dishonest",
-      "uz": "dishonest"
+      "uz": "vijdonsiz, noinsof"
     },
     {
       "id": "E3-11-6",
@@ -11404,7 +11404,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 6,
       "ko": "dwarf",
-      "uz": "dwarf"
+      "uz": "gnom, pakana odam"
     },
     {
       "id": "E3-11-7",
@@ -11412,7 +11412,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 7,
       "ko": "ecosystem",
-      "uz": "ecosystem"
+      "uz": "ekotizim, flora va fauna"
     },
     {
       "id": "E3-11-8",
@@ -11420,7 +11420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 8,
       "ko": "fatal",
-      "uz": "fatal"
+      "uz": "halokatli, mash'um"
     },
     {
       "id": "E3-11-9",
@@ -11428,7 +11428,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 9,
       "ko": "impatient",
-      "uz": "impatient"
+      "uz": "sabrsiz, toqatsiz"
     },
     {
       "id": "E3-11-10",
@@ -11436,7 +11436,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 10,
       "ko": "leaf",
-      "uz": "leaf"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-11-11",
@@ -11444,7 +11444,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 11,
       "ko": "manuscript",
-      "uz": "manuscript"
+      "uz": "qadimiy qo'lyozma"
     },
     {
       "id": "E3-11-12",
@@ -11452,7 +11452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 12,
       "ko": "marsh",
-      "uz": "marsh"
+      "uz": "botqoq"
     },
     {
       "id": "E3-11-13",
@@ -11460,7 +11460,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 13,
       "ko": "patience",
-      "uz": "patience"
+      "uz": "sabr, toqat"
     },
     {
       "id": "E3-11-14",
@@ -11468,7 +11468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 14,
       "ko": "perfume",
-      "uz": "perfume"
+      "uz": "atir, duxi"
     },
     {
       "id": "E3-11-15",
@@ -11476,7 +11476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 15,
       "ko": "pond",
-      "uz": "pond"
+      "uz": "hovuz"
     },
     {
       "id": "E3-11-16",
@@ -11484,7 +11484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 16,
       "ko": "proverb",
-      "uz": "proverb"
+      "uz": "maqol"
     },
     {
       "id": "E3-11-17",
@@ -11492,7 +11492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 17,
       "ko": "pursuit",
-      "uz": "pursuit"
+      "uz": "ta'qib, ketidan quvish"
     },
     {
       "id": "E3-11-18",
@@ -11500,7 +11500,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 18,
       "ko": "recite",
-      "uz": "recite"
+      "uz": "bayon qilmoq, deklamatsiya qilmoq"
     },
     {
       "id": "E3-11-19",
@@ -11508,7 +11508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 19,
       "ko": "wilderness",
-      "uz": "wilderness"
+      "uz": "chakalakzor"
     },
     {
       "id": "E3-12-0",
@@ -11516,7 +11516,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 0,
       "ko": "anticipate",
-      "uz": "anticipate"
+      "uz": "oldindan his qilmoq, oldindan bilmoq"
     },
     {
       "id": "E3-12-1",
@@ -11524,7 +11524,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 1,
       "ko": "barrel",
-      "uz": "barrel"
+      "uz": "bochka"
     },
     {
       "id": "E3-12-2",
@@ -11532,7 +11532,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 2,
       "ko": "beam",
-      "uz": "beam"
+      "uz": "to'sin, sinch"
     },
     {
       "id": "E3-12-3",
@@ -11540,7 +11540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 3,
       "ko": "casual",
-      "uz": "casual"
+      "uz": "norasmiy, oddiy"
     },
     {
       "id": "E3-12-4",
@@ -11548,7 +11548,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 4,
       "ko": "caution",
-      "uz": "caution"
+      "uz": "ehtiyotkorlik"
     },
     {
       "id": "E3-12-5",
@@ -11556,7 +11556,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 5,
       "ko": "contrary",
-      "uz": "contrary"
+      "uz": "zid, teskari"
     },
     {
       "id": "E3-12-6",
@@ -11564,7 +11564,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 6,
       "ko": "deliberate",
-      "uz": "deliberate"
+      "uz": "uyushtirilgan"
     },
     {
       "id": "E3-12-7",
@@ -11572,7 +11572,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 7,
       "ko": "dissolve",
-      "uz": "dissolve"
+      "uz": "eritmoq, erimoq"
     },
     {
       "id": "E3-12-8",
@@ -11580,7 +11580,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 8,
       "ko": "explode",
-      "uz": "explode"
+      "uz": "portlamoq"
     },
     {
       "id": "E3-12-9",
@@ -11588,7 +11588,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 9,
       "ko": "fasten",
-      "uz": "fasten"
+      "uz": "bog'lamoq, mahkamlamoq"
     },
     {
       "id": "E3-12-10",
@@ -11596,7 +11596,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 10,
       "ko": "germ",
-      "uz": "germ"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-12-11",
@@ -11604,7 +11604,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 11,
       "ko": "kit",
-      "uz": "kit"
+      "uz": "zarur buyumlar sumkasi, aptechka"
     },
     {
       "id": "E3-12-12",
@@ -11612,7 +11612,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 12,
       "ko": "puff",
-      "uz": "puff"
+      "uz": "tutun parchasi"
     },
     {
       "id": "E3-12-13",
@@ -11620,7 +11620,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 13,
       "ko": "rag",
-      "uz": "rag"
+      "uz": "latta"
     },
     {
       "id": "E3-12-14",
@@ -11628,7 +11628,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 14,
       "ko": "scatter",
-      "uz": "scatter"
+      "uz": "sochib yubormoq"
     },
     {
       "id": "E3-12-15",
@@ -11636,7 +11636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 15,
       "ko": "scent",
-      "uz": "scent"
+      "uz": "hid, is"
     },
     {
       "id": "E3-12-16",
@@ -11644,7 +11644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 16,
       "ko": "steel",
-      "uz": "steel"
+      "uz": "po'lat"
     },
     {
       "id": "E3-12-17",
@@ -11652,7 +11652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 17,
       "ko": "swift",
-      "uz": "swift"
+      "uz": "tezop, jadal"
     },
     {
       "id": "E3-12-18",
@@ -11660,7 +11660,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 18,
       "ko": "toss",
-      "uz": "toss"
+      "uz": "irg'itmoq"
     },
     {
       "id": "E3-12-19",
@@ -11668,7 +11668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 19,
       "ko": "triumph",
-      "uz": "triumph"
+      "uz": "zafar, g'alaba"
     },
     {
       "id": "E3-13-0",
@@ -11676,7 +11676,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 0,
       "ko": "aboard",
-      "uz": "aboard"
+      "uz": "bortda"
     },
     {
       "id": "E3-13-1",
@@ -11684,7 +11684,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 1,
       "ko": "bitter",
-      "uz": "bitter"
+      "uz": "achchiqlangan, g'azablangan"
     },
     {
       "id": "E3-13-2",
@@ -11692,7 +11692,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 2,
       "ko": "bullet",
-      "uz": "bullet"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-13-3",
@@ -11700,7 +11700,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 3,
       "ko": "devil",
-      "uz": "devil"
+      "uz": "shayton"
     },
     {
       "id": "E3-13-4",
@@ -11708,7 +11708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 4,
       "ko": "drift",
-      "uz": "drift"
+      "uz": "oqib ketmoq"
     },
     {
       "id": "E3-13-5",
@@ -11716,7 +11716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 5,
       "ko": "enforce",
-      "uz": "enforce"
+      "uz": "joriy qilmoq, tatbiq qilmoq"
     },
     {
       "id": "E3-13-6",
@@ -11724,7 +11724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 6,
       "ko": "fountain",
-      "uz": "fountain"
+      "uz": "fontan, favvora"
     },
     {
       "id": "E3-13-7",
@@ -11732,7 +11732,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 7,
       "ko": "harbor",
-      "uz": "harbor"
+      "uz": "gavn, liman"
     },
     {
       "id": "E3-13-8",
@@ -11740,7 +11740,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 8,
       "ko": "inhabit",
-      "uz": "inhabit"
+      "uz": "yashamoq, istiqomat qilmoq"
     },
     {
       "id": "E3-13-9",
@@ -11748,7 +11748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 9,
       "ko": "march",
-      "uz": "march"
+      "uz": "marsh qilmoq"
     },
     {
       "id": "E3-13-10",
@@ -11756,7 +11756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 10,
       "ko": "millionaire",
-      "uz": "millionaire"
+      "uz": "millioner"
     },
     {
       "id": "E3-13-11",
@@ -11764,7 +11764,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 11,
       "ko": "port",
-      "uz": "port"
+      "uz": "port, bandargoh"
     },
     {
       "id": "E3-13-12",
@@ -11772,7 +11772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 12,
       "ko": "sheriff",
-      "uz": "sheriff"
+      "uz": "sherif"
     },
     {
       "id": "E3-13-13",
@@ -11780,7 +11780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 13,
       "ko": "startle",
-      "uz": "startle"
+      "uz": "qo'rqitib yubormoq, cho'chitib yubormoq"
     },
     {
       "id": "E3-13-14",
@@ -11788,7 +11788,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 14,
       "ko": "sweat",
-      "uz": "sweat"
+      "uz": "u. terlamoq"
     },
     {
       "id": "E3-13-15",
@@ -11796,7 +11796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 15,
       "ko": "trigger",
-      "uz": "trigger"
+      "uz": "miltiq tepkisi"
     },
     {
       "id": "E3-13-16",
@@ -11804,7 +11804,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 16,
       "ko": "unify",
-      "uz": "unify"
+      "uz": "birlashtirmoq"
     },
     {
       "id": "E3-13-17",
@@ -11812,7 +11812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 17,
       "ko": "vessel",
-      "uz": "vessel"
+      "uz": "kema"
     },
     {
       "id": "E3-13-18",
@@ -11820,7 +11820,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 18,
       "ko": "voyage",
-      "uz": "voyage"
+      "uz": "safar, sayohat"
     },
     {
       "id": "E3-13-19",
@@ -11828,7 +11828,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 19,
       "ko": "worship",
-      "uz": "worship"
+      "uz": "toat-ibodat qilmoq"
     },
     {
       "id": "E3-13-20",
@@ -11836,7 +11836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 20,
       "ko": "apprentice",
-      "uz": "apprentice"
+      "uz": "shogird"
     },
     {
       "id": "E3-13-21",
@@ -11844,7 +11844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 21,
       "ko": "assure",
-      "uz": "assure"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-13-22",
@@ -11852,7 +11852,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 22,
       "ko": "bandage",
-      "uz": "bandage"
+      "uz": "bint"
     },
     {
       "id": "E3-13-23",
@@ -11860,7 +11860,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 23,
       "ko": "bleed",
-      "uz": "bleed"
+      "uz": "qon yo'qotmoq, qonamoq"
     },
     {
       "id": "E3-13-24",
@@ -11868,7 +11868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 24,
       "ko": "bond",
-      "uz": "bond"
+      "uz": "do'stlashmoq"
     },
     {
       "id": "E3-13-25",
@@ -11876,7 +11876,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 25,
       "ko": "chef",
-      "uz": "chef"
+      "uz": "bosh oshpaz"
     },
     {
       "id": "E3-13-26",
@@ -11884,7 +11884,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 26,
       "ko": "crown",
-      "uz": "crown"
+      "uz": "toj"
     },
     {
       "id": "E3-13-27",
@@ -11892,7 +11892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 27,
       "ko": "departure",
-      "uz": "departure"
+      "uz": "jo'nab ketish"
     },
     {
       "id": "E3-13-28",
@@ -11900,7 +11900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 28,
       "ko": "diligent",
-      "uz": "diligent"
+      "uz": "tirishqoq, quntli"
     },
     {
       "id": "E3-13-29",
@@ -11908,7 +11908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 29,
       "ko": "emperor",
-      "uz": "emperor"
+      "uz": "imperator"
     },
     {
       "id": "E3-13-30",
@@ -11916,7 +11916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 30,
       "ko": "fiber",
-      "uz": "fiber"
+      "uz": "n.tola"
     },
     {
       "id": "E3-13-31",
@@ -11924,7 +11924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 31,
       "ko": "horrible",
-      "uz": "horrible"
+      "uz": "adj.dahshatli, mudhish"
     },
     {
       "id": "E3-13-32",
@@ -11932,7 +11932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 32,
       "ko": "impolite",
-      "uz": "impolite"
+      "uz": "adj.odobsiz, beodob"
     },
     {
       "id": "E3-13-33",
@@ -11940,7 +11940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 33,
       "ko": "kneel",
-      "uz": "kneel"
+      "uz": "cho'kkalamoq"
     },
     {
       "id": "E3-13-34",
@@ -11948,7 +11948,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 34,
       "ko": "luxury",
-      "uz": "luxury"
+      "uz": "n.dabdabali"
     },
     {
       "id": "E3-13-35",
@@ -11956,7 +11956,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 35,
       "ko": "massive",
-      "uz": "massive"
+      "uz": "adj.juda katta"
     },
     {
       "id": "E3-13-36",
@@ -11964,7 +11964,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 36,
       "ko": "panic",
-      "uz": "panic"
+      "uz": "sarosimaga tushmoq"
     },
     {
       "id": "E3-13-37",
@@ -11972,7 +11972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 37,
       "ko": "priority",
-      "uz": "priority"
+      "uz": "muhim vazifa"
     },
     {
       "id": "E3-13-38",
@@ -11980,7 +11980,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 38,
       "ko": "robe",
-      "uz": "robe"
+      "uz": "n.mantiya"
     },
     {
       "id": "E3-13-39",
@@ -11988,7 +11988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 39,
       "ko": "scold",
-      "uz": "scold"
+      "uz": "v.so'kmoq, koyimoq"
     },
     {
       "id": "E3-13-40",
@@ -11996,7 +11996,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 40,
       "ko": "affair",
-      "uz": "affair"
+      "uz": "marosim"
     },
     {
       "id": "E3-13-41",
@@ -12004,7 +12004,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 41,
       "ko": "assembly",
-      "uz": "assembly"
+      "uz": "assambleya"
     },
     {
       "id": "E3-13-42",
@@ -12012,7 +12012,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 42,
       "ko": "bless",
-      "uz": "bless"
+      "uz": "duo qilmoq"
     },
     {
       "id": "E3-13-43",
@@ -12020,7 +12020,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 43,
       "ko": "cereal",
-      "uz": "cereal"
+      "uz": "boshoqli taom"
     },
     {
       "id": "E3-13-44",
@@ -12028,7 +12028,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 44,
       "ko": "cheerful",
-      "uz": "cheerful"
+      "uz": "xursand, quvnoq"
     },
     {
       "id": "E3-13-45",
@@ -12036,7 +12036,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 45,
       "ko": "diameter",
-      "uz": "diameter"
+      "uz": "diametr"
     },
     {
       "id": "E3-13-46",
@@ -12044,7 +12044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 46,
       "ko": "exploit",
-      "uz": "exploit"
+      "uz": "ekspluatatsiya qilmoq, foydalanmoq"
     },
     {
       "id": "E3-13-47",
@@ -12052,7 +12052,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 47,
       "ko": "famine",
-      "uz": "famine"
+      "uz": "ocharchilik"
     },
     {
       "id": "E3-13-48",
@@ -12060,7 +12060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 48,
       "ko": "harvest",
-      "uz": "harvest"
+      "uz": "hosil, o'rim"
     },
     {
       "id": "E3-13-49",
@@ -12068,7 +12068,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 49,
       "ko": "merry",
-      "uz": "merry"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-13-50",
@@ -12076,7 +12076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 50,
       "ko": "nut",
-      "uz": "nut"
+      "uz": "yong'oq"
     },
     {
       "id": "E3-13-51",
@@ -12084,7 +12084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 51,
       "ko": "pardon",
-      "uz": "pardon"
+      "uz": "kechirmoq. Pardon me! - Kechirasiz!"
     },
     {
       "id": "E3-13-52",
@@ -12092,7 +12092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 52,
       "ko": "pharaoh",
-      "uz": "pharaoh"
+      "uz": "fir'avn"
     },
     {
       "id": "E3-13-53",
@@ -12100,7 +12100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 53,
       "ko": "ripe",
-      "uz": "ripe"
+      "uz": "pishgan, yetilgan"
     },
     {
       "id": "E3-13-54",
@@ -12108,7 +12108,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 54,
       "ko": "roast",
-      "uz": "roast"
+      "uz": "kabob qilmoq"
     },
     {
       "id": "E3-13-55",
@@ -12116,7 +12116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 55,
       "ko": "routine",
-      "uz": "routine"
+      "uz": "belgilangan tartib"
     },
     {
       "id": "E3-13-56",
@@ -12124,7 +12124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 56,
       "ko": "scheme",
-      "uz": "scheme"
+      "uz": "loyiha, reja"
     },
     {
       "id": "E3-13-57",
@@ -12132,7 +12132,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 57,
       "ko": "slim",
-      "uz": "slim"
+      "uz": "ingichka, yupqa"
     },
     {
       "id": "E3-13-58",
@@ -12140,7 +12140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 58,
       "ko": "stove",
-      "uz": "stove"
+      "uz": "pech, pechka"
     },
     {
       "id": "E3-13-59",
@@ -12148,7 +12148,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 59,
       "ko": "theft",
-      "uz": "theft"
+      "uz": "o'g'irlik"
     },
     {
       "id": "E3-16-0",
@@ -12156,7 +12156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 0,
       "ko": "adolescent",
-      "uz": "adolescent"
+      "uz": "o'spirin I"
     },
     {
       "id": "E3-16-1",
@@ -12164,7 +12164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 1,
       "ko": "aptitude",
-      "uz": "aptitude"
+      "uz": "tug'ma iqtidor I"
     },
     {
       "id": "E3-16-2",
@@ -12172,7 +12172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 2,
       "ko": "compliment",
-      "uz": "compliment"
+      "uz": "v.maqtab qo'ymoq I"
     },
     {
       "id": "E3-16-3",
@@ -12180,7 +12180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 3,
       "ko": "hinder",
-      "uz": "hinder"
+      "uz": "v.to'sqinlik qilmoq I"
     },
     {
       "id": "E3-16-4",
@@ -12188,7 +12188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 4,
       "ko": "journalism",
-      "uz": "journalism"
+      "uz": "jurnalistika I"
     },
     {
       "id": "E3-16-5",
@@ -12196,7 +12196,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 5,
       "ko": "jury",
-      "uz": "jury"
+      "uz": "n.sud maslahatchilari hay'ati I"
     },
     {
       "id": "E3-16-6",
@@ -12204,7 +12204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 6,
       "ko": "justice",
-      "uz": "justice"
+      "uz": "n.adolat I"
     },
     {
       "id": "E3-16-7",
@@ -12212,7 +12212,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 7,
       "ko": "liberty",
-      "uz": "liberty"
+      "uz": "n.ozodlik I"
     },
     {
       "id": "E3-16-8",
@@ -12220,7 +12220,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 8,
       "ko": "literary",
-      "uz": "literary"
+      "uz": "adj.adabiyotga oid, adabiy, badiiy I"
     },
     {
       "id": "E3-16-9",
@@ -12228,7 +12228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 9,
       "ko": "pharmacy",
-      "uz": "pharmacy"
+      "uz": "dorixona"
     },
     {
       "id": "E3-16-10",
@@ -12236,7 +12236,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 10,
       "ko": "pill",
-      "uz": "pill"
+      "uz": "hapdori"
     },
     {
       "id": "E3-16-11",
@@ -12244,7 +12244,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 11,
       "ko": "presume",
-      "uz": "presume"
+      "uz": "-deb o'ylamoq"
     },
     {
       "id": "E3-16-12",
@@ -12252,7 +12252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 12,
       "ko": "privacy",
-      "uz": "privacy"
+      "uz": "yolg'izlik, xolilik"
     },
     {
       "id": "E3-16-13",
@@ -12260,7 +12260,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 13,
       "ko": "punishment",
-      "uz": "punishment"
+      "uz": "jazo"
     },
     {
       "id": "E3-16-14",
@@ -12268,7 +12268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 14,
       "ko": "sensible",
-      "uz": "sensible"
+      "uz": "aqlli, mulohazali"
     },
     {
       "id": "E3-16-15",
@@ -12276,7 +12276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 15,
       "ko": "slice",
-      "uz": "slice"
+      "uz": "burda, bo'lak"
     },
     {
       "id": "E3-16-16",
@@ -12284,7 +12284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 16,
       "ko": "sorrow",
-      "uz": "sorrow"
+      "uz": "qayg'u, g'am-g'ussa"
     },
     {
       "id": "E3-16-17",
@@ -12292,7 +12292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 17,
       "ko": "straw",
-      "uz": "straw"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-16-18",
@@ -12300,7 +12300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 18,
       "ko": "swell",
-      "uz": "swell"
+      "uz": "kattalashmoq"
     },
     {
       "id": "E3-16-19",
@@ -12308,7 +12308,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 19,
       "ko": "tidy",
-      "uz": "tidy"
+      "uz": "tartibli"
     },
     {
       "id": "E3-17-0",
@@ -12316,7 +12316,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 0,
       "ko": "affection",
-      "uz": "affection"
+      "uz": "sevgi, muhabbat"
     },
     {
       "id": "E3-17-1",
@@ -12324,7 +12324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 1,
       "ko": "agency",
-      "uz": "agency"
+      "uz": "agentlik"
     },
     {
       "id": "E3-17-2",
@@ -12332,7 +12332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 2,
       "ko": "ash",
-      "uz": "ash"
+      "uz": "kul"
     },
     {
       "id": "E3-17-3",
@@ -12340,7 +12340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 3,
       "ko": "confine",
-      "uz": "confine"
+      "uz": "qamamoq, kichik joyda saqlamoq"
     },
     {
       "id": "E3-17-4",
@@ -12348,7 +12348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 4,
       "ko": "dismiss",
-      "uz": "dismiss"
+      "uz": "rad etmoq, e'tiborsiz qoldirmoq"
     },
     {
       "id": "E3-17-5",
@@ -12356,7 +12356,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 5,
       "ko": "erupt",
-      "uz": "erupt"
+      "uz": "toshmoq, qaynab chiqmoq"
     },
     {
       "id": "E3-17-6",
@@ -12364,7 +12364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 6,
       "ko": "fate",
-      "uz": "fate"
+      "uz": "taqdir, qismat"
     },
     {
       "id": "E3-17-7",
@@ -12372,7 +12372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 7,
       "ko": "lava",
-      "uz": "lava"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-17-8",
@@ -12380,7 +12380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 8,
       "ko": "miserable",
-      "uz": "miserable"
+      "uz": "g'amgin, xafa"
     },
     {
       "id": "E3-17-9",
@@ -12388,7 +12388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 9,
       "ko": "navigate",
-      "uz": "navigate"
+      "uz": "boshqarmoq"
     },
     {
       "id": "E3-17-10",
@@ -12396,7 +12396,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 10,
       "ko": "originate",
-      "uz": "originate"
+      "uz": "paydo bo'lmoq, vujudga kelmoq"
     },
     {
       "id": "E3-17-11",
@@ -12404,7 +12404,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 11,
       "ko": "remainder",
-      "uz": "remainder"
+      "uz": "qolgan, qoldiq"
     },
     {
       "id": "E3-17-12",
@@ -12412,7 +12412,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 12,
       "ko": "retrieve",
-      "uz": "retrieve"
+      "uz": "topmoq; qaytarib olmoq"
     },
     {
       "id": "E3-17-13",
@@ -12420,7 +12420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 13,
       "ko": "shallow",
-      "uz": "shallow"
+      "uz": "sayoz"
     },
     {
       "id": "E3-17-14",
@@ -12428,7 +12428,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 14,
       "ko": "slope",
-      "uz": "slope"
+      "uz": "qiyalik, nishab"
     },
     {
       "id": "E3-17-15",
@@ -12436,7 +12436,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 15,
       "ko": "span",
-      "uz": "span"
+      "uz": "davom etmoq"
     },
     {
       "id": "E3-17-16",
@@ -12444,7 +12444,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 16,
       "ko": "superstition",
-      "uz": "superstition"
+      "uz": "irim-sirim, bid'at"
     },
     {
       "id": "E3-17-17",
@@ -12452,7 +12452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 17,
       "ko": "sympathy",
-      "uz": "sympathy"
+      "uz": "achinish"
     },
     {
       "id": "E3-17-18",
@@ -12460,7 +12460,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 18,
       "ko": "vibrate",
-      "uz": "vibrate"
+      "uz": "tebranmoq, titramoq"
     },
     {
       "id": "E3-17-19",
@@ -12468,7 +12468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 19,
       "ko": "wander",
-      "uz": "wander"
+      "uz": "aylanib yurmoq"
     },
     {
       "id": "E3-18-0",
@@ -12476,7 +12476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 0,
       "ko": "armor",
-      "uz": "armor"
+      "uz": "sovut"
     },
     {
       "id": "E3-18-1",
@@ -12484,7 +12484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 1,
       "ko": "blaze",
-      "uz": "blaze"
+      "uz": "alanga olmoq"
     },
     {
       "id": "E3-18-2",
@@ -12492,7 +12492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 2,
       "ko": "boom",
-      "uz": "boom"
+      "uz": "baland ovoz chiqarmoq"
     },
     {
       "id": "E3-18-3",
@@ -12500,7 +12500,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 3,
       "ko": "cliff",
-      "uz": "cliff"
+      "uz": "tik qoya"
     },
     {
       "id": "E3-18-4",
@@ -12508,7 +12508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 4,
       "ko": "flame",
-      "uz": "flame"
+      "uz": "alanga, olov"
     },
     {
       "id": "E3-18-5",
@@ -12516,7 +12516,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 5,
       "ko": "independence",
-      "uz": "independence"
+      "uz": "mustaqillik, ozodlik"
     },
     {
       "id": "E3-18-6",
@@ -12524,7 +12524,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 6,
       "ko": "invasion",
-      "uz": "invasion"
+      "uz": "istilo, okkupatsiya"
     },
     {
       "id": "E3-18-7",
@@ -12532,7 +12532,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 7,
       "ko": "knight",
-      "uz": "knight"
+      "uz": "ritsar"
     },
     {
       "id": "E3-18-8",
@@ -12540,7 +12540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 8,
       "ko": "lightning",
-      "uz": "lightning"
+      "uz": "chaqmoq, yashin"
     },
     {
       "id": "E3-18-9",
@@ -12548,7 +12548,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 9,
       "ko": "rebel",
-      "uz": "rebel"
+      "uz": "isyonchi, muxolifatchi"
     },
     {
       "id": "E3-18-10",
@@ -12556,7 +12556,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 10,
       "ko": "retreat",
-      "uz": "retreat"
+      "uz": "chekinmoq"
     },
     {
       "id": "E3-18-11",
@@ -12564,7 +12564,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 11,
       "ko": "revolution",
-      "uz": "revolution"
+      "uz": "inqilob"
     },
     {
       "id": "E3-18-12",
@@ -12572,7 +12572,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 12,
       "ko": "spear",
-      "uz": "spear"
+      "uz": "nayza"
     },
     {
       "id": "E3-18-13",
@@ -12580,7 +12580,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 13,
       "ko": "steep",
-      "uz": "steep"
+      "uz": "tik, tikka"
     },
     {
       "id": "E3-18-14",
@@ -12588,7 +12588,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 14,
       "ko": "summit",
-      "uz": "summit"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-18-15",
@@ -12596,7 +12596,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 15,
       "ko": "thunder",
-      "uz": "thunder"
+      "uz": "chaqmoq ovozi"
     },
     {
       "id": "E3-18-16",
@@ -12604,7 +12604,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 16,
       "ko": "troops",
-      "uz": "troops"
+      "uz": "qo'shin, askarlar"
     },
     {
       "id": "E3-18-17",
@@ -12612,7 +12612,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 17,
       "ko": "warrior",
-      "uz": "warrior"
+      "uz": "jangchi, askar"
     },
     {
       "id": "E3-18-18",
@@ -12620,7 +12620,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 18,
       "ko": "withdraw",
-      "uz": "withdraw"
+      "uz": "chekinmoq, ortga qaytmoq"
     },
     {
       "id": "E3-18-19",
@@ -12628,7 +12628,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 19,
       "ko": "yield",
-      "uz": "yield"
+      "uz": "yon bermoq, o'tkazib yubormoq"
     },
     {
       "id": "E3-19-0",
@@ -12636,7 +12636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 0,
       "ko": "bench",
-      "uz": "bench"
+      "uz": "skameyka"
     },
     {
       "id": "E3-19-1",
@@ -12644,7 +12644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 1,
       "ko": "confront",
-      "uz": "confront"
+      "uz": "tik qaramoq, qarshi turmoq"
     },
     {
       "id": "E3-19-2",
@@ -12652,7 +12652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 2,
       "ko": "daisy",
-      "uz": "daisy"
+      "uz": "dastorgul"
     },
     {
       "id": "E3-19-3",
@@ -12660,7 +12660,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 3,
       "ko": "dispute",
-      "uz": "dispute"
+      "uz": "bahs, tortishuv"
     },
     {
       "id": "E3-19-4",
@@ -12668,7 +12668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 4,
       "ko": "horror",
-      "uz": "horror"
+      "uz": "qo'rquv"
     },
     {
       "id": "E3-19-5",
@@ -12676,7 +12676,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 5,
       "ko": "incident",
-      "uz": "incident"
+      "uz": "mojaro, janjal"
     },
     {
       "id": "E3-19-6",
@@ -12684,7 +12684,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 6,
       "ko": "mist",
-      "uz": "mist"
+      "uz": "qirovli tuman"
     },
     {
       "id": "E3-19-7",
@@ -12692,7 +12692,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 7,
       "ko": "object",
-      "uz": "object"
+      "uz": "buyum, narsa"
     },
     {
       "id": "E3-19-8",
@@ -12700,7 +12700,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 8,
       "ko": "orphan",
-      "uz": "orphan"
+      "uz": "yetim, yesir"
     },
     {
       "id": "E3-19-9",
@@ -12708,7 +12708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 9,
       "ko": "plot",
-      "uz": "plot"
+      "uz": "fitna uyushtirmoq"
     },
     {
       "id": "E3-19-10",
@@ -12716,7 +12716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 10,
       "ko": "pregnant",
-      "uz": "pregnant"
+      "uz": "homilador"
     },
     {
       "id": "E3-19-11",
@@ -12724,7 +12724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 11,
       "ko": "rage",
-      "uz": "rage"
+      "uz": "g'azab, qahr"
     },
     {
       "id": "E3-19-12",
@@ -12732,7 +12732,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 12,
       "ko": "revenge",
-      "uz": "revenge"
+      "uz": "qasos, o'ch"
     },
     {
       "id": "E3-19-13",
@@ -12740,7 +12740,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 13,
       "ko": "shame",
-      "uz": "shame"
+      "uz": "uyat, sharmandalik"
     },
     {
       "id": "E3-19-14",
@@ -12748,7 +12748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 14,
       "ko": "sigh",
-      "uz": "sigh"
+      "uz": "xo'rsinmoq"
     },
     {
       "id": "E3-19-15",
@@ -12756,7 +12756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 15,
       "ko": "sneak",
-      "uz": "sneak"
+      "uz": "sezdirmay ketmoq"
     },
     {
       "id": "E3-19-16",
@@ -12764,7 +12764,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 16,
       "ko": "spare",
-      "uz": "spare"
+      "uz": "berib yubormoq"
     },
     {
       "id": "E3-19-17",
@@ -12772,7 +12772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 17,
       "ko": "stem",
-      "uz": "stem"
+      "uz": "poya"
     },
     {
       "id": "E3-19-18",
@@ -12780,7 +12780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 18,
       "ko": "supper",
-      "uz": "supper"
+      "uz": "kechki taom"
     },
     {
       "id": "E3-19-19",
@@ -12788,7 +12788,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 19,
       "ko": "tender",
-      "uz": "tender"
+      "uz": "yumshoq, barra"
     },
     {
       "id": "E3-20-0",
@@ -12796,7 +12796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 0,
       "ko": "beneath",
-      "uz": "beneath"
+      "uz": "ostida, tagida"
     },
     {
       "id": "E3-20-1",
@@ -12804,7 +12804,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 1,
       "ko": "cub",
-      "uz": "cub"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-20-2",
@@ -12812,7 +12812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 2,
       "ko": "dawn",
-      "uz": "dawn"
+      "uz": "tong, sahar"
     },
     {
       "id": "E3-20-3",
@@ -12820,7 +12820,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 3,
       "ko": "dissatisfied",
-      "uz": "dissatisfied"
+      "uz": "qoniqmagan, norozi"
     },
     {
       "id": "E3-20-4",
@@ -12828,7 +12828,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 4,
       "ko": "ease",
-      "uz": "ease"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-20-5",
@@ -12836,7 +12836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 5,
       "ko": "evident",
-      "uz": "evident"
+      "uz": "ayon, ma'lum"
     },
     {
       "id": "E3-20-6",
@@ -12844,7 +12844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 6,
       "ko": "hail",
-      "uz": "hail"
+      "uz": "do'l"
     },
     {
       "id": "E3-20-7",
@@ -12852,7 +12852,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 7,
       "ko": "howl",
-      "uz": "howl"
+      "uz": "uvillamoq"
     },
     {
       "id": "E3-20-8",
@@ -12860,7 +12860,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 8,
       "ko": "leap",
-      "uz": "leap"
+      "uz": "sakrab o'tmoq, saqlamoq"
     },
     {
       "id": "E3-20-9",
@@ -12868,7 +12868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 9,
       "ko": "magnificent",
-      "uz": "magnificent"
+      "uz": "ajoyib, zo'r"
     },
     {
       "id": "E3-20-10",
@@ -12876,7 +12876,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 10,
       "ko": "necessity",
-      "uz": "necessity"
+      "uz": "zaruriyat, ehtiyoj"
     },
     {
       "id": "E3-20-11",
@@ -12884,7 +12884,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 11,
       "ko": "outcome",
-      "uz": "outcome"
+      "uz": "natija, samara"
     },
     {
       "id": "E3-20-12",
@@ -12892,7 +12892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 12,
       "ko": "pile",
-      "uz": "pile"
+      "uz": "uyum, g'aram"
     },
     {
       "id": "E3-20-13",
@@ -12900,7 +12900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 13,
       "ko": "profound",
-      "uz": "profound"
+      "uz": "teran"
     },
     {
       "id": "E3-20-14",
@@ -12908,7 +12908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 14,
       "ko": "seize",
-      "uz": "seize"
+      "uz": "changallamoq"
     },
     {
       "id": "E3-20-15",
@@ -12916,7 +12916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 15,
       "ko": "squeeze",
-      "uz": "squeeze"
+      "uz": "siqmoq, qismoq"
     },
     {
       "id": "E3-20-16",
@@ -12924,7 +12924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 16,
       "ko": "supreme",
-      "uz": "supreme"
+      "uz": "oliy, yuqori"
     },
     {
       "id": "E3-20-17",
@@ -12932,7 +12932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 17,
       "ko": "terrific",
-      "uz": "terrific"
+      "uz": "juda yaxshi"
     },
     {
       "id": "E3-20-18",
@@ -12940,7 +12940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 18,
       "ko": "trait",
-      "uz": "trait"
+      "uz": "o'ziga xoslik"
     },
     {
       "id": "E3-20-19",
@@ -12948,7 +12948,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 19,
       "ko": "vital",
-      "uz": "vital"
+      "uz": "muhim, zarur, kerakli"
     },
     {
       "id": "E3-21-0",
@@ -12956,7 +12956,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 0,
       "ko": "accustomed",
-      "uz": "accustomed"
+      "uz": "odatlangan, o'rgangan"
     },
     {
       "id": "E3-21-1",
@@ -12964,7 +12964,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 1,
       "ko": "affirm",
-      "uz": "affirm"
+      "uz": "tasdiqlamoq"
     },
     {
       "id": "E3-21-2",
@@ -12972,7 +12972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 2,
       "ko": "astonished",
-      "uz": "astonished"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-21-3",
@@ -12980,7 +12980,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 3,
       "ko": "bang",
-      "uz": "bang"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-21-4",
@@ -12988,7 +12988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 4,
       "ko": "clan",
-      "uz": "clan"
+      "uz": "urug'-aymoq"
     },
     {
       "id": "E3-21-5",
@@ -12996,7 +12996,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 5,
       "ko": "dim",
-      "uz": "dim"
+      "uz": "nursiz, xira"
     },
     {
       "id": "E3-21-6",
@@ -13004,7 +13004,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 6,
       "ko": "emphasis",
-      "uz": "emphasis"
+      "uz": "alohida e'tibor"
     },
     {
       "id": "E3-21-7",
@@ -13012,7 +13012,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 7,
       "ko": "fable",
-      "uz": "fable"
+      "uz": "masal"
     },
     {
       "id": "E3-21-8",
@@ -13020,7 +13020,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 8,
       "ko": "feast",
-      "uz": "feast"
+      "uz": "ziyofat, bazm"
     },
     {
       "id": "E3-21-9",
@@ -13028,7 +13028,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 9,
       "ko": "glow",
-      "uz": "glow"
+      "uz": "nur sochmoq, shula taratmoq"
     },
     {
       "id": "E3-21-10",
@@ -13036,7 +13036,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 10,
       "ko": "hollow",
-      "uz": "hollow"
+      "uz": "kavak, g'ovak"
     },
     {
       "id": "E3-21-11",
@@ -13044,7 +13044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 11,
       "ko": "instinct",
-      "uz": "instinct"
+      "uz": "instinkt"
     },
     {
       "id": "E3-21-12",
@@ -13052,7 +13052,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 12,
       "ko": "joint",
-      "uz": "joint"
+      "uz": "bo'g'im"
     },
     {
       "id": "E3-21-13",
@@ -13060,7 +13060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 13,
       "ko": "leak",
-      "uz": "leak"
+      "uz": "sizib chiqmoq, oqmoq"
     },
     {
       "id": "E3-21-14",
@@ -13068,7 +13068,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 14,
       "ko": "physician",
-      "uz": "physician"
+      "uz": "doktor"
     },
     {
       "id": "E3-21-15",
@@ -13076,7 +13076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 15,
       "ko": "sacrifice",
-      "uz": "sacrifice"
+      "uz": "fido qilmoq, bahridan o'tmoq"
     },
     {
       "id": "E3-21-16",
@@ -13084,7 +13084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 16,
       "ko": "stiff",
-      "uz": "stiff"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-21-17",
@@ -13092,7 +13092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 17,
       "ko": "stroke",
-      "uz": "stroke"
+      "uz": "silamoq, siypamoq"
     },
     {
       "id": "E3-21-18",
@@ -13100,7 +13100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 18,
       "ko": "tragic",
-      "uz": "tragic"
+      "uz": "fojiali"
     },
     {
       "id": "E3-21-19",
@@ -13108,7 +13108,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 19,
       "ko": "tune",
-      "uz": "tune"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-22-0",
@@ -13116,7 +13116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 0,
       "ko": "accommodate",
-      "uz": "accommodate"
+      "uz": "joy bilan ta'minlamoq"
     },
     {
       "id": "E3-22-1",
@@ -13124,7 +13124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 1,
       "ko": "circus",
-      "uz": "circus"
+      "uz": "sirk"
     },
     {
       "id": "E3-22-2",
@@ -13132,7 +13132,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 2,
       "ko": "coincide",
-      "uz": "coincide"
+      "uz": "ayni bir vaqtda sodir bo'lmoq"
     },
     {
       "id": "E3-22-3",
@@ -13140,7 +13140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 3,
       "ko": "commission",
-      "uz": "commission"
+      "uz": "topshiriq bermoq, majburiyat yuklam"
     },
     {
       "id": "E3-22-4",
@@ -13148,7 +13148,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 4,
       "ko": "dose",
-      "uz": "dose"
+      "uz": "doza, miqdor"
     },
     {
       "id": "E3-22-5",
@@ -13156,7 +13156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 5,
       "ko": "dye",
-      "uz": "dye"
+      "uz": "bo'yamoq"
     },
     {
       "id": "E3-22-6",
@@ -13164,7 +13164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 6,
       "ko": "extent",
-      "uz": "extent"
+      "uz": "daraja"
     },
     {
       "id": "E3-22-7",
@@ -13172,7 +13172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 7,
       "ko": "gender",
-      "uz": "gender"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-22-8",
@@ -13180,7 +13180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 8,
       "ko": "headline",
-      "uz": "headline"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-22-9",
@@ -13188,7 +13188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 9,
       "ko": "informal",
-      "uz": "informal"
+      "uz": "norasmiy"
     },
     {
       "id": "E3-22-10",
@@ -13196,7 +13196,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 10,
       "ko": "inquire",
-      "uz": "inquire"
+      "uz": "so'ramoq, so'rab bilmoq"
     },
     {
       "id": "E3-22-11",
@@ -13204,7 +13204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 11,
       "ko": "messenger",
-      "uz": "messenger"
+      "uz": "xabarchi, darakchi"
     },
     {
       "id": "E3-22-12",
@@ -13212,7 +13212,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 12,
       "ko": "peer",
-      "uz": "peer"
+      "uz": "diqqat bilan qaramoq"
     },
     {
       "id": "E3-22-13",
@@ -13220,7 +13220,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 13,
       "ko": "portrait",
-      "uz": "portrait"
+      "uz": "portret, sur'at"
     },
     {
       "id": "E3-22-14",
@@ -13228,7 +13228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 14,
       "ko": "pose",
-      "uz": "pose"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-22-15",
@@ -13236,7 +13236,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 15,
       "ko": "ranch",
-      "uz": "ranch"
+      "uz": "rancho, ferma"
     },
     {
       "id": "E3-22-16",
@@ -13244,7 +13244,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 16,
       "ko": "steer",
-      "uz": "steer"
+      "uz": "boshqarmoq"
     },
     {
       "id": "E3-22-17",
@@ -13252,7 +13252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 17,
       "ko": "stripe",
-      "uz": "stripe"
+      "uz": "yo'l-yo'l chiziq"
     },
     {
       "id": "E3-22-18",
@@ -13260,7 +13260,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 18,
       "ko": "tame",
-      "uz": "tame"
+      "uz": "qo'lga o'rgangan"
     },
     {
       "id": "E3-22-19",
@@ -13268,7 +13268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 19,
       "ko": "tempt",
-      "uz": "tempt"
+      "uz": "undamoq"
     },
     {
       "id": "E3-23-0",
@@ -13276,7 +13276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 0,
       "ko": "aborigine",
-      "uz": "aborigine"
+      "uz": "aborigen"
     },
     {
       "id": "E3-23-1",
@@ -13284,7 +13284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 1,
       "ko": "ban",
-      "uz": "ban"
+      "uz": "taqiqlamoq"
     },
     {
       "id": "E3-23-2",
@@ -13292,7 +13292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 2,
       "ko": "cautious",
-      "uz": "cautious"
+      "uz": "ehtiyotkor"
     },
     {
       "id": "E3-23-3",
@@ -13300,7 +13300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 3,
       "ko": "confess",
-      "uz": "confess"
+      "uz": "tan olmoq"
     },
     {
       "id": "E3-23-4",
@@ -13308,7 +13308,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 4,
       "ko": "cottage",
-      "uz": "cottage"
+      "uz": "qishloq uyi, kotedj"
     },
     {
       "id": "E3-23-5",
@@ -13316,7 +13316,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 5,
       "ko": "daytime",
-      "uz": "daytime"
+      "uz": "kunduz kuni"
     },
     {
       "id": "E3-23-6",
@@ -13324,7 +13324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 6,
       "ko": "desperate",
-      "uz": "desperate"
+      "uz": "ilojsiz"
     },
     {
       "id": "E3-23-7",
@@ -13332,7 +13332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 7,
       "ko": "fade",
-      "uz": "fade"
+      "uz": "rangini yo'qotmoq"
     },
     {
       "id": "E3-23-8",
@@ -13340,7 +13340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 8,
       "ko": "fierce",
-      "uz": "fierce"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-23-9",
@@ -13348,7 +13348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 9,
       "ko": "gamble",
-      "uz": "gamble"
+      "uz": "qumor o'ynamoq"
     },
     {
       "id": "E3-23-10",
@@ -13356,7 +13356,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 10,
       "ko": "lawn",
-      "uz": "lawn"
+      "uz": "maysazor"
     },
     {
       "id": "E3-23-11",
@@ -13364,7 +13364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 11,
       "ko": "mow",
-      "uz": "mow"
+      "uz": "o't o'rmoq"
     },
     {
       "id": "E3-23-12",
@@ -13372,7 +13372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 12,
       "ko": "outlaw",
-      "uz": "outlaw"
+      "uz": "quvg'indi, qidiruvdagi shaxs"
     },
     {
       "id": "E3-23-13",
@@ -13380,7 +13380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 13,
       "ko": "prospect",
-      "uz": "prospect"
+      "uz": "maqsad, niyat"
     },
     {
       "id": "E3-23-14",
@@ -13388,7 +13388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 14,
       "ko": "purse",
-      "uz": "purse"
+      "uz": "karmon"
     },
     {
       "id": "E3-23-15",
@@ -13396,7 +13396,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 15,
       "ko": "rod",
-      "uz": "rod"
+      "uz": "qalmoq"
     },
     {
       "id": "E3-23-16",
@@ -13404,7 +13404,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 16,
       "ko": "seldom",
-      "uz": "seldom"
+      "uz": "kamdan-kam"
     },
     {
       "id": "E3-23-17",
@@ -13412,7 +13412,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 17,
       "ko": "shave",
-      "uz": "shave"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-23-18",
@@ -13420,7 +13420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 18,
       "ko": "terrified",
-      "uz": "terrified"
+      "uz": "juda qo'rqqan"
     },
     {
       "id": "E3-23-19",
@@ -13428,7 +13428,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 19,
       "ko": "wizard",
-      "uz": "wizard"
+      "uz": "sehrgar"
     },
     {
       "id": "E3-24-0",
@@ -13436,7 +13436,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 0,
       "ko": "baggage",
-      "uz": "baggage"
+      "uz": "yuk"
     },
     {
       "id": "E3-24-1",
@@ -13444,7 +13444,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 1,
       "ko": "bulb",
-      "uz": "bulb"
+      "uz": "lampochka"
     },
     {
       "id": "E3-24-2",
@@ -13452,7 +13452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 2,
       "ko": "bundle",
-      "uz": "bundle"
+      "uz": "pochka, dasta"
     },
     {
       "id": "E3-24-3",
@@ -13460,7 +13460,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 3,
       "ko": "cattle",
-      "uz": "cattle"
+      "uz": "chorva mollari"
     },
     {
       "id": "E3-24-4",
@@ -13468,7 +13468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 4,
       "ko": "flee",
-      "uz": "flee"
+      "uz": "qochmoq, qochib qutulmoq"
     },
     {
       "id": "E3-24-5",
@@ -13476,7 +13476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 5,
       "ko": "graze",
-      "uz": "graze"
+      "uz": "o't/maysa yemoq"
     },
     {
       "id": "E3-24-6",
@@ -13484,7 +13484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 6,
       "ko": "greed",
-      "uz": "greed"
+      "uz": "ochko'zlik"
     },
     {
       "id": "E3-24-7",
@@ -13492,7 +13492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 7,
       "ko": "herd",
-      "uz": "herd"
+      "uz": "poda"
     },
     {
       "id": "E3-24-8",
@@ -13500,7 +13500,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 8,
       "ko": "initiate",
-      "uz": "initiate"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-24-9",
@@ -13508,7 +13508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 9,
       "ko": "lane",
-      "uz": "lane"
+      "uz": "yo'lak"
     },
     {
       "id": "E3-24-10",
@@ -13516,7 +13516,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 10,
       "ko": "luggage",
-      "uz": "luggage"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-24-11",
@@ -13524,7 +13524,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 11,
       "ko": "nerve",
-      "uz": "nerve"
+      "uz": "jasorat"
     },
     {
       "id": "E3-24-12",
@@ -13532,7 +13532,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 12,
       "ko": "optimist",
-      "uz": "optimist"
+      "uz": "n.optimist, nekbin"
     },
     {
       "id": "E3-24-13",
@@ -13540,7 +13540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 13,
       "ko": "parade",
-      "uz": "parade"
+      "uz": "parad, namoyish"
     },
     {
       "id": "E3-24-14",
@@ -13548,7 +13548,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 14,
       "ko": "pave",
-      "uz": "pave"
+      "uz": "tosh yotqizmoq"
     },
     {
       "id": "E3-24-15",
@@ -13556,7 +13556,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 15,
       "ko": "phantom",
-      "uz": "phantom"
+      "uz": "arvoh, sharpa"
     },
     {
       "id": "E3-24-16",
@@ -13564,7 +13564,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 16,
       "ko": "portable",
-      "uz": "portable"
+      "uz": "adj.ixcham, ko'tarib yurishga qulay"
     },
     {
       "id": "E3-24-17",
@@ -13572,7 +13572,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 17,
       "ko": "poster",
-      "uz": "poster"
+      "uz": "n.plakat, afisha"
     },
     {
       "id": "E3-24-18",
@@ -13580,7 +13580,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 18,
       "ko": "scratch",
-      "uz": "scratch"
+      "uz": "qashimoq"
     },
     {
       "id": "E3-24-19",
@@ -13588,7 +13588,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 19,
       "ko": "symphony",
-      "uz": "symphony"
+      "uz": "simfoniya"
     },
     {
       "id": "E3-24-20",
@@ -13596,7 +13596,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 20,
       "ko": "widow",
-      "uz": "widow"
+      "uz": "beva, tul"
     },
     {
       "id": "E3-25-0",
@@ -13604,7 +13604,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 0,
       "ko": "circulate",
-      "uz": "circulate"
+      "uz": "tarqatmoq, yoymoq"
     },
     {
       "id": "E3-25-1",
@@ -13612,7 +13612,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 1,
       "ko": "consequent",
-      "uz": "consequent"
+      "uz": "oqibatda, natija o'laroq"
     },
     {
       "id": "E3-25-2",
@@ -13620,7 +13620,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 2,
       "ko": "derive",
-      "uz": "derive"
+      "uz": "kelib chiqmoq, hosil bo'lmoq"
     },
     {
       "id": "E3-25-3",
@@ -13628,7 +13628,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 3,
       "ko": "drown",
-      "uz": "drown"
+      "uz": "cho'kib o'lmoq"
     },
     {
       "id": "E3-25-4",
@@ -13636,7 +13636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 4,
       "ko": "dynasty",
-      "uz": "dynasty"
+      "uz": "n.sulola"
     },
     {
       "id": "E3-25-5",
@@ -13644,7 +13644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 5,
       "ko": "fraction",
-      "uz": "fraction"
+      "uz": "n.bo'lak, parcha"
     },
     {
       "id": "E3-25-6",
@@ -13652,7 +13652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 6,
       "ko": "frost",
-      "uz": "frost"
+      "uz": "qirov"
     },
     {
       "id": "E3-25-7",
@@ -13660,7 +13660,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 7,
       "ko": "illusion",
-      "uz": "illusion"
+      "uz": "illyuziya"
     },
     {
       "id": "E3-25-8",
@@ -13668,7 +13668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 8,
       "ko": "invade",
-      "uz": "invade"
+      "uz": "kirib vayron qilmoq"
     },
     {
       "id": "E3-25-9",
@@ -13676,7 +13676,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 9,
       "ko": "lieutenant",
-      "uz": "lieutenant"
+      "uz": "n.leytenant"
     },
     {
       "id": "E3-25-10",
@@ -13684,7 +13684,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 10,
       "ko": "marine",
-      "uz": "marine"
+      "uz": "dengizga aloqador, dengiz..."
     },
     {
       "id": "E3-25-11",
@@ -13692,7 +13692,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 11,
       "ko": "merit",
-      "uz": "merit"
+      "uz": "taqdirlashga loyiq xizmat"
     },
     {
       "id": "E3-25-12",
@@ -13700,7 +13700,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 12,
       "ko": "navy",
-      "uz": "navy"
+      "uz": "n.Harbiy dengiz kuchlari"
     },
     {
       "id": "E3-25-13",
@@ -13708,7 +13708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 13,
       "ko": "polar",
-      "uz": "polar"
+      "uz": "qutbdagi"
     },
     {
       "id": "E3-25-14",
@@ -13716,7 +13716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 14,
       "ko": "ray",
-      "uz": "ray"
+      "uz": "nur"
     },
     {
       "id": "E3-25-15",
@@ -13724,7 +13724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 15,
       "ko": "resign",
-      "uz": "resign"
+      "uz": "v.ishdan bo'shamoq"
     },
     {
       "id": "E3-25-16",
@@ -13732,7 +13732,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 16,
       "ko": "suicide",
-      "uz": "suicide"
+      "uz": "n.o'z joniga qasd qilish"
     },
     {
       "id": "E3-25-17",
@@ -13740,7 +13740,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 17,
       "ko": "tremble",
-      "uz": "tremble"
+      "uz": "v.sovuqdan titramoq"
     },
     {
       "id": "E3-25-18",
@@ -13748,7 +13748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 18,
       "ko": "underlying",
-      "uz": "underlying"
+      "uz": "] adj.yashirin, pinhoniy"
     },
     {
       "id": "E3-25-19",
@@ -13756,7 +13756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 19,
       "ko": "via",
-      "uz": "via"
+      "uz": "orqali"
     },
     {
       "id": "E3-26-0",
@@ -13764,7 +13764,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 0,
       "ko": "alter",
-      "uz": "alter"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-26-1",
@@ -13772,7 +13772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 1,
       "ko": "aside",
-      "uz": "aside"
+      "uz": "chekkada"
     },
     {
       "id": "E3-26-2",
@@ -13780,7 +13780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 2,
       "ko": "autumn",
-      "uz": "autumn"
+      "uz": "n.kuz"
     },
     {
       "id": "E3-26-3",
@@ -13788,7 +13788,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 3,
       "ko": "blend",
-      "uz": "blend"
+      "uz": "v.aralashtirmoq"
     },
     {
       "id": "E3-26-4",
@@ -13796,7 +13796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 4,
       "ko": "collapse",
-      "uz": "collapse"
+      "uz": "v.qulab tushmoq"
     },
     {
       "id": "E3-26-5",
@@ -13804,7 +13804,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 5,
       "ko": "crush",
-      "uz": "crush"
+      "uz": "bosmoq, preslamoq"
     },
     {
       "id": "E3-26-6",
@@ -13812,7 +13812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 6,
       "ko": "curve",
-      "uz": "curve"
+      "uz": "egilmoq, bukilmoq"
     },
     {
       "id": "E3-26-7",
@@ -13820,7 +13820,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 7,
       "ko": "disgusting",
-      "uz": "disgusting"
+      "uz": "jirkanch, qo'lansa"
     },
     {
       "id": "E3-26-8",
@@ -13828,7 +13828,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 8,
       "ko": "drain",
-      "uz": "drain"
+      "uz": "n.kanalizatsiya trubasi"
     },
     {
       "id": "E3-26-9",
@@ -13836,7 +13836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 9,
       "ko": "embrace",
-      "uz": "embrace"
+      "uz": "quchoqlamoq, quchoqlashmoq"
     },
     {
       "id": "E3-26-10",
@@ -13844,7 +13844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 10,
       "ko": "envy",
-      "uz": "envy"
+      "uz": "v.hasad qilmoq, ko'ra olmaslik"
     },
     {
       "id": "E3-26-11",
@@ -13852,7 +13852,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 11,
       "ko": "fireworks",
-      "uz": "fireworks"
+      "uz": "n.mushakbozlik"
     },
     {
       "id": "E3-26-12",
@@ -13860,7 +13860,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 12,
       "ko": "flour",
-      "uz": "flour"
+      "uz": "n.un"
     },
     {
       "id": "E3-26-13",
@@ -13868,7 +13868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 13,
       "ko": "fuse",
-      "uz": "fuse"
+      "uz": "peredoxranitel"
     },
     {
       "id": "E3-26-14",
@@ -13876,7 +13876,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 14,
       "ko": "ginger",
-      "uz": "ginger"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-26-15",
@@ -13884,7 +13884,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 15,
       "ko": "jealous",
-      "uz": "jealous"
+      "uz": "adj.hasadgo'y"
     },
     {
       "id": "E3-26-16",
@@ -13892,7 +13892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 16,
       "ko": "paste",
-      "uz": "paste"
+      "uz": "n.kley, yelim"
     },
     {
       "id": "E3-26-17",
@@ -13900,7 +13900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 17,
       "ko": "receipt",
-      "uz": "receipt"
+      "uz": "n.kvitantsiya, tasdiq hujjati"
     },
     {
       "id": "E3-26-18",
@@ -13908,7 +13908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 18,
       "ko": "wipe",
-      "uz": "wipe"
+      "uz": "artmoq"
     },
     {
       "id": "E3-26-19",
@@ -13916,7 +13916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 19,
       "ko": "wire",
-      "uz": "wire"
+      "uz": "sim"
     },
     {
       "id": "E3-27-0",
@@ -13924,7 +13924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 0,
       "ko": "acknowledge",
-      "uz": "acknowledge"
+      "uz": "tan olmoq"
     },
     {
       "id": "E3-27-1",
@@ -13932,7 +13932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 1,
       "ko": "ambassador",
-      "uz": "ambassador"
+      "uz": "elchi"
     },
     {
       "id": "E3-27-2",
@@ -13940,7 +13940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 2,
       "ko": "blonde",
-      "uz": "blonde"
+      "uz": "mallasoch ayol"
     },
     {
       "id": "E3-27-3",
@@ -13948,7 +13948,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 3,
       "ko": "conquer",
-      "uz": "conquer"
+      "uz": "zabt etmoq, egallab olmoq"
     },
     {
       "id": "E3-27-4",
@@ -13956,7 +13956,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 4,
       "ko": "drag",
-      "uz": "drag"
+      "uz": "sudramoq"
     },
     {
       "id": "E3-27-5",
@@ -13964,7 +13964,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 5,
       "ko": "exaggerate",
-      "uz": "exaggerate"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-27-6",
@@ -13972,7 +13972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 6,
       "ko": "heritage",
-      "uz": "heritage"
+      "uz": "ma'daniy meros"
     },
     {
       "id": "E3-27-7",
@@ -13980,7 +13980,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 7,
       "ko": "insult",
-      "uz": "insult"
+      "uz": "haqorat qilmoq"
     },
     {
       "id": "E3-27-8",
@@ -13988,7 +13988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 8,
       "ko": "meanwhile",
-      "uz": "meanwhile"
+      "uz": "shu paytda"
     },
     {
       "id": "E3-27-9",
@@ -13996,7 +13996,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 9,
       "ko": "necklace",
-      "uz": "necklace"
+      "uz": "marjon"
     },
     {
       "id": "E3-27-10",
@@ -14004,7 +14004,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 10,
       "ko": "noble",
-      "uz": "noble"
+      "uz": "zodagon, oqsuyak"
     },
     {
       "id": "E3-27-11",
@@ -14012,7 +14012,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 11,
       "ko": "precious",
-      "uz": "precious"
+      "uz": "qadrli, ardoqli"
     },
     {
       "id": "E3-27-12",
@@ -14020,7 +14020,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 12,
       "ko": "prejudice",
-      "uz": "prejudice"
+      "uz": "noto'g'ri fikr"
     },
     {
       "id": "E3-27-13",
@@ -14028,7 +14028,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 13,
       "ko": "rumor",
-      "uz": "rumor"
+      "uz": "mish-mish"
     },
     {
       "id": "E3-27-14",
@@ -14036,7 +14036,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 14,
       "ko": "sin",
-      "uz": "sin"
+      "uz": "gunoh"
     },
     {
       "id": "E3-27-15",
@@ -14044,7 +14044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 15,
       "ko": "spectacle",
-      "uz": "spectacle"
+      "uz": "manzara"
     },
     {
       "id": "E3-27-16",
@@ -14052,7 +14052,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 16,
       "ko": "stack",
-      "uz": "stack"
+      "uz": "uyum, g'aram"
     },
     {
       "id": "E3-27-17",
@@ -14060,7 +14060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 17,
       "ko": "suspicious",
-      "uz": "suspicious"
+      "uz": "ishonmaydigan, gumonsiraydigan"
     },
     {
       "id": "E3-27-18",
@@ -14068,7 +14068,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 18,
       "ko": "tin",
-      "uz": "tin"
+      "uz": "metal idish"
     },
     {
       "id": "E3-27-19",
@@ -14076,7 +14076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 19,
       "ko": "vase",
-      "uz": "vase"
+      "uz": "vaza"
     },
     {
       "id": "E3-28-0",
@@ -14084,7 +14084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 0,
       "ko": "ache",
-      "uz": "ache"
+      "uz": "og'rimoq"
     },
     {
       "id": "E3-28-1",
@@ -14092,7 +14092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 1,
       "ko": "arctic",
-      "uz": "arctic"
+      "uz": "juda sovuq"
     },
     {
       "id": "E3-28-2",
@@ -14100,7 +14100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 2,
       "ko": "canal",
-      "uz": "canal"
+      "uz": "kanal"
     },
     {
       "id": "E3-28-3",
@@ -14108,7 +14108,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 3,
       "ko": "chemist",
-      "uz": "chemist"
+      "uz": "kimyogar, ximik"
     },
     {
       "id": "E3-28-4",
@@ -14116,7 +14116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 4,
       "ko": "chill",
-      "uz": "chill"
+      "uz": "sovuq, izg'irin"
     },
     {
       "id": "E3-28-5",
@@ -14124,7 +14124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 5,
       "ko": "congress",
-      "uz": "congress"
+      "uz": "Kongres"
     },
     {
       "id": "E3-28-6",
@@ -14132,7 +14132,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 6,
       "ko": "dairy",
-      "uz": "dairy"
+      "uz": "sutli, sutdan qilingan"
     },
     {
       "id": "E3-28-7",
@@ -14140,7 +14140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 7,
       "ko": "descend",
-      "uz": "descend"
+      "uz": "pastga tushmoq"
     },
     {
       "id": "E3-28-8",
@@ -14148,7 +14148,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 8,
       "ko": "grocer",
-      "uz": "grocer"
+      "uz": "oziq-ovqatfurush"
     },
     {
       "id": "E3-28-9",
@@ -14156,7 +14156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 9,
       "ko": "hesitate",
-      "uz": "hesitate"
+      "uz": "ikkilanmoq"
     },
     {
       "id": "E3-28-10",
@@ -14164,7 +14164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 10,
       "ko": "institution",
-      "uz": "institution"
+      "uz": "tashkilot, muassasa"
     },
     {
       "id": "E3-28-11",
@@ -14172,7 +14172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 11,
       "ko": "jog",
-      "uz": "jog"
+      "uz": "yengil yugurmoq"
     },
     {
       "id": "E3-28-12",
@@ -14180,7 +14180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 12,
       "ko": "merchant",
-      "uz": "merchant"
+      "uz": "savdogar"
     },
     {
       "id": "E3-28-13",
@@ -14188,7 +14188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 13,
       "ko": "poke",
-      "uz": "poke"
+      "uz": "itarmoq"
     },
     {
       "id": "E3-28-14",
@@ -14196,7 +14196,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 14,
       "ko": "postpone",
-      "uz": "postpone"
+      "uz": "keyinga qoldirmoq, kechiktirmoq"
     },
     {
       "id": "E3-28-15",
@@ -14204,7 +14204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 15,
       "ko": "splash",
-      "uz": "splash"
+      "uz": "sochilmoq"
     },
     {
       "id": "E3-28-16",
@@ -14212,7 +14212,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 16,
       "ko": "stubborn",
-      "uz": "stubborn"
+      "uz": "qaysar, o'jar"
     },
     {
       "id": "E3-28-17",
@@ -14220,7 +14220,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 17,
       "ko": "suburb",
-      "uz": "suburb"
+      "uz": "shaharga tutashgan posyolka"
     },
     {
       "id": "E3-28-18",
@@ -14228,7 +14228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 18,
       "ko": "tide",
-      "uz": "tide"
+      "uz": "suv sathi"
     },
     {
       "id": "E3-28-19",
@@ -14236,7 +14236,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 19,
       "ko": "tragedy",
-      "uz": "tragedy"
+      "uz": "fojia"
     },
     {
       "id": "E3-29-0",
@@ -14244,7 +14244,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 0,
       "ko": "bomb",
-      "uz": "bomb"
+      "uz": "bomba"
     },
     {
       "id": "E3-29-1",
@@ -14252,7 +14252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 1,
       "ko": "certificate",
-      "uz": "certificate"
+      "uz": "sertifikat, guvohnoma"
     },
     {
       "id": "E3-29-2",
@@ -14260,7 +14260,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 2,
       "ko": "circumstance",
-      "uz": "circumstance"
+      "uz": "sharoit, vaziyat"
     },
     {
       "id": "E3-29-3",
@@ -14268,7 +14268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 3,
       "ko": "coffin",
-      "uz": "coffin"
+      "uz": "tobut"
     },
     {
       "id": "E3-29-4",
@@ -14276,7 +14276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 4,
       "ko": "cope",
-      "uz": "cope"
+      "uz": "yengmoq"
     },
     {
       "id": "E3-29-5",
@@ -14284,7 +14284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 5,
       "ko": "criticism",
-      "uz": "criticism"
+      "uz": "tanqid"
     },
     {
       "id": "E3-29-6",
@@ -14292,7 +14292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 6,
       "ko": "devastate",
-      "uz": "devastate"
+      "uz": "vayron qilmoq, xarob qilmoq"
     },
     {
       "id": "E3-29-7",
@@ -14300,7 +14300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 7,
       "ko": "frown",
-      "uz": "frown"
+      "uz": "xo'mraymoq, qovog'ini solmoq"
     },
     {
       "id": "E3-29-8",
@@ -14308,7 +14308,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 8,
       "ko": "gaze",
-      "uz": "gaze"
+      "uz": "tikilib qaramoq"
     },
     {
       "id": "E3-29-9",
@@ -14316,7 +14316,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 9,
       "ko": "glance",
-      "uz": "glance"
+      "uz": "nazar tashlamoq"
     },
     {
       "id": "E3-29-10",
@@ -14324,7 +14324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 10,
       "ko": "grief",
-      "uz": "grief"
+      "uz": "qayg'u"
     },
     {
       "id": "E3-29-11",
@@ -14332,7 +14332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 11,
       "ko": "groom",
-      "uz": "groom"
+      "uz": "kuyov"
     },
     {
       "id": "E3-29-12",
@@ -14340,7 +14340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 12,
       "ko": "license",
-      "uz": "license"
+      "uz": "litsenziya, guvohnoma"
     },
     {
       "id": "E3-29-13",
@@ -14348,7 +14348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 13,
       "ko": "microscope",
-      "uz": "microscope"
+      "uz": "mikroskop"
     },
     {
       "id": "E3-29-14",
@@ -14356,7 +14356,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 14,
       "ko": "nuclear",
-      "uz": "nuclear"
+      "uz": "yadroviy"
     },
     {
       "id": "E3-29-15",
@@ -14364,7 +14364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 15,
       "ko": "portray",
-      "uz": "portray"
+      "uz": "suratini chizmoq"
     },
     {
       "id": "E3-29-16",
@@ -14372,7 +14372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 16,
       "ko": "rotate",
-      "uz": "rotate"
+      "uz": "aylantirmoq, aylanmoq"
     },
     {
       "id": "E3-29-17",
@@ -14380,7 +14380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 17,
       "ko": "souvenir",
-      "uz": "souvenir"
+      "uz": "souvenir, esdalik sovg'a"
     },
     {
       "id": "E3-29-18",
@@ -14388,7 +14388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 18,
       "ko": "submarine",
-      "uz": "submarine"
+      "uz": "suv osti kemasi"
     },
     {
       "id": "E3-29-19",
@@ -14396,7 +14396,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 19,
       "ko": "trace",
-      "uz": "trace"
+      "uz": "andoza olmoq"
     },
     {
       "id": "E3-30-0",
@@ -14404,7 +14404,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 0,
       "ko": "appliance",
-      "uz": "appliance"
+      "uz": "asbob, anjom"
     },
     {
       "id": "E3-30-1",
@@ -14412,7 +14412,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 1,
       "ko": "basin",
-      "uz": "basin"
+      "uz": "rakovina"
     },
     {
       "id": "E3-30-2",
@@ -14420,7 +14420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 2,
       "ko": "broom",
-      "uz": "broom"
+      "uz": "supurgi"
     },
     {
       "id": "E3-30-3",
@@ -14428,7 +14428,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 3,
       "ko": "caterpillar",
-      "uz": "caterpillar"
+      "uz": "kapalak qurti"
     },
     {
       "id": "E3-30-4",
@@ -14436,7 +14436,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 4,
       "ko": "cupboard",
-      "uz": "cupboard"
+      "uz": "shkaf"
     },
     {
       "id": "E3-30-5",
@@ -14452,7 +14452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 6,
       "ko": "emerge",
-      "uz": "emerge"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-30-7",
@@ -14460,7 +14460,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 7,
       "ko": "handicap",
-      "uz": "handicap"
+      "uz": "kamchilik, nuqson"
     },
     {
       "id": "E3-30-8",
@@ -14468,7 +14468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 8,
       "ko": "hook",
-      "uz": "hook"
+      "uz": "ilgak"
     },
     {
       "id": "E3-30-9",
@@ -14476,7 +14476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 9,
       "ko": "hop",
-      "uz": "hop"
+      "uz": "sakramoq"
     },
     {
       "id": "E3-30-10",
@@ -14484,7 +14484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 10,
       "ko": "laundry",
-      "uz": "laundry"
+      "uz": "kir, kirlar"
     },
     {
       "id": "E3-30-11",
@@ -14492,7 +14492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 11,
       "ko": "pursue",
-      "uz": "pursue"
+      "uz": "ketidan quvmoq"
     },
     {
       "id": "E3-30-12",
@@ -14500,7 +14500,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 12,
       "ko": "reluctant",
-      "uz": "reluctant"
+      "uz": "xoxlamaydigan"
     },
     {
       "id": "E3-30-13",
@@ -14508,7 +14508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 13,
       "ko": "sleeve",
-      "uz": "sleeve"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E3-30-14",
@@ -14516,7 +14516,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 14,
       "ko": "spine",
-      "uz": "spine"
+      "uz": "umurtqa"
     },
     {
       "id": "E3-30-15",
@@ -14524,7 +14524,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 15,
       "ko": "stain",
-      "uz": "stain"
+      "uz": "dog'"
     },
     {
       "id": "E3-30-16",
@@ -14532,7 +14532,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 16,
       "ko": "strip",
-      "uz": "strip"
+      "uz": "tasma"
     },
     {
       "id": "E3-30-17",
@@ -14540,7 +14540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 17,
       "ko": "swear",
-      "uz": "swear"
+      "uz": "ont ichmoq"
     },
     {
       "id": "E3-30-18",
@@ -14548,7 +14548,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 18,
       "ko": "swing",
-      "uz": "swing"
+      "uz": "urmoq, silkitmoq"
     },
     {
       "id": "E3-30-19",
@@ -14556,7 +14556,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 19,
       "ko": "utilize",
-      "uz": "utilize"
+      "uz": "foydalanmoq, ishlatmoq"
     },
     {
       "id": "E4-1-0",
@@ -14564,7 +14564,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 0,
       "ko": "aroma",
-      "uz": "aroma"
+      "uz": "xushbo'y jid"
     },
     {
       "id": "E4-1-1",
@@ -14572,7 +14572,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 1,
       "ko": "beverage",
-      "uz": "beverage"
+      "uz": "ichimlik"
     },
     {
       "id": "E4-1-2",
@@ -14580,7 +14580,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 2,
       "ko": "cluster",
-      "uz": "cluster"
+      "uz": "bog', shingil"
     },
     {
       "id": "E4-1-3",
@@ -14588,7 +14588,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 3,
       "ko": "combine",
-      "uz": "combine"
+      "uz": "birlashtirmoq"
     },
     {
       "id": "E4-1-4",
@@ -14596,7 +14596,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 4,
       "ko": "condensed",
-      "uz": "condensed"
+      "uz": "quyuq"
     },
     {
       "id": "E4-1-5",
@@ -14604,7 +14604,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 5,
       "ko": "contemporary",
-      "uz": "contemporary"
+      "uz": "zamonaviy, xozirgi"
     },
     {
       "id": "E4-1-6",
@@ -14612,7 +14612,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 6,
       "ko": "cultivate",
-      "uz": "cultivate"
+      "uz": "v.o'stirmoq, yetishtirmoq"
     },
     {
       "id": "E4-1-7",
@@ -14620,7 +14620,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 7,
       "ko": "divine",
-      "uz": "divine"
+      "uz": "ilohiy"
     },
     {
       "id": "E4-1-8",
@@ -14628,7 +14628,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 8,
       "ko": "humid",
-      "uz": "humid"
+      "uz": "nam"
     },
     {
       "id": "E4-1-9",
@@ -14636,7 +14636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 9,
       "ko": "odor",
-      "uz": "odor"
+      "uz": "hid, bo'y, is"
     },
     {
       "id": "E4-1-10",
@@ -14644,7 +14644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 10,
       "ko": "palate",
-      "uz": "palate"
+      "uz": "tanglay"
     },
     {
       "id": "E4-1-11",
@@ -14652,7 +14652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 11,
       "ko": "paradise",
-      "uz": "paradise"
+      "uz": "jannatmakon joy"
     },
     {
       "id": "E4-1-12",
@@ -14668,7 +14668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 13,
       "ko": "rapid",
-      "uz": "rapid"
+      "uz": "tez, ja'dal"
     },
     {
       "id": "E4-1-14",
@@ -14684,7 +14684,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 15,
       "ko": "soothing",
-      "uz": "soothing"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-1-16",
@@ -14708,7 +14708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 1,
       "num": 18,
       "ko": "toxic",
-      "uz": "toxic"
+      "uz": "zaharli, zaqqumli"
     },
     {
       "id": "E4-1-19",
@@ -14724,7 +14724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 0,
       "ko": "accident",
-      "uz": "accident"
+      "uz": "falokat"
     },
     {
       "id": "E4-2-1",
@@ -14732,7 +14732,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 1,
       "ko": "admiral",
-      "uz": "admiral"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-2-2",
@@ -14740,7 +14740,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 2,
       "ko": "arc",
-      "uz": "arc"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-2-3",
@@ -14748,7 +14748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 3,
       "ko": "character",
-      "uz": "character"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-2-4",
@@ -14756,7 +14756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 4,
       "ko": "conscience",
-      "uz": "conscience"
+      "uz": "vijdon"
     },
     {
       "id": "E4-2-5",
@@ -14764,7 +14764,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 5,
       "ko": "fiery",
-      "uz": "fiery"
+      "uz": "olovli, alangali"
     },
     {
       "id": "E4-2-6",
@@ -14772,7 +14772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 6,
       "ko": "flesh",
-      "uz": "flesh"
+      "uz": "badan, tana"
     },
     {
       "id": "E4-2-7",
@@ -14780,7 +14780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 7,
       "ko": "grapefruit",
-      "uz": "grapefruit"
+      "uz": "greypfrut"
     },
     {
       "id": "E4-2-8",
@@ -14788,7 +14788,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 8,
       "ko": "hay",
-      "uz": "hay"
+      "uz": "somon, pichan"
     },
     {
       "id": "E4-2-9",
@@ -14796,7 +14796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 9,
       "ko": "horrified",
-      "uz": "horrified"
+      "uz": "yomon qo'rqqan"
     },
     {
       "id": "E4-2-10",
@@ -14812,7 +14812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 11,
       "ko": "loop",
-      "uz": "loop"
+      "uz": "sirtmoq"
     },
     {
       "id": "E4-2-12",
@@ -14828,7 +14828,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 13,
       "ko": "raft",
-      "uz": "raft"
+      "uz": "sol"
     },
     {
       "id": "E4-2-14",
@@ -14836,7 +14836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 14,
       "ko": "sour",
-      "uz": "sour"
+      "uz": "nordon"
     },
     {
       "id": "E4-2-15",
@@ -14844,7 +14844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 15,
       "ko": "stake",
-      "uz": "stake"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-2-16",
@@ -14860,7 +14860,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 2,
       "num": 17,
       "ko": "string",
-      "uz": "string"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-2-18",
@@ -14884,7 +14884,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 0,
       "ko": "admonish",
-      "uz": "admonish"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-3-1",
@@ -14892,7 +14892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 1,
       "ko": "audible",
-      "uz": "audible"
+      "uz": "eshitiladigan"
     },
     {
       "id": "E4-3-2",
@@ -14900,7 +14900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 2,
       "ko": "awesome",
-      "uz": "awesome"
+      "uz": "hayajonga soluvchi"
     },
     {
       "id": "E4-3-3",
@@ -14908,7 +14908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 3,
       "ko": "beware",
-      "uz": "beware"
+      "uz": "ehtiyot bo'lmoq"
     },
     {
       "id": "E4-3-4",
@@ -14916,7 +14916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 4,
       "ko": "brag",
-      "uz": "brag"
+      "uz": "maqtanmoq"
     },
     {
       "id": "E4-3-5",
@@ -14924,7 +14924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 5,
       "ko": "conscious",
-      "uz": "conscious"
+      "uz": "sezadigan"
     },
     {
       "id": "E4-3-6",
@@ -14932,7 +14932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 6,
       "ko": "disagree",
-      "uz": "disagree"
+      "uz": "norozi bo'lmoq, rad etmoq"
     },
     {
       "id": "E4-3-7",
@@ -14940,7 +14940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 7,
       "ko": "echo",
-      "uz": "echo"
+      "uz": "exo, aks-sado"
     },
     {
       "id": "E4-3-8",
@@ -14948,7 +14948,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 8,
       "ko": "eventual",
-      "uz": "eventual"
+      "uz": "oxirgi, yakuniy"
     },
     {
       "id": "E4-3-9",
@@ -14956,7 +14956,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 9,
       "ko": "hint",
-      "uz": "hint"
+      "uz": "ishora"
     },
     {
       "id": "E4-3-10",
@@ -14964,7 +14964,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 10,
       "ko": "idiot",
-      "uz": "idiot"
+      "uz": "ovsar, tentak"
     },
     {
       "id": "E4-3-11",
@@ -14972,7 +14972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 11,
       "ko": "immense",
-      "uz": "immense"
+      "uz": "juda katta, ulkan"
     },
     {
       "id": "E4-3-12",
@@ -14980,7 +14980,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 12,
       "ko": "indirect",
-      "uz": "indirect"
+      "uz": "aylanma, to'g'ri emas"
     },
     {
       "id": "E4-3-13",
@@ -14988,7 +14988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 13,
       "ko": "option",
-      "uz": "option"
+      "uz": "tanlash imkoniyati"
     },
     {
       "id": "E4-3-14",
@@ -14996,7 +14996,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 14,
       "ko": "pastime",
-      "uz": "pastime"
+      "uz": "ermak, ovunchoq"
     },
     {
       "id": "E4-3-15",
@@ -15004,7 +15004,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 15,
       "ko": "perfect",
-      "uz": "perfect"
+      "uz": "mukammal"
     },
     {
       "id": "E4-3-16",
@@ -15012,7 +15012,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 16,
       "ko": "pinpoint",
-      "uz": "pinpoint"
+      "uz": "turgan joyni aniqlamoq"
     },
     {
       "id": "E4-3-17",
@@ -15020,7 +15020,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 17,
       "ko": "switch",
-      "uz": "switch"
+      "uz": "alishtirmoq, o'zgartirmoq"
     },
     {
       "id": "E4-3-18",
@@ -15028,7 +15028,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 18,
       "ko": "thorough",
-      "uz": "thorough"
+      "uz": "to'liq"
     },
     {
       "id": "E4-3-19",
@@ -15036,7 +15036,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 3,
       "num": 19,
       "ko": "torment",
-      "uz": "torment"
+      "uz": "azob bermoq"
     },
     {
       "id": "E4-4-0",
@@ -15044,7 +15044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 0,
       "ko": "beak",
-      "uz": "beak"
+      "uz": "tumshuq"
     },
     {
       "id": "E4-4-1",
@@ -15052,7 +15052,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 1,
       "ko": "damp",
-      "uz": "damp"
+      "uz": "nam, xo'l"
     },
     {
       "id": "E4-4-2",
@@ -15060,7 +15060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 2,
       "ko": "disapprove",
-      "uz": "disapprove"
+      "uz": "norozi bo'lmoq"
     },
     {
       "id": "E4-4-3",
@@ -15068,7 +15068,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 3,
       "ko": "except",
-      "uz": "except"
+      "uz": "...dan tashqari"
     },
     {
       "id": "E4-4-4",
@@ -15076,7 +15076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 4,
       "ko": "flight",
-      "uz": "flight"
+      "uz": "reys, parvoz"
     },
     {
       "id": "E4-4-5",
@@ -15084,7 +15084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 5,
       "ko": "fond",
-      "uz": "fond"
+      "uz": "ishqiboz, yoqtiradigan"
     },
     {
       "id": "E4-4-6",
@@ -15092,7 +15092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 6,
       "ko": "immoral",
-      "uz": "immoral"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-4-7",
@@ -15100,7 +15100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 7,
       "ko": "ivy",
-      "uz": "ivy"
+      "uz": "pechak"
     },
     {
       "id": "E4-4-8",
@@ -15108,7 +15108,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 8,
       "ko": "moan",
-      "uz": "moan"
+      "uz": "ingramoq"
     },
     {
       "id": "E4-4-9",
@@ -15116,7 +15116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 9,
       "ko": "oblivious",
-      "uz": "oblivious"
+      "uz": "unutgan, yoddan chiqargan"
     },
     {
       "id": "E4-4-10",
@@ -15124,7 +15124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 10,
       "ko": "perish",
-      "uz": "perish"
+      "uz": "o'lmoq, vafot etmoq"
     },
     {
       "id": "E4-4-11",
@@ -15132,7 +15132,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 11,
       "ko": "pit",
-      "uz": "pit"
+      "uz": "o'ra, chuqurlik"
     },
     {
       "id": "E4-4-12",
@@ -15140,7 +15140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 12,
       "ko": "rim",
-      "uz": "rim"
+      "uz": "to'g'in, tegarchik"
     },
     {
       "id": "E4-4-13",
@@ -15148,7 +15148,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 13,
       "ko": "roost",
-      "uz": "roost"
+      "uz": "qo'noq"
     },
     {
       "id": "E4-4-14",
@@ -15156,7 +15156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 14,
       "ko": "slippery",
-      "uz": "slippery"
+      "uz": "sirg'anchiq, sirpanchiq"
     },
     {
       "id": "E4-4-15",
@@ -15164,7 +15164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 15,
       "ko": "soar",
-      "uz": "soar"
+      "uz": "baland uchmoq"
     },
     {
       "id": "E4-4-16",
@@ -15172,7 +15172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 16,
       "ko": "trivial",
-      "uz": "trivial"
+      "uz": "arzimas, ahamiyatsiz"
     },
     {
       "id": "E4-4-17",
@@ -15180,7 +15180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 17,
       "ko": "typical",
-      "uz": "typical"
+      "uz": "odatiy"
     },
     {
       "id": "E4-4-18",
@@ -15188,7 +15188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 18,
       "ko": "utterly",
-      "uz": "utterly"
+      "uz": "butkul"
     },
     {
       "id": "E4-4-19",
@@ -15196,7 +15196,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 4,
       "num": 19,
       "ko": "weep",
-      "uz": "weep"
+      "uz": "yig'lamoq"
     },
     {
       "id": "E4-5-0",
@@ -15204,7 +15204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 0,
       "ko": "awhile",
-      "uz": "awhile"
+      "uz": "biroz vaqtga"
     },
     {
       "id": "E4-5-1",
@@ -15212,7 +15212,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 1,
       "ko": "cyberspace",
-      "uz": "cyberspace"
+      "uz": "n.kiber bo'shliq"
     },
     {
       "id": "E4-5-2",
@@ -15220,7 +15220,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 2,
       "ko": "edit",
-      "uz": "edit"
+      "uz": "tuzatishlar kiritmoq, tahrir qilmoq"
     },
     {
       "id": "E4-5-3",
@@ -15228,7 +15228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 3,
       "ko": "essay",
-      "uz": "essay"
+      "uz": "insho"
     },
     {
       "id": "E4-5-4",
@@ -15236,7 +15236,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 4,
       "ko": "evaluate",
-      "uz": "evaluate"
+      "uz": "o'rganib chiqmoq"
     },
     {
       "id": "E4-5-5",
@@ -15244,7 +15244,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 5,
       "ko": "faint",
-      "uz": "faint"
+      "uz": "xushidan ketmoq, xushini yo'qotmoq"
     },
     {
       "id": "E4-5-6",
@@ -15252,7 +15252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 6,
       "ko": "global",
-      "uz": "global"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-5-7",
@@ -15260,7 +15260,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 7,
       "ko": "gymnasium",
-      "uz": "gymnasium"
+      "uz": "gimnastika zali"
     },
     {
       "id": "E4-5-8",
@@ -15268,7 +15268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 8,
       "ko": "highlight",
-      "uz": "highlight"
+      "uz": "marker bilan ustidan chizmoq"
     },
     {
       "id": "E4-5-9",
@@ -15276,7 +15276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 9,
       "ko": "ignorant",
-      "uz": "ignorant"
+      "uz": "bexabar, o'quvsiz"
     },
     {
       "id": "E4-5-10",
@@ -15284,7 +15284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 10,
       "ko": "index",
-      "uz": "index"
+      "uz": "ilova"
     },
     {
       "id": "E4-5-11",
@@ -15292,7 +15292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 11,
       "ko": "lecture",
-      "uz": "lecture"
+      "uz": "lektsiya"
     },
     {
       "id": "E4-5-12",
@@ -15300,7 +15300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 12,
       "ko": "moral",
-      "uz": "moral"
+      "uz": "xulosa, qissadan hissa"
     },
     {
       "id": "E4-5-13",
@@ -15308,7 +15308,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 13,
       "ko": "operate",
-      "uz": "operate"
+      "uz": "ishlamoq, vazifasini bajarmoq"
     },
     {
       "id": "E4-5-14",
@@ -15316,7 +15316,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 14,
       "ko": "private",
-      "uz": "private"
+      "uz": "shahsiy"
     },
     {
       "id": "E4-5-15",
@@ -15324,7 +15324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 15,
       "ko": "recent",
-      "uz": "recent"
+      "uz": "yaqinda sodir bo'lgan"
     },
     {
       "id": "E4-5-16",
@@ -15332,7 +15332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 16,
       "ko": "resolution",
-      "uz": "resolution"
+      "uz": "qat'iy qaror"
     },
     {
       "id": "E4-5-17",
@@ -15340,7 +15340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 17,
       "ko": "semester",
-      "uz": "semester"
+      "uz": "semestr"
     },
     {
       "id": "E4-5-18",
@@ -15348,7 +15348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 18,
       "ko": "typewritten",
-      "uz": "typewritten"
+      "uz": "terilgan, kompyuter yozilgan"
     },
     {
       "id": "E4-5-19",
@@ -15356,7 +15356,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 5,
       "num": 19,
       "ko": "weird",
-      "uz": "weird"
+      "uz": "g'ayritabiiy, qo'rqinchli"
     },
     {
       "id": "E4-6-0",
@@ -15364,7 +15364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 0,
       "ko": "absolute",
-      "uz": "absolute"
+      "uz": "mutloq"
     },
     {
       "id": "E4-6-1",
@@ -15372,7 +15372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 1,
       "ko": "alas",
-      "uz": "alas"
+      "uz": "int. afsus, attang"
     },
     {
       "id": "E4-6-2",
@@ -15380,7 +15380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 2,
       "ko": "attentive",
-      "uz": "attentive"
+      "uz": "diqqatli. e'tiborli"
     },
     {
       "id": "E4-6-3",
@@ -15388,7 +15388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 3,
       "ko": "cape",
-      "uz": "cape"
+      "uz": "nakidka, yoping'ich"
     },
     {
       "id": "E4-6-4",
@@ -15396,7 +15396,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 4,
       "ko": "envision",
-      "uz": "envision"
+      "uz": "tasavvur qilmoq, faraz qilmoq"
     },
     {
       "id": "E4-6-5",
@@ -15404,7 +15404,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 5,
       "ko": "evenly",
-      "uz": "evenly"
+      "uz": "bir xilda, teng"
     },
     {
       "id": "E4-6-6",
@@ -15420,7 +15420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 7,
       "ko": "melt",
-      "uz": "melt"
+      "uz": "erimoq"
     },
     {
       "id": "E4-6-8",
@@ -15436,7 +15436,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 9,
       "ko": "pleasure",
-      "uz": "pleasure"
+      "uz": "mamnuniyat"
     },
     {
       "id": "E4-6-10",
@@ -15444,7 +15444,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 10,
       "ko": "pop",
-      "uz": "pop"
+      "uz": "paqillagan ovoz, paq"
     },
     {
       "id": "E4-6-11",
@@ -15452,7 +15452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 11,
       "ko": "pudding",
-      "uz": "pudding"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-6-12",
@@ -15460,7 +15460,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 12,
       "ko": "rail",
-      "uz": "rail"
+      "uz": "zinapoya panjarasi"
     },
     {
       "id": "E4-6-13",
@@ -15468,7 +15468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 13,
       "ko": "recipe",
-      "uz": "recipe"
+      "uz": "retsept"
     },
     {
       "id": "E4-6-14",
@@ -15476,7 +15476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 14,
       "ko": "role",
-      "uz": "role"
+      "uz": "vazifa, maqsad"
     },
     {
       "id": "E4-6-15",
@@ -15484,7 +15484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 15,
       "ko": "shrink",
-      "uz": "shrink"
+      "uz": "kichraymoq, toraymoq"
     },
     {
       "id": "E4-6-16",
@@ -15492,7 +15492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 16,
       "ko": "soak",
-      "uz": "soak"
+      "uz": "ivitmoq, namlamoq"
     },
     {
       "id": "E4-6-17",
@@ -15500,7 +15500,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 17,
       "ko": "spark",
-      "uz": "spark"
+      "uz": "uchqun"
     },
     {
       "id": "E4-6-18",
@@ -15508,7 +15508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 18,
       "ko": "spirit",
-      "uz": "spirit"
+      "uz": "ruhiyat"
     },
     {
       "id": "E4-6-19",
@@ -15516,7 +15516,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 6,
       "num": 19,
       "ko": "suit",
-      "uz": "suit"
+      "uz": "kostyum"
     },
     {
       "id": "E4-7-0",
@@ -15524,7 +15524,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 0,
       "ko": "account",
-      "uz": "account"
+      "uz": "hisob raqami"
     },
     {
       "id": "E4-7-1",
@@ -15532,7 +15532,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 1,
       "ko": "architect",
-      "uz": "architect"
+      "uz": "arxitektor"
     },
     {
       "id": "E4-7-2",
@@ -15540,7 +15540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 2,
       "ko": "conceal",
-      "uz": "conceal"
+      "uz": "v.yashirmoq, berkitmoq"
     },
     {
       "id": "E4-7-3",
@@ -15548,7 +15548,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 3,
       "ko": "crime",
-      "uz": "crime"
+      "uz": "jinoyat"
     },
     {
       "id": "E4-7-4",
@@ -15556,7 +15556,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 4,
       "ko": "deed",
-      "uz": "deed"
+      "uz": "dalolatnoma"
     },
     {
       "id": "E4-7-5",
@@ -15564,7 +15564,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 5,
       "ko": "gratitude",
-      "uz": "gratitude"
+      "uz": "minnatdorchilik"
     },
     {
       "id": "E4-7-6",
@@ -15572,7 +15572,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 6,
       "ko": "habitat",
-      "uz": "habitat"
+      "uz": "makon, joy"
     },
     {
       "id": "E4-7-7",
@@ -15580,7 +15580,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 7,
       "ko": "intervene",
-      "uz": "intervene"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-7-8",
@@ -15588,7 +15588,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 8,
       "ko": "landmark",
-      "uz": "landmark"
+      "uz": "orientir"
     },
     {
       "id": "E4-7-9",
@@ -15596,7 +15596,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 9,
       "ko": "legal",
-      "uz": "legal"
+      "uz": "qonuniy"
     },
     {
       "id": "E4-7-10",
@@ -15604,7 +15604,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 10,
       "ko": "memorable",
-      "uz": "memorable"
+      "uz": "esda qolarli"
     },
     {
       "id": "E4-7-11",
@@ -15612,7 +15612,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 11,
       "ko": "oblige",
-      "uz": "oblige"
+      "uz": "majbur qilmoq"
     },
     {
       "id": "E4-7-12",
@@ -15620,7 +15620,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 12,
       "ko": "offence",
-      "uz": "offence"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-7-13",
@@ -15628,7 +15628,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 13,
       "ko": "proclaim",
-      "uz": "proclaim"
+      "uz": "v.tantanali ravishda e'lon qilmoq"
     },
     {
       "id": "E4-7-14",
@@ -15636,7 +15636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 14,
       "ko": "rally",
-      "uz": "rally"
+      "uz": "ralli, yig'ilish"
     },
     {
       "id": "E4-7-15",
@@ -15644,7 +15644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 15,
       "ko": "resolve",
-      "uz": "resolve"
+      "uz": "v.hal qilmoq, yechmoq"
     },
     {
       "id": "E4-7-16",
@@ -15652,7 +15652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 16,
       "ko": "resource",
-      "uz": "resource"
+      "uz": "resurs"
     },
     {
       "id": "E4-7-17",
@@ -15660,7 +15660,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 17,
       "ko": "sentence",
-      "uz": "sentence"
+      "uz": "sud hukmi"
     },
     {
       "id": "E4-7-18",
@@ -15668,7 +15668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 18,
       "ko": "volunteer",
-      "uz": "volunteer"
+      "uz": "ko'ngilli bo'lmoq"
     },
     {
       "id": "E4-7-19",
@@ -15676,7 +15676,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 7,
       "num": 19,
       "ko": "witness",
-      "uz": "witness"
+      "uz": "guvoh, shohid"
     },
     {
       "id": "E4-8-0",
@@ -15684,7 +15684,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 0,
       "ko": "access",
-      "uz": "access"
+      "uz": "kirish/foydalanish imkoniyati"
     },
     {
       "id": "E4-8-1",
@@ -15692,7 +15692,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 1,
       "ko": "conduct",
-      "uz": "conduct"
+      "uz": "xulq-atvor"
     },
     {
       "id": "E4-8-2",
@@ -15700,7 +15700,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 2,
       "ko": "constant",
-      "uz": "constant"
+      "uz": "doimiy, muttasil"
     },
     {
       "id": "E4-8-3",
@@ -15708,7 +15708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 3,
       "ko": "crack",
-      "uz": "crack"
+      "uz": "darz, yoriq"
     },
     {
       "id": "E4-8-4",
@@ -15716,7 +15716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 4,
       "ko": "device",
-      "uz": "device"
+      "uz": "qurilma, asbob"
     },
     {
       "id": "E4-8-5",
@@ -15724,7 +15724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 5,
       "ko": "enclose",
-      "uz": "enclose"
+      "uz": "panjara bilan o'ramoq"
     },
     {
       "id": "E4-8-6",
@@ -15732,7 +15732,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 6,
       "ko": "grip",
-      "uz": "grip"
+      "uz": "mahkam ushlab olmoq"
     },
     {
       "id": "E4-8-7",
@@ -15740,7 +15740,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 7,
       "ko": "halt",
-      "uz": "halt"
+      "uz": "to'xtamoq"
     },
     {
       "id": "E4-8-8",
@@ -15748,7 +15748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 8,
       "ko": "impending",
-      "uz": "impending"
+      "uz": "yaqinlashayotgan"
     },
     {
       "id": "E4-8-9",
@@ -15756,7 +15756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 9,
       "ko": "influence",
-      "uz": "influence"
+      "uz": "ta'sir ko'rsatmoq"
     },
     {
       "id": "E4-8-10",
@@ -15764,7 +15764,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 10,
       "ko": "law",
-      "uz": "law"
+      "uz": "qonun"
     },
     {
       "id": "E4-8-11",
@@ -15772,7 +15772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 11,
       "ko": "mode",
-      "uz": "mode"
+      "uz": "n.sharoit, muhit"
     },
     {
       "id": "E4-8-12",
@@ -15780,7 +15780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 12,
       "ko": "perspire",
-      "uz": "perspire"
+      "uz": "terlamoq"
     },
     {
       "id": "E4-8-13",
@@ -15788,7 +15788,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 13,
       "ko": "replace",
-      "uz": "replace"
+      "uz": "joyiga qo'ymoq"
     },
     {
       "id": "E4-8-14",
@@ -15796,7 +15796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 14,
       "ko": "snap",
-      "uz": "snap"
+      "uz": "sindirmoq, qarsillab sindirmoq"
     },
     {
       "id": "E4-8-15",
@@ -15804,7 +15804,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 15,
       "ko": "sly",
-      "uz": "sly"
+      "uz": "ayyor"
     },
     {
       "id": "E4-8-16",
@@ -15812,7 +15812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 16,
       "ko": "tend",
-      "uz": "tend"
+      "uz": "moyil bo'lmoq"
     },
     {
       "id": "E4-8-17",
@@ -15820,7 +15820,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 17,
       "ko": "valid",
-      "uz": "valid"
+      "uz": "yaroqli"
     },
     {
       "id": "E4-8-18",
@@ -15828,7 +15828,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 18,
       "ko": "version",
-      "uz": "version"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-8-19",
@@ -15836,7 +15836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 8,
       "num": 19,
       "ko": "whatsoever",
-      "uz": "whatsoever"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-9-0",
@@ -15844,7 +15844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 0,
       "ko": "nor",
-      "uz": "nor"
+      "uz": "na... na"
     },
     {
       "id": "E4-9-1",
@@ -15852,7 +15852,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 1,
       "ko": "outraged",
-      "uz": "outraged"
+      "uz": "g'azablangan"
     },
     {
       "id": "E4-9-2",
@@ -15860,7 +15860,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 2,
       "ko": "pessimistic",
-      "uz": "pessimistic"
+      "uz": "pessimistik"
     },
     {
       "id": "E4-9-3",
@@ -15868,7 +15868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 3,
       "ko": "rumor",
-      "uz": "rumor"
+      "uz": "mish-mish"
     },
     {
       "id": "E4-9-4",
@@ -15876,7 +15876,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 4,
       "ko": "slap",
-      "uz": "slap"
+      "uz": "tarsaki solmoq"
     },
     {
       "id": "E4-9-5",
@@ -15884,7 +15884,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 5,
       "ko": "smash",
-      "uz": "smash"
+      "uz": "sindirmoq, chil-chil qilmoq"
     },
     {
       "id": "E4-9-6",
@@ -15892,7 +15892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 6,
       "ko": "subject",
-      "uz": "subject"
+      "uz": "mavzu"
     },
     {
       "id": "E4-9-7",
@@ -15900,7 +15900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 7,
       "ko": "wage",
-      "uz": "wage"
+      "uz": "n.maosh"
     },
     {
       "id": "E4-9-8",
@@ -15908,7 +15908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 8,
       "ko": "whereas",
-      "uz": "whereas"
+      "uz": "modomiki, zotan"
     },
     {
       "id": "E4-9-9",
@@ -15916,7 +15916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 9,
       "ko": "alongside",
-      "uz": "alongside"
+      "uz": "yonma-yon"
     },
     {
       "id": "E4-9-10",
@@ -15924,7 +15924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 10,
       "ko": "appetite",
-      "uz": "appetite"
+      "uz": "ishtaha"
     },
     {
       "id": "E4-9-11",
@@ -15932,7 +15932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 11,
       "ko": "assist",
-      "uz": "assist"
+      "uz": "yordam bermoq, yordamlashmoq"
     },
     {
       "id": "E4-9-12",
@@ -15940,7 +15940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 12,
       "ko": "breeze",
-      "uz": "breeze"
+      "uz": "shabada"
     },
     {
       "id": "E4-9-13",
@@ -15948,7 +15948,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 13,
       "ko": "defy",
-      "uz": "defy"
+      "uz": "itoat etmaslik, qarshi chiqmoq"
     },
     {
       "id": "E4-9-14",
@@ -15956,7 +15956,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 14,
       "ko": "display",
-      "uz": "display"
+      "uz": "ko'rsatmoq, namoyish qilmoq"
     },
     {
       "id": "E4-9-15",
@@ -15964,7 +15964,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 15,
       "ko": "efficient",
-      "uz": "efficient"
+      "uz": "epchil, chaqqon"
     },
     {
       "id": "E4-9-16",
@@ -15972,7 +15972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 16,
       "ko": "feeble",
-      "uz": "feeble"
+      "uz": "kuchsiz, nimjon"
     },
     {
       "id": "E4-9-17",
@@ -15980,7 +15980,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 17,
       "ko": "forgive",
-      "uz": "forgive"
+      "uz": "kechirmoq"
     },
     {
       "id": "E4-9-18",
@@ -15988,7 +15988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 18,
       "ko": "lively",
-      "uz": "lively"
+      "uz": "quvnoq, jo'shqin"
     },
     {
       "id": "E4-9-19",
@@ -15996,7 +15996,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 9,
       "num": 19,
       "ko": "majestic",
-      "uz": "majestic"
+      "uz": "dabdabali, hashamatli"
     },
     {
       "id": "E4-10-0",
@@ -16004,7 +16004,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 0,
       "ko": "animate",
-      "uz": "animate"
+      "uz": "jonli"
     },
     {
       "id": "E4-10-1",
@@ -16012,7 +16012,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 1,
       "ko": "classify",
-      "uz": "classify"
+      "uz": "tasniflamoq"
     },
     {
       "id": "E4-10-2",
@@ -16020,7 +16020,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 2,
       "ko": "concede",
-      "uz": "concede"
+      "uz": "tan olmoq"
     },
     {
       "id": "E4-10-3",
@@ -16028,7 +16028,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 3,
       "ko": "concept",
-      "uz": "concept"
+      "uz": "tushuncha"
     },
     {
       "id": "E4-10-4",
@@ -16036,7 +16036,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 4,
       "ko": "construct",
-      "uz": "construct"
+      "uz": "qurmoq, barpo etmoq"
     },
     {
       "id": "E4-10-5",
@@ -16044,7 +16044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 5,
       "ko": "decade",
-      "uz": "decade"
+      "uz": "10 yillik"
     },
     {
       "id": "E4-10-6",
@@ -16052,7 +16052,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 6,
       "ko": "diagram",
-      "uz": "diagram"
+      "uz": "diagramma"
     },
     {
       "id": "E4-10-7",
@@ -16060,7 +16060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 7,
       "ko": "ferry",
-      "uz": "ferry"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-10-8",
@@ -16068,7 +16068,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 8,
       "ko": "handy",
-      "uz": "handy"
+      "uz": "foydali"
     },
     {
       "id": "E4-10-9",
@@ -16076,7 +16076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 9,
       "ko": "isolate",
-      "uz": "isolate"
+      "uz": "ayirmoq, izolyatsiya qilmoq"
     },
     {
       "id": "E4-10-10",
@@ -16084,7 +16084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 10,
       "ko": "longing",
-      "uz": "longing"
+      "uz": "iQ] n. kuchli xohish"
     },
     {
       "id": "E4-10-11",
@@ -16092,7 +16092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 11,
       "ko": "numerous",
-      "uz": "numerous"
+      "uz": "ko'plab, juda ko'p"
     },
     {
       "id": "E4-10-12",
@@ -16100,7 +16100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 12,
       "ko": "particle",
-      "uz": "particle"
+      "uz": "zarra"
     },
     {
       "id": "E4-10-13",
@@ -16108,7 +16108,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 13,
       "ko": "plea",
-      "uz": "plea"
+      "uz": "ilitijo, o'tinch"
     },
     {
       "id": "E4-10-14",
@@ -16116,7 +16116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 14,
       "ko": "refrain",
-      "uz": "refrain"
+      "uz": "o'zini tiymoq"
     },
     {
       "id": "E4-10-15",
@@ -16124,7 +16124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 15,
       "ko": "review",
-      "uz": "review"
+      "uz": "tekshiruv"
     },
     {
       "id": "E4-10-16",
@@ -16132,7 +16132,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 16,
       "ko": "sophisticated",
-      "uz": "sophisticated"
+      "uz": "ilg'or fikrli, ko'pni ko'rgan"
     },
     {
       "id": "E4-10-17",
@@ -16140,7 +16140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 17,
       "ko": "surrender",
-      "uz": "surrender"
+      "uz": "topshirmoq, bermoq"
     },
     {
       "id": "E4-10-18",
@@ -16148,7 +16148,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 18,
       "ko": "upright",
-      "uz": "upright"
+      "uz": "tik, tikka"
     },
     {
       "id": "E4-10-19",
@@ -16156,7 +16156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 10,
       "num": 19,
       "ko": "worthwhile",
-      "uz": "worthwhile"
+      "uz": "foydali, arzirli"
     },
     {
       "id": "E4-11-0",
@@ -16164,7 +16164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 0,
       "ko": "alliance",
-      "uz": "alliance"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-11-1",
@@ -16172,7 +16172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 1,
       "ko": "applause",
-      "uz": "applause"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-11-2",
@@ -16180,7 +16180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 2,
       "ko": "armed",
-      "uz": "armed"
+      "uz": "qurollangan"
     },
     {
       "id": "E4-11-3",
@@ -16188,7 +16188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 3,
       "ko": "authoritative",
-      "uz": "authoritative"
+      "uz": "ishonarli, ichonchli"
     },
     {
       "id": "E4-11-4",
@@ -16196,7 +16196,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 4,
       "ko": "ceremony",
-      "uz": "ceremony"
+      "uz": "tantana, marosim"
     },
     {
       "id": "E4-11-5",
@@ -16204,7 +16204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 5,
       "ko": "culture",
-      "uz": "culture"
+      "uz": "ma'daniyat"
     },
     {
       "id": "E4-11-6",
@@ -16212,7 +16212,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 6,
       "ko": "defense",
-      "uz": "defense"
+      "uz": "mudofaa, himoya"
     },
     {
       "id": "E4-11-7",
@@ -16220,7 +16220,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 7,
       "ko": "detail",
-      "uz": "detail"
+      "uz": "tafsilot"
     },
     {
       "id": "E4-11-8",
@@ -16228,7 +16228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 8,
       "ko": "diverse",
-      "uz": "diverse"
+      "uz": "har-xil, turli-tuman"
     },
     {
       "id": "E4-11-9",
@@ -16236,7 +16236,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 9,
       "ko": "enchant",
-      "uz": "enchant"
+      "uz": "maftun qilmoq, shaydo qilmoq"
     },
     {
       "id": "E4-11-10",
@@ -16244,7 +16244,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 10,
       "ko": "equip",
-      "uz": "equip"
+      "uz": "ta'minlamoq"
     },
     {
       "id": "E4-11-11",
@@ -16252,7 +16252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 11,
       "ko": "exception",
-      "uz": "exception"
+      "uz": "istisno"
     },
     {
       "id": "E4-11-12",
@@ -16260,7 +16260,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 12,
       "ko": "genre",
-      "uz": "genre"
+      "uz": "janr"
     },
     {
       "id": "E4-11-13",
@@ -16268,7 +16268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 13,
       "ko": "impact",
-      "uz": "impact"
+      "uz": "ta'sir"
     },
     {
       "id": "E4-11-14",
@@ -16276,7 +16276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 14,
       "ko": "lure",
-      "uz": "lure"
+      "uz": "y. qiziqtirmoq"
     },
     {
       "id": "E4-11-15",
@@ -16284,7 +16284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 15,
       "ko": "obstacle",
-      "uz": "obstacle"
+      "uz": "to'siq, g'ov"
     },
     {
       "id": "E4-11-16",
@@ -16292,7 +16292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 16,
       "ko": "shelter",
-      "uz": "shelter"
+      "uz": "pana joy"
     },
     {
       "id": "E4-11-17",
@@ -16300,7 +16300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 17,
       "ko": "sort",
-      "uz": "sort"
+      "uz": "saralamoq"
     },
     {
       "id": "E4-11-18",
@@ -16308,7 +16308,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 18,
       "ko": "supply",
-      "uz": "supply"
+      "uz": "ta'minlamoq"
     },
     {
       "id": "E4-11-19",
@@ -16316,7 +16316,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 11,
       "num": 19,
       "ko": "vain",
-      "uz": "vain"
+      "uz": "kekkaygan, shuhratparast"
     },
     {
       "id": "E4-12-0",
@@ -16324,7 +16324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 0,
       "ko": "alternative",
-      "uz": "alternative"
+      "uz": "rt. muqobil"
     },
     {
       "id": "E4-12-1",
@@ -16332,7 +16332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 1,
       "ko": "avenue",
-      "uz": "avenue"
+      "uz": "shoh ko'cha"
     },
     {
       "id": "E4-12-2",
@@ -16340,7 +16340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 2,
       "ko": "belly",
-      "uz": "belly"
+      "uz": "rt. qorin"
     },
     {
       "id": "E4-12-3",
@@ -16348,7 +16348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 3,
       "ko": "bid",
-      "uz": "bid"
+      "uz": "sa'y-harakat"
     },
     {
       "id": "E4-12-4",
@@ -16356,7 +16356,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 4,
       "ko": "blow",
-      "uz": "blow"
+      "uz": "esmoq"
     },
     {
       "id": "E4-12-5",
@@ -16364,7 +16364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 5,
       "ko": "conflict",
-      "uz": "conflict"
+      "uz": "n.nizo, mojaro, konflikt"
     },
     {
       "id": "E4-12-6",
@@ -16372,7 +16372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 6,
       "ko": "continent",
-      "uz": "continent"
+      "uz": "materik"
     },
     {
       "id": "E4-12-7",
@@ -16380,7 +16380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 7,
       "ko": "current",
-      "uz": "current"
+      "uz": "oqim"
     },
     {
       "id": "E4-12-8",
@@ -16388,7 +16388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 8,
       "ko": "disrespect",
-      "uz": "disrespect"
+      "uz": "hurmatsizlik"
     },
     {
       "id": "E4-12-9",
@@ -16396,7 +16396,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 9,
       "ko": "enthusiasm",
-      "uz": "enthusiasm"
+      "uz": "n.ishtiyoq"
     },
     {
       "id": "E4-12-10",
@@ -16404,7 +16404,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 10,
       "ko": "harsh",
-      "uz": "harsh"
+      "uz": "yoqimsiz"
     },
     {
       "id": "E4-12-11",
@@ -16412,7 +16412,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 11,
       "ko": "lean",
-      "uz": "lean"
+      "uz": "suyanmoq, tiranmoq"
     },
     {
       "id": "E4-12-12",
@@ -16420,7 +16420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 12,
       "ko": "meantime",
-      "uz": "meantime"
+      "uz": "shu orada"
     },
     {
       "id": "E4-12-13",
@@ -16428,7 +16428,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 13,
       "ko": "mischief",
-      "uz": "mischief"
+      "uz": "sho'xlik, to'polon"
     },
     {
       "id": "E4-12-14",
@@ -16436,7 +16436,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 14,
       "ko": "muscle",
-      "uz": "muscle"
+      "uz": "muskul"
     },
     {
       "id": "E4-12-15",
@@ -16444,7 +16444,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 15,
       "ko": "rescue",
-      "uz": "rescue"
+      "uz": "qutqarmoq"
     },
     {
       "id": "E4-12-16",
@@ -16452,7 +16452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 16,
       "ko": "succession",
-      "uz": "succession"
+      "uz": "ketma-ketlik"
     },
     {
       "id": "E4-12-17",
@@ -16460,7 +16460,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 17,
       "ko": "terrain",
-      "uz": "terrain"
+      "uz": "relyef"
     },
     {
       "id": "E4-12-18",
@@ -16468,7 +16468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 18,
       "ko": "timid",
-      "uz": "timid"
+      "uz": "qo'rqoq"
     },
     {
       "id": "E4-12-19",
@@ -16476,7 +16476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 12,
       "num": 19,
       "ko": "violence",
-      "uz": "violence"
+      "uz": "zo'ravonlik"
     },
     {
       "id": "E4-13-0",
@@ -16484,7 +16484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 0,
       "ko": "affect",
-      "uz": "affect"
+      "uz": "ta'sir qilmoq"
     },
     {
       "id": "E4-13-1",
@@ -16492,7 +16492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 1,
       "ko": "autograph",
-      "uz": "autograph"
+      "uz": "imzo"
     },
     {
       "id": "E4-13-2",
@@ -16500,7 +16500,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 2,
       "ko": "bead",
-      "uz": "bead"
+      "uz": "tomchi"
     },
     {
       "id": "E4-13-3",
@@ -16508,7 +16508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 3,
       "ko": "brew",
-      "uz": "brew"
+      "uz": "choy/kofe damlamoq"
     },
     {
       "id": "E4-13-4",
@@ -16516,7 +16516,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 4,
       "ko": "charm",
-      "uz": "charm"
+      "uz": "maftun qilmoq"
     },
     {
       "id": "E4-13-5",
@@ -16524,7 +16524,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 5,
       "ko": "destiny",
-      "uz": "destiny"
+      "uz": "taqdir, qismat"
     },
     {
       "id": "E4-13-6",
@@ -16532,7 +16532,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 6,
       "ko": "horn",
-      "uz": "horn"
+      "uz": "signal"
     },
     {
       "id": "E4-13-7",
@@ -16540,7 +16540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 7,
       "ko": "irritable",
-      "uz": "irritable"
+      "uz": "jizzaki, jahli tez"
     },
     {
       "id": "E4-13-8",
@@ -16548,7 +16548,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 8,
       "ko": "lag",
-      "uz": "lag"
+      "uz": "orqada qolmoq"
     },
     {
       "id": "E4-13-9",
@@ -16556,7 +16556,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 9,
       "ko": "maximize",
-      "uz": "maximize"
+      "uz": "maksimallashtirmoq"
     },
     {
       "id": "E4-13-10",
@@ -16564,7 +16564,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 10,
       "ko": "nightmare",
-      "uz": "nightmare"
+      "uz": "�. yomon tush, bosinqirash"
     },
     {
       "id": "E4-13-11",
@@ -16572,7 +16572,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 11,
       "ko": "nutritious",
-      "uz": "nutritious"
+      "uz": "oziq bo'ladigan"
     },
     {
       "id": "E4-13-12",
@@ -16580,7 +16580,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 12,
       "ko": "protein",
-      "uz": "protein"
+      "uz": "oqsil"
     },
     {
       "id": "E4-13-13",
@@ -16588,7 +16588,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 13,
       "ko": "signature",
-      "uz": "signature"
+      "uz": "imzo"
     },
     {
       "id": "E4-13-14",
@@ -16596,7 +16596,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 14,
       "ko": "stuff",
-      "uz": "stuff"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-13-15",
@@ -16604,7 +16604,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 15,
       "ko": "subconscious",
-      "uz": "subconscious"
+      "uz": "beixtiyor"
     },
     {
       "id": "E4-13-16",
@@ -16612,7 +16612,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 16,
       "ko": "van",
-      "uz": "van"
+      "uz": "furgon"
     },
     {
       "id": "E4-13-17",
@@ -16620,7 +16620,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 17,
       "ko": "warn",
-      "uz": "warn"
+      "uz": "v.ogohlantirmoq"
     },
     {
       "id": "E4-13-18",
@@ -16628,7 +16628,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 18,
       "ko": "workout",
-      "uz": "workout"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-13-19",
@@ -16636,7 +16636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 13,
       "num": 19,
       "ko": "zoom",
-      "uz": "zoom"
+      "uz": "tez harakatlanmoq"
     },
     {
       "id": "E4-14-0",
@@ -16644,7 +16644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 0,
       "ko": "brick",
-      "uz": "brick"
+      "uz": "g'isht"
     },
     {
       "id": "E4-14-1",
@@ -16652,7 +16652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 1,
       "ko": "crumble",
-      "uz": "crumble"
+      "uz": "maydalamoq, parchalanmoq"
     },
     {
       "id": "E4-14-2",
@@ -16660,7 +16660,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 2,
       "ko": "dough",
-      "uz": "dough"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-14-3",
@@ -16668,7 +16668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 3,
       "ko": "express",
-      "uz": "express"
+      "uz": "izhor qilmoq"
     },
     {
       "id": "E4-14-4",
@@ -16676,7 +16676,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 4,
       "ko": "fist",
-      "uz": "fist"
+      "uz": "musht"
     },
     {
       "id": "E4-14-5",
@@ -16684,7 +16684,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 5,
       "ko": "flexible",
-      "uz": "flexible"
+      "uz": "egiluvchan"
     },
     {
       "id": "E4-14-6",
@@ -16692,7 +16692,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 6,
       "ko": "flush",
-      "uz": "flush"
+      "uz": "qizarmoq"
     },
     {
       "id": "E4-14-7",
@@ -16700,7 +16700,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 7,
       "ko": "injure",
-      "uz": "injure"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-14-8",
@@ -16708,7 +16708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 8,
       "ko": "lump",
-      "uz": "lump"
+      "uz": "guvala"
     },
     {
       "id": "E4-14-9",
@@ -16716,7 +16716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 9,
       "ko": "mixture",
-      "uz": "mixture"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-14-10",
@@ -16724,7 +16724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 10,
       "ko": "reconcile",
-      "uz": "reconcile"
+      "uz": "yarashmoq"
     },
     {
       "id": "E4-14-11",
@@ -16732,7 +16732,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 11,
       "ko": "ruin",
-      "uz": "ruin"
+      "uz": "buzmoq, rasvo qilmoq"
     },
     {
       "id": "E4-14-12",
@@ -16740,7 +16740,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 12,
       "ko": "shatter",
-      "uz": "shatter"
+      "uz": "chilparchin qilmoq"
     },
     {
       "id": "E4-14-13",
@@ -16748,7 +16748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 13,
       "ko": "shutter",
-      "uz": "shutter"
+      "uz": "deraza eshigi"
     },
     {
       "id": "E4-14-14",
@@ -16756,7 +16756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 14,
       "ko": "sift",
-      "uz": "sift"
+      "uz": "elamoq"
     },
     {
       "id": "E4-14-15",
@@ -16764,7 +16764,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 15,
       "ko": "slight",
-      "uz": "slight"
+      "uz": "kichik, arzimas"
     },
     {
       "id": "E4-14-16",
@@ -16772,7 +16772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 16,
       "ko": "sparkle",
-      "uz": "sparkle"
+      "uz": "porlamoq"
     },
     {
       "id": "E4-14-17",
@@ -16780,7 +16780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 17,
       "ko": "sprinkle",
-      "uz": "sprinkle"
+      "uz": "maydalab sepmoq"
     },
     {
       "id": "E4-14-18",
@@ -16788,7 +16788,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 18,
       "ko": "stale",
-      "uz": "stale"
+      "uz": "aynigan"
     },
     {
       "id": "E4-14-19",
@@ -16796,7 +16796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 14,
       "num": 19,
       "ko": "utter",
-      "uz": "utter"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-15-0",
@@ -16804,7 +16804,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 0,
       "ko": "although",
-      "uz": "although"
+      "uz": "-ga qaramasdan, -sa ham"
     },
     {
       "id": "E4-15-1",
@@ -16812,7 +16812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 1,
       "ko": "apply",
-      "uz": "apply"
+      "uz": "surtmoq"
     },
     {
       "id": "E4-15-2",
@@ -16820,7 +16820,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 2,
       "ko": "await",
-      "uz": "await"
+      "uz": "kutmoq"
     },
     {
       "id": "E4-15-3",
@@ -16828,7 +16828,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 3,
       "ko": "beloved",
-      "uz": "beloved"
+      "uz": "sevimli, suyukli"
     },
     {
       "id": "E4-15-4",
@@ -16836,7 +16836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 4,
       "ko": "bury",
-      "uz": "bury"
+      "uz": "ko'mmoq, dafn qilmoq"
     },
     {
       "id": "E4-15-5",
@@ -16844,7 +16844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 5,
       "ko": "climate",
-      "uz": "climate"
+      "uz": "iqlim"
     },
     {
       "id": "E4-15-6",
@@ -16852,7 +16852,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 6,
       "ko": "complain",
-      "uz": "complain"
+      "uz": "shikoyat qilmoq"
     },
     {
       "id": "E4-15-7",
@@ -16860,7 +16860,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 7,
       "ko": "confuse",
-      "uz": "confuse"
+      "uz": "chalg'itmoq, adashtirmoq"
     },
     {
       "id": "E4-15-8",
@@ -16868,7 +16868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 8,
       "ko": "due",
-      "uz": "due"
+      "uz": "kutilayotgan"
     },
     {
       "id": "E4-15-9",
@@ -16876,7 +16876,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 9,
       "ko": "entire",
-      "uz": "entire"
+      "uz": "butun, butun boshli"
     },
     {
       "id": "E4-15-10",
@@ -16884,7 +16884,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 10,
       "ko": "establish",
-      "uz": "establish"
+      "uz": "asos solmoq, tashkil qilmoq"
     },
     {
       "id": "E4-15-11",
@@ -16892,7 +16892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 11,
       "ko": "furnace",
-      "uz": "furnace"
+      "uz": "pech, gorn"
     },
     {
       "id": "E4-15-12",
@@ -16900,7 +16900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 12,
       "ko": "leash",
-      "uz": "leash"
+      "uz": "jilov bog'"
     },
     {
       "id": "E4-15-13",
@@ -16908,7 +16908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 13,
       "ko": "mature",
-      "uz": "mature"
+      "uz": "yetilmoq, katta bo'lmoq"
     },
     {
       "id": "E4-15-14",
@@ -16916,7 +16916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 14,
       "ko": "measure",
-      "uz": "measure"
+      "uz": "o'lchamoq"
     },
     {
       "id": "E4-15-15",
@@ -16924,7 +16924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 15,
       "ko": "midst",
-      "uz": "midst"
+      "uz": "o'rtasi"
     },
     {
       "id": "E4-15-16",
@@ -16932,7 +16932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 16,
       "ko": "misery",
-      "uz": "misery"
+      "uz": "baxtsizlik"
     },
     {
       "id": "E4-15-17",
@@ -16940,7 +16940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 17,
       "ko": "prior",
-      "uz": "prior"
+      "uz": "oldin, avvalroq"
     },
     {
       "id": "E4-15-18",
@@ -16948,7 +16948,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 18,
       "ko": "research",
-      "uz": "research"
+      "uz": "tadqiqot, izlanish"
     },
     {
       "id": "E4-15-19",
@@ -16956,7 +16956,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 15,
       "num": 19,
       "ko": "variety",
-      "uz": "variety"
+      "uz": "xilma-xillik"
     },
     {
       "id": "E4-16-0",
@@ -17012,7 +17012,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 6,
       "ko": "glimpse",
-      "uz": "* ko'zi tushmoq, ko'rib qolmoq"
+      "uz": "ko'zi tushmoq, ko'rib qolmoq"
     },
     {
       "id": "E4-16-7",
@@ -17044,7 +17044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 10,
       "ko": "per",
-      "uz": "per"
+      "uz": "har bir"
     },
     {
       "id": "E4-16-11",
@@ -17052,7 +17052,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 11,
       "ko": "plead",
-      "uz": "plead"
+      "uz": "iltimos qilmoq"
     },
     {
       "id": "E4-16-12",
@@ -17060,7 +17060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 12,
       "ko": "rip",
-      "uz": "rip"
+      "uz": "yirtmoq"
     },
     {
       "id": "E4-16-13",
@@ -17068,7 +17068,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 13,
       "ko": "sake",
-      "uz": "sake"
+      "uz": "...uchun, ...deb"
     },
     {
       "id": "E4-16-14",
@@ -17076,7 +17076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 14,
       "ko": "scrape",
-      "uz": "scrape"
+      "uz": "K qirmoq, qirtishlamoq"
     },
     {
       "id": "E4-16-15",
@@ -17084,7 +17084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 15,
       "ko": "source",
-      "uz": "source"
+      "uz": "manba"
     },
     {
       "id": "E4-16-16",
@@ -17092,7 +17092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 16,
       "ko": "stern",
-      "uz": "stern"
+      "uz": "o'ta jiddiy, qattiqqo'l"
     },
     {
       "id": "E4-16-17",
@@ -17100,7 +17100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 17,
       "ko": "stitch",
-      "uz": "stitch"
+      "uz": "qo'shib tikmoq"
     },
     {
       "id": "E4-16-18",
@@ -17108,7 +17108,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 18,
       "ko": "thump",
-      "uz": "thump"
+      "uz": "gursillash"
     },
     {
       "id": "E4-16-19",
@@ -17116,7 +17116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 16,
       "num": 19,
       "ko": "vehement",
-      "uz": "vehement"
+      "uz": "shiddatli, shiddatga to'lgan"
     },
     {
       "id": "E4-17-0",
@@ -17124,7 +17124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 0,
       "ko": "civilization",
-      "uz": "civilization"
+      "uz": "svilizatsiya"
     },
     {
       "id": "E4-17-1",
@@ -17132,7 +17132,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 1,
       "ko": "convenient",
-      "uz": "convenient"
+      "uz": "qulay"
     },
     {
       "id": "E4-17-2",
@@ -17140,7 +17140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 2,
       "ko": "den",
-      "uz": "den"
+      "uz": "uya"
     },
     {
       "id": "E4-17-3",
@@ -17148,7 +17148,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 3,
       "ko": "dew",
-      "uz": "dew"
+      "uz": "shabnam"
     },
     {
       "id": "E4-17-4",
@@ -17156,7 +17156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 4,
       "ko": "drastic",
-      "uz": "drastic"
+      "uz": "qat'iy"
     },
     {
       "id": "E4-17-5",
@@ -17164,7 +17164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 5,
       "ko": "exit",
-      "uz": "exit"
+      "uz": "chiqmoq, chiqib ketmoq"
     },
     {
       "id": "E4-17-6",
@@ -17172,7 +17172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 6,
       "ko": "flock",
-      "uz": "flock"
+      "uz": "poda"
     },
     {
       "id": "E4-17-7",
@@ -17180,7 +17180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 7,
       "ko": "fold",
-      "uz": "fold"
+      "uz": "buklamoq, taxlamoq"
     },
     {
       "id": "E4-17-8",
@@ -17188,7 +17188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 8,
       "ko": "lid",
-      "uz": "lid"
+      "uz": "qopqoq"
     },
     {
       "id": "E4-17-9",
@@ -17196,7 +17196,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 9,
       "ko": "loom",
-      "uz": "loom"
+      "uz": "dahshatli ko'rinmoq"
     },
     {
       "id": "E4-17-10",
@@ -17204,7 +17204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 10,
       "ko": "mighty",
-      "uz": "mighty"
+      "uz": "kuchli"
     },
     {
       "id": "E4-17-11",
@@ -17212,7 +17212,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 11,
       "ko": "mushroom",
-      "uz": "mushroom"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-17-12",
@@ -17220,7 +17220,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 12,
       "ko": "native",
-      "uz": "native"
+      "uz": "tub, mahalliy"
     },
     {
       "id": "E4-17-13",
@@ -17228,7 +17228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 13,
       "ko": "poison",
-      "uz": "poison"
+      "uz": "zahar"
     },
     {
       "id": "E4-17-14",
@@ -17236,7 +17236,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 14,
       "ko": "reed",
-      "uz": "reed"
+      "uz": "qamish"
     },
     {
       "id": "E4-17-15",
@@ -17244,7 +17244,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 15,
       "ko": "shield",
-      "uz": "shield"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-17-16",
@@ -17252,7 +17252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 16,
       "ko": "stormy",
-      "uz": "stormy"
+      "uz": "bo'ronli, dovulli"
     },
     {
       "id": "E4-17-17",
@@ -17260,7 +17260,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 17,
       "ko": "sway",
-      "uz": "sway"
+      "uz": "uyoqdan-buyoqqa yurmoq"
     },
     {
       "id": "E4-17-18",
@@ -17268,7 +17268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 18,
       "ko": "urban",
-      "uz": "urban"
+      "uz": "shaharga oid, shahar..."
     },
     {
       "id": "E4-17-19",
@@ -17276,7 +17276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 17,
       "num": 19,
       "ko": "wade",
-      "uz": "wade"
+      "uz": "kechib o'tmoq"
     },
     {
       "id": "E4-18-0",
@@ -17284,7 +17284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 0,
       "ko": "accent",
-      "uz": "accent"
+      "uz": "aksent, talaffuz"
     },
     {
       "id": "E4-18-1",
@@ -17316,7 +17316,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 4,
       "ko": "blink",
-      "uz": "blink"
+      "uz": "ko'zni tez yumib-ochmoq"
     },
     {
       "id": "E4-18-5",
@@ -17324,7 +17324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 5,
       "ko": "choir",
-      "uz": "choir"
+      "uz": "xor"
     },
     {
       "id": "E4-18-6",
@@ -17332,7 +17332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 6,
       "ko": "comic",
-      "uz": "comic"
+      "uz": "kulgili, qiziqarli"
     },
     {
       "id": "E4-18-7",
@@ -17340,7 +17340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 7,
       "ko": "complicate",
-      "uz": "complicate"
+      "uz": "murakkablashtirmoq"
     },
     {
       "id": "E4-18-8",
@@ -17348,7 +17348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 8,
       "ko": "decline",
-      "uz": "decline"
+      "uz": "rad etmoq"
     },
     {
       "id": "E4-18-9",
@@ -17356,7 +17356,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 9,
       "ko": "errand",
-      "uz": "errand"
+      "uz": "topshiriq"
     },
     {
       "id": "E4-18-10",
@@ -17364,7 +17364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 10,
       "ko": "glove",
-      "uz": "glove"
+      "uz": "qo'lqop"
     },
     {
       "id": "E4-18-11",
@@ -17372,7 +17372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 11,
       "ko": "hermit",
-      "uz": "hermit"
+      "uz": "darvesh, tarki dunyo qilgan kishi"
     },
     {
       "id": "E4-18-12",
@@ -17380,7 +17380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 12,
       "ko": "justly",
-      "uz": "justly"
+      "uz": "haqqoniy, adolat bilan"
     },
     {
       "id": "E4-18-13",
@@ -17388,7 +17388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 13,
       "ko": "leather",
-      "uz": "leather"
+      "uz": "charm"
     },
     {
       "id": "E4-18-14",
@@ -17396,7 +17396,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 14,
       "ko": "ponder",
-      "uz": "ponder"
+      "uz": "puxta o'ylamoq"
     },
     {
       "id": "E4-18-15",
@@ -17404,7 +17404,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 15,
       "ko": "reserve",
-      "uz": "reserve"
+      "uz": "buyurmoq, buyurtma qilmoq"
     },
     {
       "id": "E4-18-16",
@@ -17412,7 +17412,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 16,
       "ko": "script",
-      "uz": "script"
+      "uz": "ssenariy"
     },
     {
       "id": "E4-18-17",
@@ -17420,7 +17420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 17,
       "ko": "search",
-      "uz": "search"
+      "uz": "qidirmoq, izlamoq"
     },
     {
       "id": "E4-18-18",
@@ -17428,7 +17428,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 18,
       "ko": "slam",
-      "uz": "slam"
+      "uz": "qarsillatib yopmoq"
     },
     {
       "id": "E4-18-19",
@@ -17436,7 +17436,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 18,
       "num": 19,
       "ko": "staircase",
-      "uz": "staircase"
+      "uz": "zinapoya"
     },
     {
       "id": "E4-19-0",
@@ -17444,7 +17444,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 0,
       "ko": "afflicted",
-      "uz": "afflicted"
+      "uz": "azob tortayotgan"
     },
     {
       "id": "E4-19-1",
@@ -17452,7 +17452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 1,
       "ko": "aisle",
-      "uz": "aisle"
+      "uz": "yo'lak"
     },
     {
       "id": "E4-19-2",
@@ -17460,7 +17460,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 2,
       "ko": "atmosphere",
-      "uz": "atmosphere"
+      "uz": "atmosfera"
     },
     {
       "id": "E4-19-3",
@@ -17468,7 +17468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 3,
       "ko": "author",
-      "uz": "author"
+      "uz": "avtor, muallif"
     },
     {
       "id": "E4-19-4",
@@ -17476,7 +17476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 4,
       "ko": "breakdown",
-      "uz": "breakdown"
+      "uz": "buzilish, ishdan chiqish"
     },
     {
       "id": "E4-19-5",
@@ -17484,7 +17484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 5,
       "ko": "cargo",
-      "uz": "cargo"
+      "uz": "yuk"
     },
     {
       "id": "E4-19-6",
@@ -17492,7 +17492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 6,
       "ko": "chapter",
-      "uz": "chapter"
+      "uz": "bob"
     },
     {
       "id": "E4-19-7",
@@ -17500,7 +17500,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 7,
       "ko": "connect",
-      "uz": "connect"
+      "uz": "birlashtirmoq, ulamoq"
     },
     {
       "id": "E4-19-8",
@@ -17508,7 +17508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 8,
       "ko": "etc",
-      "uz": "etc"
+      "uz": "va hokazo"
     },
     {
       "id": "E4-19-9",
@@ -17516,7 +17516,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 9,
       "ko": "flip",
-      "uz": "flip"
+      "uz": "bosmoq, sekingina urib qo'ymoq"
     },
     {
       "id": "E4-19-10",
@@ -17524,7 +17524,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 10,
       "ko": "idle",
-      "uz": "idle"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-19-11",
@@ -17532,7 +17532,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 11,
       "ko": "notify",
-      "uz": "notify"
+      "uz": "ma'lum qilmoq, xabar qilmoq"
     },
     {
       "id": "E4-19-12",
@@ -17540,7 +17540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 12,
       "ko": "pea",
-      "uz": "pea"
+      "uz": "no'xat"
     },
     {
       "id": "E4-19-13",
@@ -17548,7 +17548,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 13,
       "ko": "raisin",
-      "uz": "raisin"
+      "uz": "mayiz"
     },
     {
       "id": "E4-19-14",
@@ -17556,7 +17556,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 14,
       "ko": "retain",
-      "uz": "retain"
+      "uz": "saqlamoq"
     },
     {
       "id": "E4-19-15",
@@ -17564,7 +17564,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 15,
       "ko": "state",
-      "uz": "state"
+      "uz": "bildirmoq, aytmoq"
     },
     {
       "id": "E4-19-16",
@@ -17572,7 +17572,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 16,
       "ko": "tray",
-      "uz": "tray"
+      "uz": "patnis"
     },
     {
       "id": "E4-19-17",
@@ -17580,7 +17580,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 17,
       "ko": "unfortunate",
-      "uz": "unfortunate"
+      "uz": "afsuslanarli, achinarli"
     },
     {
       "id": "E4-19-18",
@@ -17588,7 +17588,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 18,
       "ko": "vivid",
-      "uz": "vivid"
+      "uz": "yorqin"
     },
     {
       "id": "E4-19-19",
@@ -17596,7 +17596,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 19,
       "num": 19,
       "ko": "vomit",
-      "uz": "vomit"
+      "uz": "qusmoq, ko'ngil aynimoq"
     },
     {
       "id": "E4-20-0",
@@ -17604,7 +17604,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 0,
       "ko": "betray",
-      "uz": "betray"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-20-1",
@@ -17612,7 +17612,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 1,
       "ko": "blast",
-      "uz": "blast"
+      "uz": "portlash"
     },
     {
       "id": "E4-20-2",
@@ -17620,7 +17620,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 2,
       "ko": "bracelet",
-      "uz": "bracelet"
+      "uz": "bilaguzuk, braslet"
     },
     {
       "id": "E4-20-3",
@@ -17628,7 +17628,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 3,
       "ko": "cease",
-      "uz": "cease"
+      "uz": "to'xtamoq"
     },
     {
       "id": "E4-20-4",
@@ -17636,7 +17636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 4,
       "ko": "choke",
-      "uz": "choke"
+      "uz": "nafasi qaytmoq"
     },
     {
       "id": "E4-20-5",
@@ -17644,7 +17644,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 5,
       "ko": "civil",
-      "uz": "civil"
+      "uz": "fuqarolik"
     },
     {
       "id": "E4-20-6",
@@ -17652,7 +17652,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 6,
       "ko": "comment",
-      "uz": "comment"
+      "uz": "fikr bildirmoq"
     },
     {
       "id": "E4-20-7",
@@ -17660,7 +17660,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 7,
       "ko": "cross",
-      "uz": "cross"
+      "uz": "kesib o'tmoq"
     },
     {
       "id": "E4-20-8",
@@ -17684,7 +17684,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 10,
       "ko": "fort",
-      "uz": "fort"
+      "uz": "qal'a, qo'rg'on"
     },
     {
       "id": "E4-20-11",
@@ -17692,7 +17692,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 11,
       "ko": "found",
-      "uz": "found"
+      "uz": "asos solmoq"
     },
     {
       "id": "E4-20-12",
@@ -17700,7 +17700,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 12,
       "ko": "lining",
-      "uz": "lining"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-20-13",
@@ -17708,7 +17708,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 13,
       "ko": "mass",
-      "uz": "mass"
+      "uz": "n.juda ko'p, ko'pgina"
     },
     {
       "id": "E4-20-14",
@@ -17716,7 +17716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 14,
       "ko": "pray",
-      "uz": "pray"
+      "uz": "ibodat qilmoq"
     },
     {
       "id": "E4-20-15",
@@ -17724,7 +17724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 15,
       "ko": "rife",
-      "uz": "rife"
+      "uz": "ildiz otgan, yoyilgan"
     },
     {
       "id": "E4-20-16",
@@ -17732,7 +17732,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 16,
       "ko": "sole",
-      "uz": "sole"
+      "uz": "yagona, birdan-bir"
     },
     {
       "id": "E4-20-17",
@@ -17740,7 +17740,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 17,
       "ko": "sweep",
-      "uz": "sweep"
+      "uz": "supurmoq"
     },
     {
       "id": "E4-20-18",
@@ -17748,7 +17748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 18,
       "ko": "treachery",
-      "uz": "treachery"
+      "uz": "xiyonat, xoyinlik"
     },
     {
       "id": "E4-20-19",
@@ -17756,7 +17756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 20,
       "num": 19,
       "ko": "tuck",
-      "uz": "tuck"
+      "uz": "V.tartibga keltirmoq"
     },
     {
       "id": "E4-21-0",
@@ -17764,7 +17764,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 0,
       "ko": "background",
-      "uz": "background"
+      "uz": "ijtimoiy kelib chiqishi"
     },
     {
       "id": "E4-21-1",
@@ -17772,7 +17772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 1,
       "ko": "bait",
-      "uz": "bait"
+      "uz": "xo'rak"
     },
     {
       "id": "E4-21-2",
@@ -17780,7 +17780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 2,
       "ko": "chronicle",
-      "uz": "chronicle"
+      "uz": "kiritib bormoq"
     },
     {
       "id": "E4-21-3",
@@ -17788,7 +17788,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 3,
       "ko": "copper",
-      "uz": "copper"
+      "uz": "mis"
     },
     {
       "id": "E4-21-4",
@@ -17796,7 +17796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 4,
       "ko": "disease",
-      "uz": "disease"
+      "uz": "kasallik, xastalik"
     },
     {
       "id": "E4-21-5",
@@ -17804,7 +17804,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 5,
       "ko": "folklore",
-      "uz": "folklore"
+      "uz": "folklyor"
     },
     {
       "id": "E4-21-6",
@@ -17812,7 +17812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 6,
       "ko": "infect",
-      "uz": "infect"
+      "uz": "kasallik yuqtirmoq"
     },
     {
       "id": "E4-21-7",
@@ -17820,7 +17820,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 7,
       "ko": "itch",
-      "uz": "itch"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-21-8",
@@ -17828,7 +17828,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 8,
       "ko": "literature",
-      "uz": "literature"
+      "uz": "adabiyot"
     },
     {
       "id": "E4-21-9",
@@ -17836,7 +17836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 9,
       "ko": "millennium",
-      "uz": "millennium"
+      "uz": "1000 yillik"
     },
     {
       "id": "E4-21-10",
@@ -17844,7 +17844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 10,
       "ko": "myth",
-      "uz": "myth"
+      "uz": "mif, afsona"
     },
     {
       "id": "E4-21-11",
@@ -17852,7 +17852,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 11,
       "ko": "promote",
-      "uz": "promote"
+      "uz": "lavozimini oshirmoq"
     },
     {
       "id": "E4-21-12",
@@ -17860,7 +17860,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 12,
       "ko": "relate",
-      "uz": "relate"
+      "uz": "aloqador bo'lmoq, bog'liq bo'lmoq"
     },
     {
       "id": "E4-21-13",
@@ -17868,7 +17868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 13,
       "ko": "religion",
-      "uz": "religion"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-21-14",
@@ -17876,7 +17876,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 14,
       "ko": "sum",
-      "uz": "sum"
+      "uz": "summa"
     },
     {
       "id": "E4-21-15",
@@ -17884,7 +17884,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 15,
       "ko": "teller",
-      "uz": "teller"
+      "uz": "bankda ishlovchi kotib(a)"
     },
     {
       "id": "E4-21-16",
@@ -17892,7 +17892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 16,
       "ko": "trustworthy",
-      "uz": "trustworthy"
+      "uz": "ishonchli"
     },
     {
       "id": "E4-21-17",
@@ -17900,7 +17900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 17,
       "ko": "update",
-      "uz": "update"
+      "uz": "v.zamonaviylashtirmoq"
     },
     {
       "id": "E4-21-18",
@@ -17908,7 +17908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 18,
       "ko": "vein",
-      "uz": "vein"
+      "uz": "vena tomiri"
     },
     {
       "id": "E4-21-19",
@@ -17916,7 +17916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 21,
       "num": 19,
       "ko": "venom",
-      "uz": "venom"
+      "uz": "zahar"
     },
     {
       "id": "E4-22-0",
@@ -17924,7 +17924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 0,
       "ko": "charity",
-      "uz": "charity"
+      "uz": "xayriya"
     },
     {
       "id": "E4-22-1",
@@ -17932,7 +17932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 1,
       "ko": "commerce",
-      "uz": "commerce"
+      "uz": "tijorat, savdo"
     },
     {
       "id": "E4-22-2",
@@ -17940,7 +17940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 2,
       "ko": "condemn",
-      "uz": "condemn"
+      "uz": "hukm qilmoq"
     },
     {
       "id": "E4-22-3",
@@ -17948,7 +17948,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 3,
       "ko": "cozy",
-      "uz": "cozy"
+      "uz": "shinam"
     },
     {
       "id": "E4-22-4",
@@ -17956,7 +17956,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 4,
       "ko": "deplete",
-      "uz": "deplete"
+      "uz": "tamom qilmoq, tugatmoq"
     },
     {
       "id": "E4-22-5",
@@ -17964,7 +17964,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 5,
       "ko": "economy",
-      "uz": "economy"
+      "uz": "iqtisodiyot"
     },
     {
       "id": "E4-22-6",
@@ -17972,7 +17972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 6,
       "ko": "empire",
-      "uz": "empire"
+      "uz": "imperiya"
     },
     {
       "id": "E4-22-7",
@@ -17980,7 +17980,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 7,
       "ko": "goods",
-      "uz": "goods"
+      "uz": "tovar"
     },
     {
       "id": "E4-22-8",
@@ -17988,7 +17988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 8,
       "ko": "heed",
-      "uz": "heed"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-22-9",
@@ -17996,7 +17996,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 9,
       "ko": "hitchhike",
-      "uz": "hitchhike"
+      "uz": "yo'lovchi mashinalar orqali tekin sayohat qilmoq"
     },
     {
       "id": "E4-22-10",
@@ -18044,7 +18044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 15,
       "ko": "scribe",
-      "uz": "scribe"
+      "uz": "xattot"
     },
     {
       "id": "E4-22-16",
@@ -18076,7 +18076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 22,
       "num": 19,
       "ko": "victor",
-      "uz": "victor"
+      "uz": "g'olib, muzaffar"
     },
     {
       "id": "E4-23-0",
@@ -18084,7 +18084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 0,
       "ko": "accurate",
-      "uz": "accurate"
+      "uz": "aniq, to'g'ri"
     },
     {
       "id": "E4-23-1",
@@ -18100,7 +18100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 2,
       "ko": "asteroid",
-      "uz": "asteroid"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-23-3",
@@ -18116,7 +18116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 4,
       "ko": "evolve",
-      "uz": "evolve"
+      "uz": "evolyutsiya qilmoq, rivojlanmoq"
     },
     {
       "id": "E4-23-5",
@@ -18140,7 +18140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 7,
       "ko": "genome",
-      "uz": "genome"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-23-8",
@@ -18148,7 +18148,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 8,
       "ko": "identical",
-      "uz": "identical"
+      "uz": "xuddi o'zi, o'xshash"
     },
     {
       "id": "E4-23-9",
@@ -18156,7 +18156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 9,
       "ko": "intellectual",
-      "uz": "intellectual"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-23-10",
@@ -18164,7 +18164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 10,
       "ko": "majority",
-      "uz": "majority"
+      "uz": "katta qism, ko'pchilik"
     },
     {
       "id": "E4-23-11",
@@ -18172,7 +18172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 11,
       "ko": "mammal",
-      "uz": "mammal"
+      "uz": "sut emizuvchilar"
     },
     {
       "id": "E4-23-12",
@@ -18180,7 +18180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 12,
       "ko": "multiply",
-      "uz": "multiply"
+      "uz": "oshmoq, ko'paymoq"
     },
     {
       "id": "E4-23-13",
@@ -18188,7 +18188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 13,
       "ko": "offspring",
-      "uz": "offspring"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-23-14",
@@ -18196,7 +18196,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 14,
       "ko": "pesticide",
-      "uz": "pesticide"
+      "uz": "pestitsid"
     },
     {
       "id": "E4-23-15",
@@ -18204,7 +18204,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 15,
       "ko": "regulate",
-      "uz": "regulate"
+      "uz": "v.nazorat qilmoq, boshqarmoq"
     },
     {
       "id": "E4-23-16",
@@ -18212,7 +18212,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 16,
       "ko": "reinforce",
-      "uz": "reinforce"
+      "uz": "kuchaytirmoq"
     },
     {
       "id": "E4-23-17",
@@ -18220,7 +18220,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 17,
       "ko": "stricken",
-      "uz": "stricken"
+      "uz": "kasalga chalingan"
     },
     {
       "id": "E4-23-18",
@@ -18228,7 +18228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 18,
       "ko": "vast",
-      "uz": "vast"
+      "uz": "ulkan, juda yirik"
     },
     {
       "id": "E4-23-19",
@@ -18236,7 +18236,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 23,
       "num": 19,
       "ko": "vegetarian",
-      "uz": "vegetarian"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-24-0",
@@ -18244,7 +18244,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 0,
       "ko": "cherish",
-      "uz": "cherish"
+      "uz": "g'amxo'rlik qilmoq, asramoq"
     },
     {
       "id": "E4-24-1",
@@ -18252,7 +18252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 1,
       "ko": "compassion",
-      "uz": "compassion"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-24-2",
@@ -18260,7 +18260,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 2,
       "ko": "consent",
-      "uz": "consent"
+      "uz": "rozilik, ruhsat"
     },
     {
       "id": "E4-24-3",
@@ -18268,7 +18268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 3,
       "ko": "core",
-      "uz": "core"
+      "uz": "o'zag, markaz"
     },
     {
       "id": "E4-24-4",
@@ -18276,7 +18276,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 4,
       "ko": "cunning",
-      "uz": "cunning"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-24-5",
@@ -18284,7 +18284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 5,
       "ko": "dizzy",
-      "uz": "dizzy"
+      "uz": "] adj. boshi aylangan"
     },
     {
       "id": "E4-24-6",
@@ -18292,7 +18292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 6,
       "ko": "equilibrium",
-      "uz": "equilibrium"
+      "uz": "muvozanat"
     },
     {
       "id": "E4-24-7",
@@ -18300,7 +18300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 7,
       "ko": "foster",
-      "uz": "foster"
+      "uz": "tarbiyalamoq"
     },
     {
       "id": "E4-24-8",
@@ -18308,7 +18308,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 8,
       "ko": "grind",
-      "uz": "grind"
+      "uz": "v.tuymoq, yanchmoq"
     },
     {
       "id": "E4-24-9",
@@ -18316,7 +18316,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 9,
       "ko": "growl",
-      "uz": "growl"
+      "uz": "irillamoq"
     },
     {
       "id": "E4-24-10",
@@ -18324,7 +18324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 10,
       "ko": "moderation",
-      "uz": "moderation"
+      "uz": "me'yor"
     },
     {
       "id": "E4-24-11",
@@ -18332,7 +18332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 11,
       "ko": "predator",
-      "uz": "predator"
+      "uz": "yirtqich hayvon"
     },
     {
       "id": "E4-24-12",
@@ -18340,7 +18340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 12,
       "ko": "sane",
-      "uz": "sane"
+      "uz": "hushi joyida"
     },
     {
       "id": "E4-24-13",
@@ -18348,7 +18348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 13,
       "ko": "saucer",
-      "uz": "saucer"
+      "uz": "likopcha"
     },
     {
       "id": "E4-24-14",
@@ -18356,7 +18356,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 14,
       "ko": "snatch",
-      "uz": "snatch"
+      "uz": "uzib olmoq"
     },
     {
       "id": "E4-24-15",
@@ -18364,7 +18364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 15,
       "ko": "stagger",
-      "uz": "stagger"
+      "uz": "gandiraklab yurmoq"
     },
     {
       "id": "E4-24-16",
@@ -18372,7 +18372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 16,
       "ko": "stumble",
-      "uz": "stumble"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-24-17",
@@ -18380,7 +18380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 17,
       "ko": "tense",
-      "uz": "tense"
+      "uz": "asabiy"
     },
     {
       "id": "E4-24-18",
@@ -18388,7 +18388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 18,
       "ko": "tumble",
-      "uz": "tumble"
+      "uz": "ag'anab tushmoq"
     },
     {
       "id": "E4-24-19",
@@ -18396,7 +18396,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 24,
       "num": 19,
       "ko": "withhold",
-      "uz": "withhold"
+      "uz": "berishdan bosh tortmoq"
     },
     {
       "id": "E4-25-0",
@@ -18404,7 +18404,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 0,
       "ko": "aircraft",
-      "uz": "aircraft"
+      "uz": "havo kemasi"
     },
     {
       "id": "E4-25-1",
@@ -18412,7 +18412,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 1,
       "ko": "celebrity",
-      "uz": "celebrity"
+      "uz": "mashhur inson"
     },
     {
       "id": "E4-25-2",
@@ -18420,7 +18420,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 2,
       "ko": "concrete",
-      "uz": "concrete"
+      "uz": "beton"
     },
     {
       "id": "E4-25-3",
@@ -18428,7 +18428,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 3,
       "ko": "decisive",
-      "uz": "decisive"
+      "uz": "ikkilanmaydigan, tezkor qarorga ega"
     },
     {
       "id": "E4-25-4",
@@ -18436,7 +18436,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 4,
       "ko": "esteemed",
-      "uz": "esteemed"
+      "uz": "xurmati bor"
     },
     {
       "id": "E4-25-5",
@@ -18444,7 +18444,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 5,
       "ko": "ethical",
-      "uz": "ethical"
+      "uz": "axloqiy, odobdan"
     },
     {
       "id": "E4-25-6",
@@ -18452,7 +18452,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 6,
       "ko": "extinct",
-      "uz": "extinct"
+      "uz": "yo'q bo'lib ketgan -%"
     },
     {
       "id": "E4-25-7",
@@ -18460,7 +18460,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 7,
       "ko": "hardy",
-      "uz": "hardy"
+      "uz": "chidamli, chiniqqan"
     },
     {
       "id": "E4-25-8",
@@ -18468,7 +18468,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 8,
       "ko": "institute",
-      "uz": "institute"
+      "uz": "institut, tashkilot"
     },
     {
       "id": "E4-25-9",
@@ -18476,7 +18476,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 9,
       "ko": "jealousy",
-      "uz": "jealousy"
+      "uz": "hasad"
     },
     {
       "id": "E4-25-10",
@@ -18484,7 +18484,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 10,
       "ko": "migrate",
-      "uz": "migrate"
+      "uz": "uchib ketmoq"
     },
     {
       "id": "E4-25-11",
@@ -18492,7 +18492,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 11,
       "ko": "nurture",
-      "uz": "nurture"
+      "uz": "o'stirmoq"
     },
     {
       "id": "E4-25-12",
@@ -18500,7 +18500,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 12,
       "ko": "overhead",
-      "uz": "overhead"
+      "uz": "bosh uzra, tepadan"
     },
     {
       "id": "E4-25-13",
@@ -18508,7 +18508,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 13,
       "ko": "principle",
-      "uz": "principle"
+      "uz": "axloq qoidalari"
     },
     {
       "id": "E4-25-14",
@@ -18516,7 +18516,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 14,
       "ko": "rural",
-      "uz": "rural"
+      "uz": "xishloqqa xos"
     },
     {
       "id": "E4-25-15",
@@ -18524,7 +18524,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 15,
       "ko": "secluded",
-      "uz": "secluded"
+      "uz": "xilvatdagi"
     },
     {
       "id": "E4-25-16",
@@ -18532,7 +18532,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 16,
       "ko": "species",
-      "uz": "species"
+      "uz": "tur, xil"
     },
     {
       "id": "E4-25-17",
@@ -18540,7 +18540,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 17,
       "ko": "swamp",
-      "uz": "swamp"
+      "uz": "botqoq, botqoqlik"
     },
     {
       "id": "E4-25-18",
@@ -18548,7 +18548,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 18,
       "ko": "traverse",
-      "uz": "traverse"
+      "uz": "kesib o'tmoq"
     },
     {
       "id": "E4-25-19",
@@ -18556,7 +18556,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 25,
       "num": 19,
       "ko": "zoology",
-      "uz": "zoology"
+      "uz": "zoologiya"
     },
     {
       "id": "E4-26-0",
@@ -18564,7 +18564,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 0,
       "ko": "assumption",
-      "uz": "assumption"
+      "uz": "taxmin, faraz"
     },
     {
       "id": "E4-26-1",
@@ -18572,7 +18572,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 1,
       "ko": "barley",
-      "uz": "barley"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-26-2",
@@ -18580,7 +18580,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 2,
       "ko": "beast",
-      "uz": "beast"
+      "uz": "yirtqich hayvon"
     },
     {
       "id": "E4-26-3",
@@ -18588,7 +18588,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 3,
       "ko": "colonel",
-      "uz": "colonel"
+      "uz": "polkovnik"
     },
     {
       "id": "E4-26-4",
@@ -18596,7 +18596,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 4,
       "ko": "contagious",
-      "uz": "contagious"
+      "uz": "yuqumli"
     },
     {
       "id": "E4-26-5",
@@ -18604,7 +18604,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 5,
       "ko": "corpse",
-      "uz": "corpse"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-26-6",
@@ -18612,7 +18612,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 6,
       "ko": "crisis",
-      "uz": "crisis"
+      "uz": "inqiroz"
     },
     {
       "id": "E4-26-7",
@@ -18620,7 +18620,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 7,
       "ko": "cure",
-      "uz": "cure"
+      "uz": "tuzatmoq, davolamoq"
     },
     {
       "id": "E4-26-8",
@@ -18628,7 +18628,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 8,
       "ko": "deformed",
-      "uz": "deformed"
+      "uz": "shakli o'zgargan"
     },
     {
       "id": "E4-26-9",
@@ -18636,7 +18636,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 9,
       "ko": "discriminate",
-      "uz": "discriminate"
+      "uz": "kamsitmoq, tahqirlamoq"
     },
     {
       "id": "E4-26-10",
@@ -18668,7 +18668,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 13,
       "ko": "harass",
-      "uz": "V. bezovta qilmoq"
+      "uz": "bezovta qilmoq"
     },
     {
       "id": "E4-26-14",
@@ -18716,7 +18716,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 26,
       "num": 19,
       "ko": "tropics",
-      "uz": "tropics"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-27-0",
@@ -18724,7 +18724,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 0,
       "ko": "beneficial",
-      "uz": "beneficial"
+      "uz": "foydali"
     },
     {
       "id": "E4-27-1",
@@ -18732,7 +18732,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 1,
       "ko": "birthplace",
-      "uz": "birthplace"
+      "uz": "tug'ilish joyi"
     },
     {
       "id": "E4-27-2",
@@ -18740,7 +18740,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 2,
       "ko": "capacity",
-      "uz": "capacity"
+      "uz": "hajm"
     },
     {
       "id": "E4-27-3",
@@ -18748,7 +18748,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 3,
       "ko": "comparative",
-      "uz": "comparative"
+      "uz": "solishtirma, qiyosiy"
     },
     {
       "id": "E4-27-4",
@@ -18756,7 +18756,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 4,
       "ko": "comprehensive",
-      "uz": "comprehensive"
+      "uz": "keng qamrovli"
     },
     {
       "id": "E4-27-5",
@@ -18764,7 +18764,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 5,
       "ko": "conserve",
-      "uz": "conserve"
+      "uz": "saqlamoq, asramoq"
     },
     {
       "id": "E4-27-6",
@@ -18772,7 +18772,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 6,
       "ko": "crucial",
-      "uz": "crucial"
+      "uz": "hal qiluvchi, ahamiyatli"
     },
     {
       "id": "E4-27-7",
@@ -18780,7 +18780,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 7,
       "ko": "cumulative",
-      "uz": "cumulative"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-27-8",
@@ -18788,7 +18788,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 8,
       "ko": "deposit",
-      "uz": "deposit"
+      "uz": "bankka pul qo'ymoq"
     },
     {
       "id": "E4-27-9",
@@ -18796,7 +18796,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 9,
       "ko": "distribute",
-      "uz": "distribute"
+      "uz": "tarqatmoq, ulashmoq"
     },
     {
       "id": "E4-27-10",
@@ -18804,7 +18804,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 10,
       "ko": "equator",
-      "uz": "equator"
+      "uz": "ekvator"
     },
     {
       "id": "E4-27-11",
@@ -18812,7 +18812,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 11,
       "ko": "exotic",
-      "uz": "exotic"
+      "uz": "ekzotik, g'alati"
     },
     {
       "id": "E4-27-12",
@@ -18820,7 +18820,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 12,
       "ko": "federal",
-      "uz": "federal"
+      "uz": "federativ; federal"
     },
     {
       "id": "E4-27-13",
@@ -18828,7 +18828,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 13,
       "ko": "formation",
-      "uz": "formation"
+      "uz": "tuzilish"
     },
     {
       "id": "E4-27-14",
@@ -18836,7 +18836,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 14,
       "ko": "frequency",
-      "uz": "frequency"
+      "uz": "sodir bo'lish darajasi"
     },
     {
       "id": "E4-27-15",
@@ -18844,7 +18844,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 15,
       "ko": "objective",
-      "uz": "objective"
+      "uz": "maqsad, niyat"
     },
     {
       "id": "E4-27-16",
@@ -18852,7 +18852,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 16,
       "ko": "oxygen",
-      "uz": "oxygen"
+      "uz": "kislorod"
     },
     {
       "id": "E4-27-17",
@@ -18860,7 +18860,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 17,
       "ko": "rainforest",
-      "uz": "rainforest"
+      "uz": "seryog'in o'rmon"
     },
     {
       "id": "E4-27-18",
@@ -18868,7 +18868,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 18,
       "ko": "strategy",
-      "uz": "strategy"
+      "uz": "strategiya"
     },
     {
       "id": "E4-27-19",
@@ -18876,7 +18876,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 27,
       "num": 19,
       "ko": "wooded",
-      "uz": "wooded"
+      "uz": "serdaraxt"
     },
     {
       "id": "E4-28-0",
@@ -18884,7 +18884,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 0,
       "ko": "avail",
-      "uz": "avail"
+      "uz": "samara"
     },
     {
       "id": "E4-28-1",
@@ -18892,7 +18892,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 1,
       "ko": "expand",
-      "uz": "expand"
+      "uz": "kengaymoq, kattaymoq"
     },
     {
       "id": "E4-28-2",
@@ -18900,7 +18900,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 2,
       "ko": "define",
-      "uz": "define"
+      "uz": "ta'riflamoq"
     },
     {
       "id": "E4-28-3",
@@ -18908,7 +18908,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 3,
       "ko": "dread",
-      "uz": "dread"
+      "uz": "vahima bosmoq"
     },
     {
       "id": "E4-28-4",
@@ -18916,7 +18916,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 4,
       "ko": "fundamental",
-      "uz": "fundamental"
+      "uz": "fundamental, asosiy"
     },
     {
       "id": "E4-28-5",
@@ -18924,7 +18924,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 5,
       "ko": "horrifying",
-      "uz": "horrifying"
+      "uz": "dahshatli, qo'rqinchli"
     },
     {
       "id": "E4-28-6",
@@ -18932,7 +18932,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 6,
       "ko": "incredulous",
-      "uz": "incredulous"
+      "uz": "ishonmaydigan, gumoni bor"
     },
     {
       "id": "E4-28-7",
@@ -18940,7 +18940,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 7,
       "ko": "linger",
-      "uz": "linger"
+      "uz": "uzoq qolib ketmoq"
     },
     {
       "id": "E4-28-8",
@@ -18948,7 +18948,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 8,
       "ko": "organism",
-      "uz": "organism"
+      "uz": "tirik hujayra"
     },
     {
       "id": "E4-28-9",
@@ -18956,7 +18956,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 9,
       "ko": "paraphrase",
-      "uz": "paraphrase"
+      "uz": "qaytadan aytib bermoq"
     },
     {
       "id": "E4-28-10",
@@ -18964,7 +18964,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 10,
       "ko": "plague",
-      "uz": "plague"
+      "uz": "o'lat"
     },
     {
       "id": "E4-28-11",
@@ -18972,7 +18972,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 11,
       "ko": "presently",
-      "uz": "presently"
+      "uz": "xozirda, xozirgi kunlarda"
     },
     {
       "id": "E4-28-12",
@@ -18980,7 +18980,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 12,
       "ko": "random",
-      "uz": "random"
+      "uz": "tasodofiy"
     },
     {
       "id": "E4-28-13",
@@ -18988,7 +18988,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 13,
       "ko": "riot",
-      "uz": "riot"
+      "uz": "isyon"
     },
     {
       "id": "E4-28-14",
@@ -18996,7 +18996,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 14,
       "ko": "scribble",
-      "uz": "scribble"
+      "uz": "shoshib-pishib yozmoq"
     },
     {
       "id": "E4-28-15",
@@ -19004,7 +19004,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 15,
       "ko": "shrine",
-      "uz": "shrine"
+      "uz": "ziyoratgoh"
     },
     {
       "id": "E4-28-16",
@@ -19012,7 +19012,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 16,
       "ko": "solitude",
-      "uz": "solitude"
+      "uz": "yolg'izlik"
     },
     {
       "id": "E4-28-17",
@@ -19020,7 +19020,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 17,
       "ko": "stark",
-      "uz": "stark"
+      "uz": "sezilarli"
     },
     {
       "id": "E4-28-18",
@@ -19028,7 +19028,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 18,
       "ko": "summon",
-      "uz": "summon"
+      "uz": "chaqirmoq"
     },
     {
       "id": "E4-28-19",
@@ -19036,7 +19036,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 28,
       "num": 19,
       "ko": "worsen",
-      "uz": "worsen"
+      "uz": "yomonlashmoq"
     },
     {
       "id": "E4-29-0",
@@ -19044,7 +19044,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 0,
       "ko": "automobile",
-      "uz": "automobile"
+      "uz": "avtomobil"
     },
     {
       "id": "E4-29-1",
@@ -19052,7 +19052,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 1,
       "ko": "candidate",
-      "uz": "candidate"
+      "uz": "kandidat, nomzod"
     },
     {
       "id": "E4-29-2",
@@ -19060,7 +19060,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 2,
       "ko": "confidential",
-      "uz": "confidential"
+      "uz": "maxfiy"
     },
     {
       "id": "E4-29-3",
@@ -19068,7 +19068,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 3,
       "ko": "corporate",
-      "uz": "corporate"
+      "uz": "korporativ"
     },
     {
       "id": "E4-29-4",
@@ -19076,7 +19076,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 4,
       "ko": "enhance",
-      "uz": "enhance"
+      "uz": "oshirmoq, yaxshilamoq"
     },
     {
       "id": "E4-29-5",
@@ -19084,7 +19084,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 5,
       "ko": "era",
-      "uz": "era"
+      "uz": "era, davr"
     },
     {
       "id": "E4-29-6",
@@ -19092,7 +19092,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 6,
       "ko": "guideline",
-      "uz": "guideline"
+      "uz": "yo'riqnoma, ko'rsatma"
     },
     {
       "id": "E4-29-7",
@@ -19100,7 +19100,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 7,
       "ko": "incorporate",
-      "uz": "incorporate"
+      "uz": "qo'shmoq"
     },
     {
       "id": "E4-29-8",
@@ -19108,7 +19108,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 8,
       "ko": "interact",
-      "uz": "interact"
+      "uz": "suhbatlashmoq"
     },
     {
       "id": "E4-29-9",
@@ -19116,7 +19116,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 9,
       "ko": "interval",
-      "uz": "interval"
+      "uz": "tanaffus"
     },
     {
       "id": "E4-29-10",
@@ -19124,7 +19124,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 10,
       "ko": "mobile",
-      "uz": "mobile"
+      "uz": "oson harakatlanadigan"
     },
     {
       "id": "E4-29-11",
@@ -19132,7 +19132,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 11,
       "ko": "modify",
-      "uz": "modify"
+      "uz": "xiyol o'zgartirmoq"
     },
     {
       "id": "E4-29-12",
@@ -19140,7 +19140,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 12,
       "ko": "parallel",
-      "uz": "parallel"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-29-13",
@@ -19148,7 +19148,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 13,
       "ko": "phenomenon",
-      "uz": "phenomenon"
+      "uz": "voqea, hodisa"
     },
     {
       "id": "E4-29-14",
@@ -19156,7 +19156,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 14,
       "ko": "pollute",
-      "uz": "pollute"
+      "uz": "V.ifloslamoq, zaharlamoq"
     },
     {
       "id": "E4-29-15",
@@ -19164,7 +19164,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 15,
       "ko": "ridicule",
-      "uz": "ridicule"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-29-16",
@@ -19172,7 +19172,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 16,
       "ko": "solar",
-      "uz": "solar"
+      "uz": "quyoshga oid, quyosh..."
     },
     {
       "id": "E4-29-17",
@@ -19180,7 +19180,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 17,
       "ko": "territory",
-      "uz": "territory"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-29-18",
@@ -19188,7 +19188,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 18,
       "ko": "tournament",
-      "uz": "tournament"
+      "uz": "turnir, musobaqa"
     },
     {
       "id": "E4-29-19",
@@ -19196,7 +19196,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 29,
       "num": 19,
       "ko": "transportation",
-      "uz": "transportation"
+      "uz": "transport vositasi"
     },
     {
       "id": "E4-30-0",
@@ -19228,7 +19228,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 3,
       "ko": "consistent",
-      "uz": "consistent"
+      "uz": "barqaror"
     },
     {
       "id": "E4-30-4",
@@ -19244,7 +19244,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 5,
       "ko": "doomed",
-      "uz": "doomed"
+      "uz": "chatoq, dabdala"
     },
     {
       "id": "E4-30-6",
@@ -19252,7 +19252,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 6,
       "ko": "heir",
-      "uz": "heir"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-30-7",
@@ -19268,7 +19268,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 8,
       "ko": "organic",
-      "uz": "organic"
+      "uz": "tabiiy"
     },
     {
       "id": "E4-30-9",
@@ -19284,7 +19284,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 10,
       "ko": "scramble",
-      "uz": "scramble"
+      "uz": "qo'li bilan sapchib o'tmoq"
     },
     {
       "id": "E4-30-11",
@@ -19292,7 +19292,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 11,
       "ko": "sergeant",
-      "uz": "sergeant"
+      "uz": "serjant"
     },
     {
       "id": "E4-30-12",
@@ -19300,7 +19300,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 12,
       "ko": "sheer",
-      "uz": "sheer"
+      "uz": "adj.mutlaqo"
     },
     {
       "id": "E4-30-13",
@@ -19308,7 +19308,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 13,
       "ko": "stance",
-      "uz": "stance"
+      "uz": "munosabat"
     },
     {
       "id": "E4-30-14",
@@ -19316,7 +19316,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 14,
       "ko": "telegraph",
-      "uz": "telegraph"
+      "uz": "telegraf"
     },
     {
       "id": "E4-30-15",
@@ -19324,7 +19324,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 15,
       "ko": "textile",
-      "uz": "textile"
+      "uz": "gazlama, mato"
     },
     {
       "id": "E4-30-16",
@@ -19332,7 +19332,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 16,
       "ko": "tornado",
-      "uz": "tornado"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-30-17",
@@ -19340,7 +19340,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 17,
       "ko": "typhoon",
-      "uz": "typhoon"
+      "uz": "to'fon"
     },
     {
       "id": "E4-30-18",
@@ -19348,7 +19348,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 18,
       "ko": "wail",
-      "uz": "wail"
+      "uz": "dod solmoq"
     },
     {
       "id": "E4-30-19",
@@ -19356,7 +19356,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 19,
       "ko": "wardrobe",
-      "uz": "wardrobe"
+      "uz": "garderob"
     },
     {
       "id": "E4-30-20",
@@ -19364,7 +19364,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 20,
       "ko": "t",
-      "uz": "t"
+      "uz": "jismoniy mashq"
     },
     {
       "id": "E4-30-21",
@@ -19372,7 +19372,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 21,
       "ko": "r",
-      "uz": "r"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-30-22",
@@ -19380,7 +19380,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 22,
       "ko": "ffh",
-      "uz": "ffh"
+      "uz": "Tarjima topilmadi"
     },
     {
       "id": "E4-30-23",
@@ -19388,7 +19388,7 @@ window.ENGLISH_VOCAB = {
       "lesson": 30,
       "num": 23,
       "ko": "u",
-      "uz": "u"
+      "uz": "Tarjima topilmadi"
     }
   ]
 };
