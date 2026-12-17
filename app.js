@@ -662,7 +662,7 @@
       <section class="hero">
         <div class="panel">
           <h1>So'z yodlang, keyin o'zingizni tekshiring.</h1>
-          <p class="lead">1A, 1B, 2A va 2B lug'atlari darsma-dars, ikkita dars aralash yoki butun kitob bo'yicha. Vaqt: 10, 20 yoki 30 soniya.</p>
+          <p class="lead">1A, 1B, 2A va 2B lug'atlari darsma-dars, ikkita dars aralash yoki butun kitob bo'yicha. Vaqt: 5, 10, 15 yoki 20 soniya.</p>
         </div>
         <div class="panel">
           <div class="stats">
@@ -748,7 +748,7 @@
       ${showTimer ? `
         <div class="section-title"><h2>Vaqt</h2></div>
         <div class="seg">
-          ${[10, 20, 30, 0].map((n) => `<button class="choice ${state.timer === n ? "on" : ""}" data-act="timer" data-n="${n}">${n === 0 ? "Vaqtsiz" : `${n} soniya`}</button>`).join("")}
+          ${[5, 10, 15, 20, 0].map((n) => `<button class="choice ${state.timer === n ? "on" : ""}" data-act="timer" data-n="${n}">${n === 0 ? "Vaqtsiz" : `${n} soniya`}</button>`).join("")}
         </div>
         <p class="muted" style="margin-top:8px">${state.mode === "auto" ? "Avto-yodlashda so'z ko'rsatiladi va belgilangan vaqtda tarjimasi ochiladi." : "Flashkartada vaqt tugasa javob ochiladi. Testda vaqt tugasa javob xato hisoblanadi."}</p>` : ""}
       ${showLimit ? `

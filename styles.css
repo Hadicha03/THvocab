@@ -1,19 +1,19 @@
 :root {
-  --bg: #f3ecdf;
-  --bg-2: #ebe2d2;
-  --ink: #1d1914;
-  --muted: #6d655c;
-  --line: #e3d7c4;
-  --card: #fffdf9;
-  --red: #c4453c;
-  --red-soft: #f8e4e0;
-  --blue: #234e9b;
-  --blue-soft: #e5edf8;
-  --green: #1d7a4d;
-  --green-soft: #e3f4ea;
-  --amber: #9a6408;
-  --amber-soft: #f8efd8;
-  --shadow: 0 12px 40px rgba(70, 48, 20, 0.08);
+  --bg: #f7fbff;
+  --bg-2: #edf5fb;
+  --ink: #18324a;
+  --muted: #687d8d;
+  --line: #d8e7f2;
+  --card: #fffafd;
+  --red: #d95c8b;
+  --red-soft: #ffe1ed;
+  --blue: #3899c9;
+  --blue-soft: #dff3ff;
+  --green: #258f86;
+  --green-soft: #dcf5f2;
+  --amber: #a66e55;
+  --amber-soft: #ffeae2;
+  --shadow: 0 12px 40px rgba(56, 153, 201, 0.10);
   --radius: 20px;
   --header: 64px;
   --safe-t: env(safe-area-inset-top);
@@ -22,20 +22,20 @@
 }
 
 [data-theme="dark"] {
-  --bg: #14120f;
-  --bg-2: #1e1b17;
-  --ink: #f6f1e8;
-  --muted: #b7aea2;
-  --line: #322c26;
-  --card: #221e1a;
-  --red: #f07168;
-  --red-soft: #3a2422;
-  --blue: #8eb0ef;
-  --blue-soft: #1d283c;
-  --green: #7dcea8;
-  --green-soft: #173028;
-  --amber: #f0c27a;
-  --amber-soft: #332916;
+  --bg: #101827;
+  --bg-2: #17283a;
+  --ink: #eef8ff;
+  --muted: #adc1d0;
+  --line: #294159;
+  --card: #192638;
+  --red: #ff91bc;
+  --red-soft: #43283a;
+  --blue: #78c9ef;
+  --blue-soft: #213e56;
+  --green: #79d5ca;
+  --green-soft: #1d3d3a;
+  --amber: #edb89e;
+  --amber-soft: #42332d;
   --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
   color-scheme: dark;
 }
@@ -45,8 +45,9 @@ html, body { margin: 0; padding: 0; }
 body {
   font-family: "Source Sans 3", "Segoe UI", sans-serif;
   background:
-    radial-gradient(1200px 500px at 10% -10%, rgba(196, 69, 60, 0.16), transparent 55%),
-    radial-gradient(900px 400px at 110% 0%, rgba(35, 78, 155, 0.14), transparent 50%),
+    radial-gradient(1200px 500px at 10% -10%, rgba(217, 92, 139, 0.16), transparent 55%),
+    radial-gradient(900px 420px at 110% 0%, rgba(56, 153, 201, 0.18), transparent 52%),
+    linear-gradient(135deg, rgba(255, 225, 237, 0.32), rgba(223, 243, 255, 0.28)),
     var(--bg);
   color: var(--ink);
   min-height: 100dvh;
