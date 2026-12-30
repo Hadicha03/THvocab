@@ -172,11 +172,15 @@ button:disabled { opacity: 0.45; cursor: default; }
 }
 .book:hover, .lesson:hover, .mode:hover { border-color: var(--muted); }
 .book { min-height: 150px; display: flex; flex-direction: column; gap: 6px; }
+.book-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
 .book .mark {
-  width: 46px; height: 46px; border-radius: 14px;
+  width: fit-content; min-width: 46px; height: 46px; padding: 0 10px; border-radius: 14px;
   display: grid; place-items: center; font-weight: 800;
   background: var(--red-soft); color: var(--red);
 }
+.book.selected { outline: 2px solid var(--ink); }
+.book.selected .check { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.quick-picks { margin-top: 2px; }
 .book.b2 .mark, .book.b4 .mark { background: var(--blue-soft); color: var(--blue); }
 .book strong { font-size: 1.25rem; }
 .book em { font-style: normal; color: var(--muted); font-size: 0.95rem; }

@@ -1,6 +1,14 @@
 /* global VOCAB */
 (() => {
   const VOCAB = window.VOCAB;
+  if (window.TOPIK_VOCAB) {
+    for (const book of window.TOPIK_VOCAB.books) {
+      if (!VOCAB.books.some((item) => item.id === book.id)) VOCAB.books.push(book);
+    }
+    for (const word of window.TOPIK_VOCAB.words) {
+      if (!VOCAB.words.some((item) => item.id === word.id)) VOCAB.words.push(word);
+    }
+  }
   if (window.ENGLISH_VOCAB) {
     for (const book of window.ENGLISH_VOCAB.books) {
       if (!VOCAB.books.some((item) => item.id === book.id)) VOCAB.books.push(book);
@@ -39,6 +47,8 @@
     screen: "home",
     theme: "light",
     bookId: "1A",
+    books: [],
+    mixBooks: false,
     lessons: [],
     mix: false,
     mode: "flash",
@@ -100,12 +110,61 @@
   function wordsOf(bookId, lessons) {
     return VOCAB.words.filter((w) => w.book === bookId && (!lessons || lessons.length === 0 || lessons.includes(w.lesson)));
   }
+  function activeBookIds() {
+    return state.books.length ? state.books : [state.bookId];
+  }
+  function scopeWords() {
+    if (state.pool) return state.pool;
+    if (state.books.length > 1) {
+      const set = new Set(state.books);
+      return VOCAB.words.filter((w) => set.has(w.book));
+    }
+    return wordsOf(state.bookId, state.lessons.length ? state.lessons : null);
+  }
   function bookMeta(id) { return VOCAB.books.find((b) => b.id === id); }
   function isEnglishBook(id = state.bookId) { return String(id || "").startsWith("E"); }
-  function lessonTitle(n) { return n === 0 ? "Kirish so'zlari" : `${n}-dars`; }
+  function isAllEnglish() { return activeBookIds().every((id) => isEnglishBook(id)); }
+  function hasEnglishBook() { return activeBookIds().some((id) => isEnglishBook(id)); }
+  function lessonTitle(n, bookId = state.bookId) {
+    const meta = bookMeta(bookId);
+    if (meta?.lessonTitles && meta.lessonTitles[String(n)]) return meta.lessonTitles[String(n)];
+    return n === 0 ? "Kirish so'zlari" : `${n}-dars`;
+  }
   function lessonsIn(bookId) {
     const set = new Set(wordsOf(bookId).map((w) => w.lesson));
     return [...set].sort((a, b) => a - b);
+  }
+  function halfSplitIndex(bookId) {
+    const ls = lessonsIn(bookId);
+    if (ls.length <= 1) return ls.length;
+    const all = wordsOf(bookId);
+    const target = all.length / 2;
+    const counts = ls.map((n) => all.filter((w) => w.lesson === n).length);
+    let cum = 0;
+    let bestIdx = 1;
+    let bestDiff = Infinity;
+    for (let i = 0; i < ls.length - 1; i++) {
+      cum += counts[i];
+      const diff = Math.abs(cum - target);
+      if (diff <= bestDiff) {
+        bestDiff = diff;
+        bestIdx = i + 1;
+      }
+    }
+    return bestIdx;
+  }
+  function halfLessons(bookId, part) {
+    const ls = lessonsIn(bookId);
+    if (ls.length <= 1) return ls;
+    const split = halfSplitIndex(bookId);
+    return part === 1 ? ls.slice(0, split) : ls.slice(split);
+  }
+  function halfLabel(bookId, part) {
+    const ls = halfLessons(bookId, part);
+    const meta = bookMeta(bookId);
+    if (!ls.length) return `${part}-yarmi`;
+    if (meta?.lessonTitles) return `${part}-yarmi (${ls.length} mavzu)`;
+    return `${part}-yarmi (${ls[0]}–${ls[ls.length - 1]}-dars)`;
   }
 
   function shuffle(arr) {
@@ -223,13 +282,14 @@
       .replace(/\s+/g, " ")
       .trim();
   }
-  function speak(text) {
+  function speak(text, word) {
     if (!window.speechSynthesis) return;
     const clean = speakableKo(text);
     if (!clean) return;
     window.speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(clean);
-    u.lang = state.bookId?.startsWith("E") ? "en-US" : "ko-KR";
+    const en = word ? isEnglishBook(word.book) : (!/[가-힣]/.test(clean) && isAllEnglish());
+    u.lang = en ? "en-US" : "ko-KR";
     u.rate = 0.92;
     window.speechSynthesis.speak(u);
   }
@@ -371,7 +431,9 @@
   function distractorPool(word) {
     const seen = new Set([word.id]);
     const out = [];
-    for (const src of [state.queue, wordsOf(state.bookId), VOCAB.words]) {
+    const wordBook = word.book || state.bookId;
+    const sameLangBooks = VOCAB.words.filter((w) => isEnglishBook(w.book) === isEnglishBook(wordBook));
+    for (const src of [state.queue, wordsOf(wordBook), sameLangBooks, VOCAB.words]) {
       for (const w of shuffle(src)) {
         if (!seen.has(w.id)) {
           seen.add(w.id);
@@ -465,8 +527,9 @@
   function begin(queue) {
     stopTimer();
     let list = shuffle(queue);
-    if (state.mode !== "list" && state.limit > 0 && list.length > state.limit) {
-      list = list.slice(0, state.limit);
+    const cap = state.limit === "half" ? Math.ceil(list.length / 2) : state.limit;
+    if (state.mode !== "list" && cap > 0 && list.length > cap) {
+      list = list.slice(0, cap);
     }
     state.queue = list;
     state.index = 0;
@@ -484,7 +547,8 @@
       return;
     }
     if (state.mode === "list") {
-      state.queue = queue.slice().sort((a, b) => a.lesson - b.lesson || a.num - b.num);
+      const bookOrder = Object.fromEntries(VOCAB.books.map((b, i) => [b.id, i]));
+      state.queue = queue.slice().sort((a, b) => (bookOrder[a.book] ?? 99) - (bookOrder[b.book] ?? 99) || a.lesson - b.lesson || a.num - b.num);
       state.revealed = {};
       state.listQuery = "";
       render();
@@ -495,7 +559,7 @@
     armTimer();
     const w = currentWord();
     if (w && (state.mode === "listen" || state.mode === "listen-quiz" || state.mode === "auto")) {
-      speak(w.ko);
+      speak(w.ko, w);
     }
   }
 
@@ -580,8 +644,13 @@
     armTimer();
     const w = currentWord();
     if (w && (state.mode === "listen" || state.mode === "listen-quiz" || state.mode === "auto")) {
-      speak(w.ko);
+      speak(w.ko, w);
     }
+  }
+
+  function activeBooksLabel() {
+    if (state.books.length > 1) return state.books.map((id) => bookMeta(id)?.title || id).join(" + ");
+    return bookMeta(state.bookId)?.title || state.bookId;
   }
 
   function finish() {
@@ -590,7 +659,7 @@
       const s = store();
       s.sessions.unshift({
         at: Date.now(),
-        book: state.bookId,
+        book: activeBooksLabel(),
         label: scopeLabel(),
         mode: state.mode,
         correct: state.correct,
@@ -610,9 +679,12 @@
 
   function scopeLabel() {
     if (state.pool && state.poolLabel) return state.poolLabel;
-    if (!state.lessons.length) return "Butun kitob";
+    if (state.books.length > 1) return `${state.books.length} ta kitob aralash`;
+    if (state.poolLabel) return state.poolLabel;
+    if (!state.lessons.length) return "To'liq hammasi";
     if (state.lessons.length === 1) return lessonTitle(state.lessons[0]);
-    return state.lessons.map(lessonTitle).join(" + ");
+    if (state.lessons.length <= 3) return state.lessons.map((n) => lessonTitle(n)).join(" + ");
+    return `${state.lessons.length} ta mavzu (${lessonTitle(state.lessons[0])} … ${lessonTitle(state.lessons[state.lessons.length - 1])})`;
   }
 
   function knownCount(list) {
@@ -632,13 +704,16 @@
   }
 
   function shell(body, title, backAct) {
+    const sub = isAllEnglish()
+      ? "Inglizcha lug'at"
+      : (hasEnglishBook() ? "Koreyscha va inglizcha" : "Koreyscha so'zlar");
     return `
       <div class="shell">
         <header class="topbar">
           ${backAct ? `<button class="back-btn" data-act="${backAct}">← Orqaga</button>` : ""}
           <div class="brand">
             <b>${esc(title)}</b>
-            <span>${isEnglishBook() ? "Inglizcha lug'at" : "Koreyscha so'zlar"} · flashkarta</span>
+            <span>${sub} · flashkarta</span>
           </div>
           <div class="spacer"></div>
           <button class="icon-btn" data-act="theme">${state.theme === "dark" ? "Kun" : "Tun"}</button>
@@ -655,6 +730,19 @@
       const k = knownCount(list);
       const lessonsCount = lessonsIn(b.id).length;
       const cls = idx % 2 === 1 ? "b2" : "";
+      const sel = state.mixBooks && state.books.includes(b.id);
+      if (state.mixBooks) {
+        return `
+          <button class="book ${cls} ${b.empty ? "disabled" : ""} ${sel ? "selected" : ""}" data-act="toggle-book" data-id="${b.id}" ${b.empty ? "disabled" : ""}>
+            <div class="book-top">
+              <div class="mark">${esc(b.title)}</div>
+              <span class="check">${sel ? "✓" : ""}</span>
+            </div>
+            <strong>${esc(b.title)} kitob</strong>
+            <em>${b.empty ? "PDF hali yo'q" : `${list.length} so'z · ${lessonsCount} bo'lim`}</em>
+            <span class="muted">${b.empty ? esc(b.subtitle) : `${k} tasi yodlangan · ${esc(b.subtitle)}`}</span>
+          </button>`;
+      }
       return `
         <button class="book ${cls} ${b.empty ? "disabled" : ""}" data-act="open-book" data-id="${b.id}">
           <div class="mark">${esc(b.title)}</div>
@@ -663,6 +751,7 @@
           <span class="muted">${b.empty ? esc(b.subtitle) : `${k} tasi yodlangan · ${esc(b.subtitle)}`}</span>
         </button>`;
     }).join("");
+    const selBookWords = state.books.length ? VOCAB.words.filter((w) => state.books.includes(w.book)).length : 0;
     const last = (s.sessions || []).slice(0, 4).map((ses) => {
       const mode = MODES.find((m) => m.id === ses.mode);
       const pct = ses.total ? Math.round((ses.correct / ses.total) * 100) : 0;
@@ -672,7 +761,7 @@
       <section class="hero">
         <div class="panel">
           <h1>So'z yodlang, keyin o'zingizni tekshiring.</h1>
-          <p class="lead">Koreyscha lug'atlar va 4000 Essential English Words 1–4 kitoblari darsma-dars mashq qilinadi. Vaqt: 5, 10, 15 yoki 20 soniya.</p>
+          <p class="lead">Koreyscha lug'atlar, TOPIK 40 KUN va 4000 Essential English Words 1–4 kitoblari mavzuma-mavzu, yarim yoki to'liq holda mashq qilinadi.</p>
         </div>
         <div class="panel">
           <div class="stats">
@@ -683,8 +772,12 @@
           </div>
         </div>
       </section>
-      <div class="section-title"><h2>Kitoblar</h2></div>
+      <div class="section-title">
+        <h2>Kitoblar</h2>
+        <button class="chip ${state.mixBooks ? "on" : ""}" data-act="mix-books-mode">${state.mixBooks ? "Bekor qilish" : "Kitoblarni birlashtirish"}</button>
+      </div>
       <div class="grid-books">${books}</div>
+      ${state.mixBooks ? `<div class="sticky-actions"><button class="primary" data-act="mix-books-go" ${state.books.length >= 2 ? "" : "disabled"}>${state.books.length >= 2 ? `${state.books.length} ta kitobni ishlash · ${selBookWords} so'z` : `Kamida 2 ta kitob tanlang (hozir: ${state.books.length})`}</button></div>` : ""}
       <div class="section-title"><h2>So'nggi natijalar</h2><button class="ghost" data-act="reset">Natijalarni tozalash</button></div>
       <div class="panel">${last}</div>
     `, "Koreys lug'at");
@@ -696,7 +789,10 @@
       return shell(`<div class="panel empty"><h2>${esc(meta.title)} lug'ati hali kiritilmagan</h2><p>PDF ni yuborganingizda shu yerga darslar qo'shiladi.</p></div>`, meta.title, "home");
     }
     const all = wordsOf(state.bookId);
-    const cards = lessonsIn(state.bookId).map((n) => {
+    const ls = lessonsIn(state.bookId);
+    const h1Count = wordsOf(state.bookId, halfLessons(state.bookId, 1)).length;
+    const h2Count = wordsOf(state.bookId, halfLessons(state.bookId, 2)).length;
+    const cards = ls.map((n) => {
       const list = all.filter((w) => w.lesson === n);
       const k = knownCount(list);
       const pct = Math.round((k / list.length) * 100);
@@ -717,25 +813,38 @@
         </button>`;
     }).join("");
     const weak = all.filter((w) => { const st = wordStat(w.id); return st.wrong > 0 && !st.known; }).length;
+    const selWords = state.lessons.length ? wordsOf(state.bookId, state.lessons).length : 0;
+    const mixQuick = state.mix ? `
+      <div class="actions quick-picks">
+        <button class="chip" data-act="mix-pick" data-k="2">Dastlabki 2 ta</button>
+        <button class="chip" data-act="mix-pick" data-k="3">Dastlabki 3 ta</button>
+        <button class="chip" data-act="mix-pick" data-k="h1">1-yarmi</button>
+        <button class="chip" data-act="mix-pick" data-k="h2">2-yarmi</button>
+        <button class="chip" data-act="mix-pick" data-k="all">Hammasi</button>
+        <button class="chip" data-act="mix-pick" data-k="clear">Tozalash</button>
+      </div>` : "";
     return shell(`
       <div class="panel">
-        <strong>${esc(meta.title)} · ${all.length} so'z · ${lessonsIn(state.bookId).length} bo'lim</strong>
-        <p class="muted" style="margin:6px 0 0">${esc(meta.subtitle)}. Bitta darsni bosing, 2 ta darsni aralashtiring yoki butun kitobni oching.</p>
+        <strong>${esc(meta.title)} · ${all.length} so'z · ${ls.length} bo'lim</strong>
+        <p class="muted" style="margin:6px 0 0">${esc(meta.subtitle)}. Bitta mavzuni bosing, 2, 3 yoki ko'proq mavzuni birlashtiring, kitobning yarmini yoki to'liq hammasini ishlang.</p>
       </div>
       <div class="actions">
-        <button class="chip ${state.mix ? "on" : ""}" data-act="mix-mode">${state.mix ? "Tanlash yoqilgan" : "2 ta darsni aralashtirish"}</button>
-        <button class="chip" data-act="whole">Butun ${esc(meta.title)} aralash</button>
+        <button class="chip ${state.mix ? "on" : ""}" data-act="mix-mode">${state.mix ? "Tanlash yoqilgan" : "2, 3+ mavzuni birlashtirish"}</button>
+        ${ls.length > 1 ? `<button class="chip" data-act="half-1">1-yarmi (${h1Count})</button><button class="chip" data-act="half-2">2-yarmi (${h2Count})</button>` : ""}
+        <button class="chip" data-act="whole">To'liq hammasi (${all.length})</button>
         <button class="chip" data-act="weak" ${weak ? "" : "disabled"}>Qiyin so'zlar (${weak})</button>
       </div>
+      ${mixQuick}
       <div class="grid-lessons">${cards}</div>
-      ${state.mix ? `<div class="sticky-actions"><button class="primary" data-act="mix-go" ${state.lessons.length === 2 ? "" : "disabled"}>${state.lessons.length === 2 ? "Shu 2 ta dars" : "Aynan 2 ta darsni belgilang"}</button></div>` : ""}
-    `, `${meta.title} darslari`, "home");
+      ${state.mix ? `<div class="sticky-actions"><button class="primary" data-act="mix-go" ${state.lessons.length >= 2 ? "" : "disabled"}>${state.lessons.length >= 2 ? `${state.lessons.length} ta mavzuni ishlash · ${selWords} so'z` : `2, 3 yoki ko'proq mavzu tanlang (${state.lessons.length})`}</button></div>` : ""}
+    `, `${meta.title} mavzulari`, "home");
   }
 
   function viewSetup() {
-    const meta = bookMeta(state.bookId);
-    const list = state.pool ? state.pool : wordsOf(state.bookId, state.lessons.length ? state.lessons : null);
-    const availableModes = isEnglishBook() ? MODES.filter((m) => m.id !== "scramble") : MODES;
+    const list = scopeWords();
+    const allEn = isAllEnglish();
+    const hasEn = hasEnglishBook();
+    const availableModes = hasEn ? MODES.filter((m) => m.id !== "scramble") : MODES;
     const modes = availableModes.map((m, i) => {
       const head = i === 0 || MODES[i - 1].group !== m.group ? `<div class="group-label">${m.group}</div>` : "";
       return `${head}<button class="mode ${state.mode === m.id ? "on" : ""}" data-act="mode" data-id="${m.id}"><b>${esc(m.title)}</b><small>${esc(m.desc)}</small></button>`;
@@ -743,10 +852,19 @@
     const showDir = !["listen", "listen-quiz", "auto", "write-learn", "scramble", "match", "list"].includes(state.mode);
     const showTimer = state.mode !== "list" && state.mode !== "match";
     const showLimit = state.mode !== "list" && list.length > 15;
-    const activeCount = showLimit && state.limit > 0 ? Math.min(state.limit, list.length) : list.length;
+    const limitChoices = [15, 30, 50, "half", 0].filter((n) => n === 0 || (n === "half" ? list.length >= 16 : n < list.length));
+    const activeCount = showLimit
+      ? (state.limit === "half" ? Math.ceil(list.length / 2) : (state.limit > 0 ? Math.min(state.limit, list.length) : list.length))
+      : list.length;
+    const dirOptions = allEn
+      ? [["ko-uz", "Inglizcha → o'zbekcha"], ["uz-ko", "O'zbekcha → inglizcha"], ["mix", "Aralash"]]
+      : (hasEn
+        ? [["ko-uz", "Asl so'z → o'zbekcha"], ["uz-ko", "O'zbekcha → asl so'z"], ["mix", "Aralash"]]
+        : [["ko-uz", "Koreyscha → o'zbekcha"], ["uz-ko", "O'zbekcha → koreyscha"], ["mix", "Aralash"]]);
+    const backTarget = state.books.length > 1 ? "home" : "book";
     return shell(`
       <div class="panel">
-        <strong>${esc(meta.title)} · ${esc(scopeLabel())}</strong>
+        <strong>${esc(activeBooksLabel())} · ${esc(scopeLabel())}</strong>
         <p class="muted" style="margin:6px 0 0">${list.length} ta so'z mavjud.</p>
       </div>
       <div class="section-title"><h2>Usul (12 xil metod)</h2></div>
@@ -754,10 +872,7 @@
       ${showDir ? `
         <div class="section-title"><h2>Yo'nalish</h2></div>
         <div class="seg">
-          ${(isEnglishBook()
-            ? [["ko-uz", "Inglizcha → o'zbekcha"], ["uz-ko", "O'zbekcha → inglizcha"], ["mix", "Aralash"]]
-            : [["ko-uz", "Koreyscha → o'zbekcha"], ["uz-ko", "O'zbekcha → koreyscha"], ["mix", "Aralash"]]
-          ).map(([id, label]) => `<button class="choice ${state.dir === id ? "on" : ""}" data-act="dir" data-id="${id}">${label}</button>`).join("")}
+          ${dirOptions.map(([id, label]) => `<button class="choice ${state.dir === id ? "on" : ""}" data-act="dir" data-id="${id}">${label}</button>`).join("")}
         </div>` : ""}
       ${showTimer ? `
         <div class="section-title"><h2>Vaqt</h2></div>
@@ -768,12 +883,15 @@
       ${showLimit ? `
         <div class="section-title"><h2>Savollar soni</h2></div>
         <div class="seg">
-          ${[15, 30, 50, 0].filter((n) => n === 0 || n < list.length).map((n) => `<button class="choice ${state.limit === n ? "on" : ""}" data-act="limit" data-n="${n}">${n === 0 ? `Hammasi (${list.length})` : `${n} ta`}</button>`).join("")}
+          ${limitChoices.map((n) => {
+            const label = n === 0 ? `Hammasi (${list.length})` : (n === "half" ? `Yarmi (${Math.ceil(list.length / 2)} ta)` : `${n} ta`);
+            return `<button class="choice ${state.limit === n ? "on" : ""}" data-act="limit" data-n="${n}">${label}</button>`;
+          }).join("")}
         </div>` : ""}
       <div class="sticky-actions">
         <button class="primary" data-act="start">Boshlash · ${activeCount} so'z</button>
       </div>
-    `, "Mashq sozlash", "book");
+    `, "Mashq sozlash", backTarget);
   }
 
   function viewPlay() {
@@ -786,7 +904,7 @@
     const prompt = isListen
       ? (state.flipped || state.feedback ? word.ko : "Eshiting")
       : promptOf(word);
-    const promptClass = isEnglishBook()
+    const promptClass = isEnglishBook(word.book)
       ? "prompt en"
       : ((dir === "ko-uz" || isListen) ? "prompt ko" : "prompt uz");
     const answer = answerOf(word);
@@ -854,7 +972,7 @@
     ` : `
       ${showSpeak ? `<button class="speak" data-act="speak">Talaffuz</button>` : ""}
       ${state.mode === "tf" ? "" : `<div class="${promptClass}">${esc(prompt)}</div>`}
-      ${state.mode === "write-learn" ? `<p class="hint">Koreyscha yozing</p>` : ""}
+      ${state.mode === "write-learn" ? `<p class="hint">${isEnglishBook(word.book) ? "Inglizcha yozing" : "Koreyscha yozing"}</p>` : ""}
       ${tf}${choices}${typing}${scrambleBlock}
     `;
 
@@ -868,7 +986,7 @@
     return shell(`
       <div class="play-head">
         <span class="progress-num">${state.index + 1} / ${state.queue.length}</span>
-        <span class="muted">${esc(bookMeta(state.bookId).title)} · ${esc(scopeLabel())} · to'g'ri ${state.correct}</span>
+        <span class="muted">${esc(activeBooksLabel())} · ${esc(scopeLabel())} · to'g'ri ${state.correct}</span>
         <span class="timer-pill" data-timer-sec>${timerSec ? `${timerSec}s` : "∞"}</span>
       </div>
       <div class="card" data-act="${(state.mode === "flash" || state.mode === "listen") && !state.flipped ? "flip" : ""}">
@@ -881,7 +999,7 @@
 
   function writerBlock(word) {
     const korean = answerKind(word) === "ko" || state.mode === "write-learn";
-    const english = isEnglishBook();
+    const english = isEnglishBook(word.book);
     return `
       <div class="writer">
         <input data-type="1" value="${esc(state.typed)}" placeholder="${korean ? (english ? "Inglizcha yozing" : "Koreyscha yozing") : "O'zbekcha yozing"}" autocomplete="off" autocapitalize="off" spellcheck="false" ${state.locked ? "disabled" : ""} />
@@ -932,16 +1050,20 @@
   function viewList() {
     const q = state.listQuery.trim().toLowerCase();
     const allOpen = state.queue.length > 0 && state.queue.every((w) => state.revealed[w.id]);
+    const multiBooks = state.books.length > 1;
     const rows = state.queue.filter((w) => !q || `${w.ko} ${w.uz}`.toLowerCase().includes(q)).map((w) => {
       const open = state.revealed[w.id];
+      const tag = multiBooks
+        ? `${bookMeta(w.book)?.title || w.book} · ${lessonTitle(w.lesson, w.book)}`
+        : lessonTitle(w.lesson, w.book);
       return `
         <div class="word-row">
           <button class="speak" data-act="speak-id" data-id="${w.id}" aria-label="Talaffuz">▶</button>
           <button class="word-btn" data-act="reveal" data-id="${w.id}">
-            <b class="ko">${esc(w.ko)}</b>
+            <b class="${isEnglishBook(w.book) ? "" : "ko"}">${esc(w.ko)}</b>
             <div class="${open ? "" : "hidden-mean"}">${esc(w.uz)}</div>
           </button>
-          <span class="muted">${esc(lessonTitle(w.lesson))}</span>
+          <span class="muted">${esc(tag)}</span>
         </div>`;
     }).join("");
     return shell(`
@@ -968,21 +1090,22 @@
         ${w.given ? `<div class="muted">Sizning javob: ${esc(w.given)}</div>` : ""}
       </div>`).join("");
     const title = isPassive ? "Mashq yakunlandi" : "Natija";
+    const backTarget = state.books.length > 1 ? "home" : "book";
     return shell(`
       <div class="panel" style="text-align:center">
-        ${isPassive ? `<h2>${total} ta so'z ko'rib chiqildi</h2><p class="muted">${esc(bookMeta(state.bookId).title)} · ${esc(scopeLabel())}</p>` : `
+        ${isPassive ? `<h2>${total} ta so'z ko'rib chiqildi</h2><p class="muted">${esc(activeBooksLabel())} · ${esc(scopeLabel())}</p>` : `
           <div class="score-ring" style="--p:${pct}"><span>${pct}%</span></div>
           <h2 style="margin:0">${isMatch ? `${total} ta juftlik topildi (${state.matchMistakes} xato)` : `${state.correct} / ${total} to'g'ri`}</h2>
-          <p class="muted">${esc(bookMeta(state.bookId).title)} · ${esc(scopeLabel())}</p>`}
+          <p class="muted">${esc(activeBooksLabel())} · ${esc(scopeLabel())}</p>`}
       </div>
       ${misses ? `<div class="section-title"><h2>Xatolar (${state.wrongs.length})</h2></div><div class="panel">${misses}</div>` : ""}
       <div class="actions" style="margin-top:14px">
         ${state.wrongs.length ? `<button class="primary" data-act="retry-wrong">Xatolarni qayta ishlash</button>` : ""}
         <button class="ghost" data-act="again">Qaytadan</button>
         <button class="ghost" data-act="setup">Usulni o'zgartirish</button>
-        <button class="ghost" data-act="book">Darslarga</button>
+        <button class="ghost" data-act="${backTarget}">${state.books.length > 1 ? "Kitoblarga" : "Darslarga"}</button>
       </div>
-    `, title, "book");
+    `, title, backTarget);
   }
 
   function modeTitle() {
@@ -1004,11 +1127,39 @@
       state.theme = state.theme === "dark" ? "light" : "dark";
       const s = store(); s.theme = state.theme; saveStore(s); render(); return;
     }
-    if (act === "home") { state.screen = "home"; state.mix = false; state.pool = null; state.poolLabel = ""; stopTimer(); render(); return; }
-    if (act === "book") { state.screen = "book"; state.mix = false; state.lessons = []; state.pool = null; state.poolLabel = ""; stopTimer(); render(); return; }
+    if (act === "home") { state.screen = "home"; state.mix = false; state.mixBooks = false; state.books = []; state.pool = null; state.poolLabel = ""; stopTimer(); render(); return; }
+    if (act === "book") { state.screen = "book"; state.mix = false; state.books = []; state.lessons = []; state.pool = null; state.poolLabel = ""; stopTimer(); render(); return; }
     if (act === "setup") { state.screen = "setup"; stopTimer(); render(); return; }
+    if (act === "mix-books-mode") {
+      state.mixBooks = !state.mixBooks;
+      state.books = [];
+      render();
+      return;
+    }
+    if (act === "toggle-book") {
+      const id = t.dataset.id;
+      if (state.books.includes(id)) state.books = state.books.filter((x) => x !== id);
+      else state.books = [...state.books, id];
+      render();
+      return;
+    }
+    if (act === "mix-books-go") {
+      if (state.books.length < 2) return;
+      state.bookId = state.books[0];
+      if (hasEnglishBook() && state.mode === "scramble") state.mode = "flash";
+      state.mixBooks = false;
+      state.lessons = [];
+      state.pool = null;
+      state.poolLabel = "";
+      state.limit = 0;
+      state.screen = "setup";
+      render();
+      return;
+    }
     if (act === "open-book") {
       state.bookId = t.dataset.id;
+      state.books = [];
+      state.mixBooks = false;
       if (isEnglishBook() && state.mode === "scramble") state.mode = "flash";
       state.lessons = [];
       state.mix = false;
@@ -1037,15 +1188,37 @@
     if (act === "toggle-lesson") {
       const n = Number(t.dataset.n);
       if (state.lessons.includes(n)) state.lessons = state.lessons.filter((x) => x !== n);
-      else if (state.lessons.length < 2) state.lessons = [...state.lessons, n];
-      else state.lessons = [state.lessons[1], n];
+      else state.lessons = [...state.lessons, n].sort((a, b) => a - b);
+      render();
+      return;
+    }
+    if (act === "mix-pick") {
+      const ls = lessonsIn(state.bookId);
+      const k = t.dataset.k;
+      if (k === "2") state.lessons = ls.slice(0, 2);
+      else if (k === "3") state.lessons = ls.slice(0, 3);
+      else if (k === "h1") state.lessons = halfLessons(state.bookId, 1);
+      else if (k === "h2") state.lessons = halfLessons(state.bookId, 2);
+      else if (k === "all") state.lessons = [...ls];
+      else if (k === "clear") state.lessons = [];
       render();
       return;
     }
     if (act === "mix-go") {
-      if (state.lessons.length !== 2) return;
+      if (state.lessons.length < 2) return;
       state.pool = null;
       state.poolLabel = "";
+      state.limit = 0;
+      state.screen = "setup";
+      render();
+      return;
+    }
+    if (act === "half-1" || act === "half-2") {
+      const part = act === "half-1" ? 1 : 2;
+      state.lessons = halfLessons(state.bookId, part);
+      state.mix = false;
+      state.pool = null;
+      state.poolLabel = halfLabel(state.bookId, part);
       state.limit = 0;
       state.screen = "setup";
       render();
@@ -1055,8 +1228,8 @@
       state.lessons = [];
       state.mix = false;
       state.pool = null;
-      state.poolLabel = "";
-      state.limit = 30;
+      state.poolLabel = "To'liq hammasi";
+      state.limit = 0;
       state.screen = "setup";
       render();
       return;
@@ -1080,10 +1253,9 @@
     }
     if (act === "dir") { state.dir = t.dataset.id; render(); return; }
     if (act === "timer") { state.timer = Number(t.dataset.n); render(); return; }
-    if (act === "limit") { state.limit = Number(t.dataset.n); render(); return; }
+    if (act === "limit") { state.limit = t.dataset.n === "half" ? "half" : Number(t.dataset.n); render(); return; }
     if (act === "start") {
-      const source = state.pool || wordsOf(state.bookId, state.lessons);
-      begin(source);
+      begin(scopeWords());
       return;
     }
     if (act === "flip") { state.flipped = true; stopTimer(); render(); return; }
@@ -1115,16 +1287,16 @@
         render();
         armTimer();
         const w = currentWord();
-        if (w) speak(w.ko);
+        if (w) speak(w.ko, w);
       }
       return;
     }
     if (act === "speak") {
       const w = currentWord();
-      if (w) speak(w.ko);
+      if (w) speak(w.ko, w);
       return;
     }
-    if (act === "speak-id") { const w = state.queue.find((x) => x.id === t.dataset.id); if (w) speak(w.ko); return; }
+    if (act === "speak-id") { const w = state.queue.find((x) => x.id === t.dataset.id); if (w) speak(w.ko, w); return; }
     if (act === "option") {
       if (state.locked) return;
       const word = currentWord();
@@ -1261,7 +1433,7 @@
       return;
     }
     if (act === "again") {
-      begin(state.pool || wordsOf(state.bookId, state.lessons));
+      begin(scopeWords());
       return;
     }
     if (act === "reset") {
