@@ -27,16 +27,14 @@
 
   const MODES = [
     { id: "flash", group: "Yodlash", title: "Flashkard", desc: "So'zni ko'ring, vaqt tugasa ma'nosi ochiladi. O'zingiz baholaysiz." },
-    { id: "listen", group: "Yodlash", title: "Eshitib yodlash", desc: "Koreyscha talaffuz eshitiladi, keyin tarjima ochiladi." },
-    { id: "auto", group: "Yodlash", title: "Avto-yodlash", desc: "So'zlar navbat bilan o'qib beriladi va ma'nosi avtomatik ochiladi." },
+    { id: "auto", group: "Yodlash", title: "Avto-yodlash", desc: "So'zlar navbat bilan ko'rsatiladi va ma'nosi avtomatik ochiladi." },
     { id: "write-learn", group: "Yodlash", title: "Yozib yodlash", desc: "Ma'noni ko'rib koreyscha yozasiz. Javob darhol ko'rsatiladi." },
     { id: "match", group: "Yodlash", title: "Juftlikni topish", desc: "Koreyscha so'z va o'zbekcha ma'noni juftlang." },
-    { id: "list", group: "Yodlash", title: "Ro'yxat", desc: "Bo'limdagi hamma so'z. Yashirish, ochish va eshitish." },
+    { id: "list", group: "Yodlash", title: "Ro'yxat", desc: "Bo'limdagi hamma so'z. Yashirish va ochish." },
     { id: "quiz", group: "Tekshirish", title: "4 ta variant", desc: "To'g'ri tarjimani tanlang." },
     { id: "scramble", group: "Tekshirish", title: "Bo'g'inlardan tuzish", desc: "Aralash bo'g'inlardan koreyscha so'zni yig'ing." },
     { id: "type", group: "Tekshirish", title: "Yozma javob", desc: "Javobni o'zingiz yozasiz." },
     { id: "tf", group: "Tekshirish", title: "To'g'ri yoki xato", desc: "Juftlik to'g'rimi — shuni ayting." },
-    { id: "listen-quiz", group: "Tekshirish", title: "Eshitib tanlash", desc: "Talaffuzni eshitib, ma'nosini toping." },
     { id: "speed", group: "Tekshirish", title: "Tezlik testi", desc: "Qisqa vaqt ichida 4 ta variantdan toping." },
   ];
 
@@ -45,7 +43,9 @@
 
   const state = {
     screen: "home",
-    theme: "light",
+    theme: "dark",
+    previewIdx: 0,
+    previewFlipped: false,
     bookId: "1A",
     books: [],
     mixBooks: false,
@@ -53,7 +53,7 @@
     mix: false,
     mode: "flash",
     dir: "ko-uz",
-    timer: 20,
+    timer: 10,
     limit: 0,
     queue: [],
     index: 0,
@@ -96,12 +96,19 @@
   function store() {
     const s = loadStore();
     s.words ||= {};
-    s.theme ||= "light";
+    s.themeV2 ||= "dark";
     s.sessions ||= [];
     s.today ||= { day: today(), n: 0 };
     if (s.today.day !== today()) s.today = { day: today(), n: 0 };
     return s;
   }
+  const PREVIEW_WORDS = [
+    { lang: "Koreyscha", word: "사과", sub: "[sagwa]", uz: "olma" },
+    { lang: "Koreyscha", word: "친구", sub: "[chingu]", uz: "do'st" },
+    { lang: "Koreyscha", word: "학교", sub: "[hakgyo]", uz: "maktab" },
+    { lang: "Koreyscha", word: "감사하다", sub: "[gamsahada]", uz: "rahmat, minnatdor" },
+    { lang: "Inglizcha", word: "afraid", sub: "[əˈfreɪd]", uz: "qo'rqqan, cho'chigan" },
+  ];
   function today() {
     const d = new Date();
     return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
@@ -274,40 +281,6 @@
     saveStore(s);
   }
 
-  function speakableKo(text) {
-    return String(text || "")
-      .replace(/\([^)]*\)/g, " ")
-      .replace(/Ot-/gi, "")
-      .replace(/\s*\/\s*/g, ", ")
-      .replace(/\s+/g, " ")
-      .trim();
-  }
-  function speak(text, word) {
-    if (!window.speechSynthesis) return;
-    const clean = speakableKo(text);
-    if (!clean) return;
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(clean);
-    const en = word ? isEnglishBook(word.book) : (!/[가-힣]/.test(clean) && isAllEnglish());
-    u.lang = en ? "en-US" : "ko-KR";
-    u.rate = 0.92;
-    window.speechSynthesis.speak(u);
-  }
-  function blip(ok) {
-    try {
-      const ctx = new (window.AudioContext || window.webkitAudioContext)();
-      const o = ctx.createOscillator();
-      const g = ctx.createGain();
-      o.type = "sine";
-      o.frequency.value = ok ? 680 : 196;
-      g.gain.value = 0.04;
-      o.connect(g); g.connect(ctx.destination);
-      o.start();
-      o.stop(ctx.currentTime + 0.12);
-      setTimeout(() => ctx.close(), 300);
-    } catch { /* audio ixtiyoriy */ }
-  }
-
   let timerHandle = null;
   let autoSubTimeout = null;
   function stopTimer() {
@@ -413,7 +386,7 @@
 
   function currentWord() { return state.queue[state.index]; }
   function cardDir(word) {
-    if (state.mode === "listen" || state.mode === "listen-quiz" || state.mode === "auto") return "ko-uz";
+    if (state.mode === "auto") return "ko-uz";
     if (state.mode === "write-learn" || state.mode === "scramble") return "uz-ko";
     if (state.dir === "mix") return word._dir || "ko-uz";
     return state.dir;
@@ -504,7 +477,7 @@
         state.tfUz = word.uz;
       }
     }
-    if (state.mode === "quiz" || state.mode === "speed" || state.mode === "listen-quiz") {
+    if (state.mode === "quiz" || state.mode === "speed") {
       state.options = makeOptions(word);
     }
     if (state.mode === "scramble") {
@@ -557,10 +530,6 @@
     prepareCard();
     render();
     armTimer();
-    const w = currentWord();
-    if (w && (state.mode === "listen" || state.mode === "listen-quiz" || state.mode === "auto")) {
-      speak(w.ko, w);
-    }
   }
 
   function armTimer() {
@@ -589,11 +558,11 @@
       return;
     }
     const seconds = state.mode === "speed" ? (state.timer || 10) : state.timer;
-    const timed = ["flash", "listen", "quiz", "type", "tf", "listen-quiz", "speed", "write-learn", "scramble"].includes(state.mode);
+    const timed = ["flash", "quiz", "type", "tf", "speed", "write-learn", "scramble"].includes(state.mode);
     if (!timed) return;
     startTimer(seconds, () => {
       if (state.locked) return;
-      if (state.mode === "flash" || state.mode === "listen") {
+      if (state.mode === "flash") {
         state.flipped = true;
         render();
         return;
@@ -605,7 +574,6 @@
         state.feedback = { ok: false, given: state.typed || "", expected: word.ko };
         state.wrongs.push({ id: word.id, ko: word.ko, uz: word.uz, given: state.typed || "" });
         bump(word, false);
-        blip(false);
         render();
         return;
       }
@@ -623,7 +591,6 @@
     else state.wrongs.push({ id: word.id, ko: word.ko, uz: word.uz, given });
     bump(word, ok);
     state.feedback = { ok, given, expected: answerOf(word) };
-    blip(ok);
     render();
     const wait = ok ? 700 : 1400;
     const token = state.cardToken;
@@ -642,10 +609,6 @@
     prepareCard();
     render();
     armTimer();
-    const w = currentWord();
-    if (w && (state.mode === "listen" || state.mode === "listen-quiz" || state.mode === "auto")) {
-      speak(w.ko, w);
-    }
   }
 
   function activeBooksLabel() {
@@ -693,6 +656,8 @@
 
   function render() {
     document.documentElement.dataset.theme = state.theme;
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute("content", state.theme === "dark" ? "#0B0A10" : "#F5F3FF");
     const views = { home: viewHome, book: viewBook, setup: viewSetup, play: viewPlay, result: viewResult };
     app.innerHTML = views[state.screen]();
     const input = app.querySelector("[data-type]");
@@ -704,33 +669,56 @@
   }
 
   function shell(body, title, backAct) {
+    const isHome = state.screen === "home";
     const sub = isAllEnglish()
       ? "Inglizcha lug'at"
       : (hasEnglishBook() ? "Koreyscha va inglizcha" : "Koreyscha so'zlar");
+    const nav = isHome ? `
+      <nav class="topnav">
+        <a class="nav-link hide-sm" href="#how-it-works">Qanday ishlaydi</a>
+        <a class="nav-link hide-sm" href="#collections">To'plamlar</a>
+        <a class="tg-pill hide-sm" href="https://t.me/ElevenHolmes" target="_blank" rel="noopener noreferrer">Admin: @ElevenHolmes</a>
+        <button class="icon-btn" data-act="theme">${state.theme === "dark" ? "Kun" : "Tun"}</button>
+        <a class="primary" href="#collections">Boshlash</a>
+      </nav>` : `
+      <div class="topnav">
+        <button class="icon-btn" data-act="theme">${state.theme === "dark" ? "Kun" : "Tun"}</button>
+      </div>`;
     return `
       <div class="shell">
         <header class="topbar">
           ${backAct ? `<button class="back-btn" data-act="${backAct}">← Orqaga</button>` : ""}
-          <div class="brand">
-            <b>${esc(title)}</b>
-            <span>${sub} · flashkarta</span>
-          </div>
+          <button class="brand-logo" data-act="home" aria-label="THvocab bosh sahifa">
+            <span class="th-badge ${state.theme === "light" ? "invert" : ""}">TH</span>
+            <span class="brand-text">TH<span>vocab</span></span>
+          </button>
+          ${!isHome ? `<div class="brand"><b>${esc(title)}</b><span>${sub}</span></div>` : ""}
           <div class="spacer"></div>
-          <button class="icon-btn" data-act="theme">${state.theme === "dark" ? "Kun" : "Tun"}</button>
+          ${nav}
         </header>
         ${body}
+        <footer class="footer">
+          <span>THvocab: koreys va ingliz so'zlarini yodlash</span>
+          <div class="footer-admin">
+            <span>Admin bilan bog'lanish:</span>
+            <a class="tg-pill" href="https://t.me/ElevenHolmes" target="_blank" rel="noopener noreferrer">Telegram · @ElevenHolmes</a>
+          </div>
+        </footer>
       </div>`;
   }
 
   function viewHome() {
     const s = store();
     const known = VOCAB.words.filter((w) => s.words[w.id]?.known).length;
+    const hardCount = Object.values(s.words).filter((w) => w.wrong > w.correct).length;
+    const pv = PREVIEW_WORDS[state.previewIdx % PREVIEW_WORDS.length];
     const books = VOCAB.books.map((b, idx) => {
       const list = wordsOf(b.id);
       const k = knownCount(list);
       const lessonsCount = lessonsIn(b.id).length;
       const cls = idx % 2 === 1 ? "b2" : "";
       const sel = state.mixBooks && state.books.includes(b.id);
+      const langTag = isEnglishBook(b.id) ? "Ingliz tili" : "Koreys tili";
       if (state.mixBooks) {
         return `
           <button class="book ${cls} ${b.empty ? "disabled" : ""} ${sel ? "selected" : ""}" data-act="toggle-book" data-id="${b.id}" ${b.empty ? "disabled" : ""}>
@@ -740,7 +728,7 @@
             </div>
             <strong>${esc(b.title)} kitob</strong>
             <em>${b.empty ? "PDF hali yo'q" : `${list.length} so'z · ${lessonsCount} bo'lim`}</em>
-            <span class="muted">${b.empty ? esc(b.subtitle) : `${k} tasi yodlangan · ${esc(b.subtitle)}`}</span>
+            <span class="muted">${b.empty ? esc(b.subtitle) : `${langTag} · ${k} yodlangan · ${esc(b.subtitle)}`}</span>
           </button>`;
       }
       return `
@@ -748,7 +736,7 @@
           <div class="mark">${esc(b.title)}</div>
           <strong>${esc(b.title)} kitob</strong>
           <em>${b.empty ? "PDF hali yo'q" : `${list.length} so'z · ${lessonsCount} bo'lim`}</em>
-          <span class="muted">${b.empty ? esc(b.subtitle) : `${k} tasi yodlangan · ${esc(b.subtitle)}`}</span>
+          <span class="muted">${b.empty ? esc(b.subtitle) : `${langTag} · ${k} yodlangan · ${esc(b.subtitle)}`}</span>
         </button>`;
     }).join("");
     const selBookWords = state.books.length ? VOCAB.words.filter((w) => state.books.includes(w.book)).length : 0;
@@ -756,31 +744,66 @@
       const mode = MODES.find((m) => m.id === ses.mode);
       const pct = ses.total ? Math.round((ses.correct / ses.total) * 100) : 0;
       return `<div class="miss"><b>${esc(ses.book)} · ${esc(ses.label)}</b><div class="muted">${esc(mode ? mode.title : ses.mode)} · ${ses.correct}/${ses.total} · ${pct}%</div></div>`;
-    }).join("") || `<p class="muted">Hali mashq yo'q. Kitobni tanlang.</p>`;
+    }).join("") || `<p class="muted">Hali mashq yo'q. Quyidan to'plamni tanlang.</p>`;
     return shell(`
       <section class="hero">
-        <div class="panel">
-          <h1>So'z yodlang, keyin o'zingizni tekshiring.</h1>
-          <p class="lead">Koreyscha lug'atlar, TOPIK 40 KUN va 4000 Essential English Words 1–4 kitoblari mavzuma-mavzu, yarim yoki to'liq holda mashq qilinadi.</p>
+        <div class="hero-copy">
+          <h1>Koreys va ingliz so'zlarini <span class="accent">oson yodlang</span></h1>
+          <p class="lead">Kartochkani oching, ma'nosini eslang va o'zingizni sinab ko'ring. Har kuni bir nechta so'zdan boshlang.</p>
+          <div class="hero-cta">
+            <a class="primary" href="#collections">So'z yodlashni boshlash</a>
+            <a class="ghost" href="#how-it-works">Qanday ishlaydi?</a>
+          </div>
+          <div class="stats-strip">
+            <div class="stat-mini"><b>${known}</b><span>yodlangan</span></div>
+            <div class="stat-mini"><b>${VOCAB.words.length}</b><span>jami so'z</span></div>
+            <div class="stat-mini"><b>${s.today.n}</b><span>bugun ko'rilgan</span></div>
+            <div class="stat-mini"><b>${hardCount}</b><span>qiyin so'z</span></div>
+          </div>
         </div>
-        <div class="panel">
-          <div class="stats">
-            <div class="stat"><b>${known}</b><span>yodlangan so'z</span></div>
-            <div class="stat"><b>${VOCAB.words.length}</b><span>jami so'z</span></div>
-            <div class="stat"><b>${s.today.n}</b><span>bugun ko'rilgan</span></div>
-            <div class="stat"><b>${Object.values(s.words).filter((w) => w.wrong > w.correct).length}</b><span>qiyin so'z</span></div>
+        <div class="preview-wrap">
+          <button class="preview-card ${state.previewFlipped ? "flipped" : ""}" data-act="preview-flip">
+            <span class="tag">${esc(pv.lang)}</span>
+            <span class="word ${pv.lang === "Koreyscha" ? "ko" : ""}">${esc(pv.word)}</span>
+            <span class="sub">${esc(state.previewFlipped ? pv.uz : pv.sub)}</span>
+            <span class="tip">${state.previewFlipped ? "Yopish uchun bosing" : "Ag'darish uchun bosing"}</span>
+          </button>
+          <div class="preview-nav">
+            <button class="ghost" data-act="preview-prev">Oldingi</button>
+            <button class="primary" data-act="preview-next">Keyingi so'z</button>
           </div>
         </div>
       </section>
-      <div class="section-title">
-        <h2>Kitoblar</h2>
+
+      <div id="how-it-works" class="section-title"><h2>Uch qadamda yodlang</h2></div>
+      <div class="grid-steps">
+        <div class="step-card">
+          <span class="num">1</span>
+          <strong>Ko'ring</strong>
+          <p>Yangi so'zni va tarjimasini kartochkada ko'ring.</p>
+        </div>
+        <div class="step-card">
+          <span class="num">2</span>
+          <strong>Sinang</strong>
+          <p>Qisqa testda, yozma mashqda yoki juftlik o'yinida to'g'ri javobni toping.</p>
+        </div>
+        <div class="step-card highlight">
+          <span class="num">3</span>
+          <strong>Takrorlang</strong>
+          <p>Qiyin so'zlarga qayta qayting, shunda ular esda qoladi.</p>
+        </div>
+      </div>
+
+      <div id="collections" class="section-title">
+        <h2>So'z to'plamlari</h2>
         <button class="chip ${state.mixBooks ? "on" : ""}" data-act="mix-books-mode">${state.mixBooks ? "Bekor qilish" : "Kitoblarni birlashtirish"}</button>
       </div>
       <div class="grid-books">${books}</div>
       ${state.mixBooks ? `<div class="sticky-actions"><button class="primary" data-act="mix-books-go" ${state.books.length >= 2 ? "" : "disabled"}>${state.books.length >= 2 ? `${state.books.length} ta kitobni ishlash · ${selBookWords} so'z` : `Kamida 2 ta kitob tanlang (hozir: ${state.books.length})`}</button></div>` : ""}
+
       <div class="section-title"><h2>So'nggi natijalar</h2><button class="ghost" data-act="reset">Natijalarni tozalash</button></div>
       <div class="panel">${last}</div>
-    `, "Koreys lug'at");
+    `, "THvocab");
   }
 
   function viewBook() {
@@ -849,7 +872,7 @@
       const head = i === 0 || MODES[i - 1].group !== m.group ? `<div class="group-label">${m.group}</div>` : "";
       return `${head}<button class="mode ${state.mode === m.id ? "on" : ""}" data-act="mode" data-id="${m.id}"><b>${esc(m.title)}</b><small>${esc(m.desc)}</small></button>`;
     }).join("");
-    const showDir = !["listen", "listen-quiz", "auto", "write-learn", "scramble", "match", "list"].includes(state.mode);
+    const showDir = !["auto", "write-learn", "scramble", "match", "list"].includes(state.mode);
     const showTimer = state.mode !== "list" && state.mode !== "match";
     const showLimit = state.mode !== "list" && list.length > 15;
     const limitChoices = [15, 30, 50, "half", 0].filter((n) => n === 0 || (n === "half" ? list.length >= 16 : n < list.length));
@@ -867,7 +890,7 @@
         <strong>${esc(activeBooksLabel())} · ${esc(scopeLabel())}</strong>
         <p class="muted" style="margin:6px 0 0">${list.length} ta so'z mavjud.</p>
       </div>
-      <div class="section-title"><h2>Usul (12 xil metod)</h2></div>
+      <div class="section-title"><h2>Usul (10 xil metod)</h2></div>
       <div class="grid-modes">${modes}</div>
       ${showDir ? `
         <div class="section-title"><h2>Yo'nalish</h2></div>
@@ -875,9 +898,9 @@
           ${dirOptions.map(([id, label]) => `<button class="choice ${state.dir === id ? "on" : ""}" data-act="dir" data-id="${id}">${label}</button>`).join("")}
         </div>` : ""}
       ${showTimer ? `
-        <div class="section-title"><h2>Vaqt</h2></div>
+        <div class="section-title"><h2>Vaqt (3–10 soniya)</h2></div>
         <div class="seg">
-          ${[5, 10, 15, 20, 0].map((n) => `<button class="choice ${state.timer === n ? "on" : ""}" data-act="timer" data-n="${n}">${n === 0 ? "Vaqtsiz" : `${n} soniya`}</button>`).join("")}
+          ${[3, 4, 5, 6, 7, 8, 9, 10, 0].map((n) => `<button class="choice ${state.timer === n ? "on" : ""}" data-act="timer" data-n="${n}">${n === 0 ? "Vaqtsiz" : `${n}s`}</button>`).join("")}
         </div>
         <p class="muted" style="margin-top:8px">${state.mode === "auto" ? "Avto-yodlashda so'z ko'rsatiladi va belgilangan vaqtda tarjimasi ochiladi." : "Flashkartada vaqt tugasa javob ochiladi. Testda vaqt tugasa javob xato hisoblanadi."}</p>` : ""}
       ${showLimit ? `
@@ -900,19 +923,15 @@
     const word = currentWord();
     if (!word) return shell(`<p>So'z topilmadi.</p>`, "Mashq", "setup");
     const dir = cardDir(word);
-    const isListen = state.mode === "listen" || state.mode === "listen-quiz";
-    const prompt = isListen
-      ? (state.flipped || state.feedback ? word.ko : "Eshiting")
-      : promptOf(word);
+    const prompt = promptOf(word);
     const promptClass = isEnglishBook(word.book)
       ? "prompt en"
-      : ((dir === "ko-uz" || isListen) ? "prompt ko" : "prompt uz");
+      : (dir === "ko-uz" ? "prompt ko" : "prompt uz");
     const answer = answerOf(word);
     const revealed = state.flipped || state.feedback;
-    const showSpeak = dir === "ko-uz" || isListen || revealed;
-    const selfGrade = (state.mode === "flash" || state.mode === "listen") && state.flipped && !state.feedback;
+    const selfGrade = state.mode === "flash" && state.flipped && !state.feedback;
 
-    const choices = (state.mode === "quiz" || state.mode === "speed" || state.mode === "listen-quiz") ? `
+    const choices = (state.mode === "quiz" || state.mode === "speed") ? `
       <div class="options">
         ${state.options.map((opt, i) => {
           let cls = "option";
@@ -946,9 +965,11 @@
         </div>
       </div>` : "";
 
-    const tf = state.mode === "tf" ? `
-      <p class="answer ko">${esc(word.ko)}</p>
-      <p class="answer">${esc(state.tfUz)}</p>
+    const tfCard = state.mode === "tf" ? `
+      <p class="prompt ko">${esc(word.ko)}</p>
+      <p class="answer">${esc(state.tfUz)}</p>` : "";
+
+    const tfButtons = state.mode === "tf" ? `
       <div class="grade">
         <button class="ok" data-act="tf" data-v="1" ${state.locked ? "disabled" : ""}>To'g'ri</button>
         <button class="bad" data-act="tf" data-v="0" ${state.locked ? "disabled" : ""}>Xato</button>
@@ -961,22 +982,30 @@
         <button class="ghost" data-act="auto-next">Keyingi →</button>
       </div>` : "";
 
-    const flashBody = (state.mode === "flash" || state.mode === "listen" || state.mode === "auto") ? `
-      ${showSpeak ? `<button class="speak" data-act="speak">Talaffuz</button>` : ""}
+    const selfGradeBlock = selfGrade ? `<div class="grade"><button class="ok" data-act="know">Bilaman</button><button class="bad" data-act="dont">Bilmayman</button></div>` : "";
+
+    const cardBody = (state.mode === "flash" || state.mode === "auto") ? `
       <div class="${promptClass}">${esc(prompt)}</div>
       ${revealed
-        ? `<div class="answer ${dir === "uz-ko" ? "ko" : ""}">${esc(state.mode === "listen" || state.mode === "auto" ? word.uz : answer)}</div>`
+        ? `<div class="answer ${dir === "uz-ko" ? "ko" : ""}">${esc(state.mode === "auto" ? word.uz : answer)}</div>`
         : `<p class="hint">${state.mode === "auto" ? "Tarjimasi tez orada ochiladi..." : (state.timer ? "Vaqt tugasa javob ochiladi. Kartani bosib ham ochish mumkin." : "Kartani bosing — javob ochiladi.")}</p>`}
-      ${selfGrade ? `<div class="grade"><button class="ok" data-act="know">Bilaman</button><button class="bad" data-act="dont">Bilmayman</button></div>` : ""}
-      ${autoControls}
     ` : `
-      ${showSpeak ? `<button class="speak" data-act="speak">Talaffuz</button>` : ""}
-      ${state.mode === "tf" ? "" : `<div class="${promptClass}">${esc(prompt)}</div>`}
+      ${state.mode === "tf" ? tfCard : `<div class="${promptClass}">${esc(prompt)}</div>`}
       ${state.mode === "write-learn" ? `<p class="hint">${isEnglishBook(word.book) ? "Inglizcha yozing" : "Koreyscha yozing"}</p>` : ""}
-      ${tf}${choices}${typing}${scrambleBlock}
     `;
 
-    const fb = state.feedback && state.mode !== "flash" && state.mode !== "listen" && state.mode !== "auto" ? `
+    const playHeadline = {
+      quiz: "To'g'ri tarjimani tanlang",
+      speed: "Tezda to'g'ri tarjimani tanlang",
+      tf: "Juftlik to'g'rimi?",
+      "write-learn": isEnglishBook(word.book) ? "Inglizcha yozing" : "Koreyscha yozing",
+      type: "Javobni yozing",
+      scramble: "Bo'g'inlardan so'z tuzing",
+      flash: "So'zni eslang",
+      auto: "Avto-yodlash",
+    }[state.mode] || modeTitle();
+
+    const fb = state.feedback && state.mode !== "flash" && state.mode !== "auto" ? `
       <div class="feedback ${state.feedback.ok ? "good" : "bad"}">
         ${state.feedback.ok ? "To'g'ri!" : `Xato. To'g'ri javob: <b class="${answerKind(word) === "ko" ? "ko" : ""}">${esc(state.feedback.expected)}</b>`}
         ${state.mode === "write-learn" ? `<div style="margin-top:10px"><button class="primary" data-act="learn-next">Keyingisi</button></div>` : ""}
@@ -984,16 +1013,21 @@
 
     const timerSec = state.mode === "speed" ? (state.timer || 10) : (state.mode === "auto" ? (state.timer || 10) : state.timer);
     return shell(`
-      <div class="play-head">
-        <span class="progress-num">${state.index + 1} / ${state.queue.length}</span>
-        <span class="muted">${esc(activeBooksLabel())} · ${esc(scopeLabel())} · to'g'ri ${state.correct}</span>
-        <span class="timer-pill" data-timer-sec>${timerSec ? `${timerSec}s` : "∞"}</span>
+      <div class="play-stage">
+        <div class="play-head">
+          <span class="progress-num">${state.index + 1} / ${state.queue.length}</span>
+          <span class="muted">${esc(activeBooksLabel())} · ${esc(scopeLabel())} · to'g'ri ${state.correct}</span>
+          <span class="timer-pill" data-timer-sec>${timerSec ? `${timerSec}s` : "∞"}</span>
+        </div>
+        <h2 class="play-title">${esc(playHeadline)}</h2>
+        <div class="card" data-act="${state.mode === "flash" && !state.flipped ? "flip" : ""}">
+          <div class="timer" data-timer></div>
+          ${cardBody}
+        </div>
+        <div class="play-below">
+          ${selfGradeBlock}${autoControls}${tfButtons}${choices}${typing}${scrambleBlock}${fb}
+        </div>
       </div>
-      <div class="card" data-act="${(state.mode === "flash" || state.mode === "listen") && !state.flipped ? "flip" : ""}">
-        <div class="timer" data-timer></div>
-        ${flashBody}
-      </div>
-      ${fb}
     `, modeTitle(), "setup");
   }
 
@@ -1058,7 +1092,6 @@
         : lessonTitle(w.lesson, w.book);
       return `
         <div class="word-row">
-          <button class="speak" data-act="speak-id" data-id="${w.id}" aria-label="Talaffuz">▶</button>
           <button class="word-btn" data-act="reveal" data-id="${w.id}">
             <b class="${isEnglishBook(w.book) ? "" : "ko"}">${esc(w.ko)}</b>
             <div class="${open ? "" : "hidden-mean"}">${esc(w.uz)}</div>
@@ -1125,7 +1158,24 @@
     const act = t.dataset.act;
     if (act === "theme") {
       state.theme = state.theme === "dark" ? "light" : "dark";
-      const s = store(); s.theme = state.theme; saveStore(s); render(); return;
+      const s = store(); s.themeV2 = state.theme; saveStore(s); render(); return;
+    }
+    if (act === "preview-flip") {
+      state.previewFlipped = !state.previewFlipped;
+      render();
+      return;
+    }
+    if (act === "preview-prev") {
+      state.previewIdx = (state.previewIdx - 1 + PREVIEW_WORDS.length) % PREVIEW_WORDS.length;
+      state.previewFlipped = false;
+      render();
+      return;
+    }
+    if (act === "preview-next") {
+      state.previewIdx = (state.previewIdx + 1) % PREVIEW_WORDS.length;
+      state.previewFlipped = false;
+      render();
+      return;
     }
     if (act === "home") { state.screen = "home"; state.mix = false; state.mixBooks = false; state.books = []; state.pool = null; state.poolLabel = ""; stopTimer(); render(); return; }
     if (act === "book") { state.screen = "book"; state.mix = false; state.books = []; state.lessons = []; state.pool = null; state.poolLabel = ""; stopTimer(); render(); return; }
@@ -1265,7 +1315,6 @@
       if (ok) state.correct += 1;
       else state.wrongs.push({ id: word.id, ko: word.ko, uz: word.uz, given: "" });
       bump(word, ok, ok);
-      blip(ok);
       goNext();
       return;
     }
@@ -1286,17 +1335,9 @@
         prepareCard();
         render();
         armTimer();
-        const w = currentWord();
-        if (w) speak(w.ko, w);
       }
       return;
     }
-    if (act === "speak") {
-      const w = currentWord();
-      if (w) speak(w.ko, w);
-      return;
-    }
-    if (act === "speak-id") { const w = state.queue.find((x) => x.id === t.dataset.id); if (w) speak(w.ko, w); return; }
     if (act === "option") {
       if (state.locked) return;
       const word = currentWord();
@@ -1356,7 +1397,6 @@
         if (ok) state.correct += 1;
         else state.wrongs.push({ id: word.id, ko: word.ko, uz: word.uz, given: state.typed });
         bump(word, ok);
-        blip(ok);
         render();
         return;
       }
@@ -1381,7 +1421,6 @@
         state.matchLeftDone[id] = true;
         state.matchRightDone[id] = true;
         state.correct += 1;
-        blip(true);
         bump(word, true, true);
         state.matchSel = null;
         render();
@@ -1398,7 +1437,6 @@
           }
         }
       } else {
-        blip(false);
         state.matchMistakes += 1;
         if (word) {
           bump(word, false);
@@ -1472,7 +1510,7 @@
   document.addEventListener("keydown", (e) => {
     if (state.screen !== "play") return;
     if (e.target.matches("input")) return;
-    if ((state.mode === "flash" || state.mode === "listen") && e.key === " ") {
+    if (state.mode === "flash" && e.key === " ") {
       e.preventDefault();
       if (!state.flipped) { state.flipped = true; stopTimer(); render(); }
     }
@@ -1480,21 +1518,18 @@
       e.preventDefault();
       app.querySelector("[data-act='auto-toggle']")?.click();
     }
-    if (e.key === "1" && state.flipped && (state.mode === "flash" || state.mode === "listen")) {
+    if (e.key === "1" && state.flipped && state.mode === "flash") {
       app.querySelector("[data-act='know']")?.click();
     }
-    if (e.key === "2" && state.flipped && (state.mode === "flash" || state.mode === "listen")) {
+    if (e.key === "2" && state.flipped && state.mode === "flash") {
       app.querySelector("[data-act='dont']")?.click();
     }
-    if (["1", "2", "3", "4"].includes(e.key) && ["quiz", "speed", "listen-quiz"].includes(state.mode) && !state.locked) {
+    if (["1", "2", "3", "4"].includes(e.key) && ["quiz", "speed"].includes(state.mode) && !state.locked) {
       app.querySelector(`[data-act='option'][data-i='${Number(e.key) - 1}']`)?.click();
-    }
-    if ((e.key === "r" || e.key === "R") && currentWord()) {
-      app.querySelector("[data-act='speak']")?.click();
     }
   });
 
   const saved = store();
-  state.theme = saved.theme || "light";
+  state.theme = saved.themeV2 || "dark";
   render();
 })();
