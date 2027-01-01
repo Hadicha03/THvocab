@@ -867,6 +867,10 @@
     const list = scopeWords();
     const allEn = isAllEnglish();
     const hasEn = hasEnglishBook();
+    const writtenMode = state.mode === "type" || state.mode === "write-learn";
+    const timerChoices = writtenMode ? [10, 12, 15, 20, 25] : [3, 4, 5, 6, 7, 8, 9, 10, 0];
+    const currentTimer = writtenMode && state.timer < 10 ? 10 : (writtenMode && state.timer > 25 ? 25 : state.timer);
+    if (currentTimer !== state.timer) state.timer = currentTimer;
     const availableModes = hasEn ? MODES.filter((m) => m.id !== "scramble") : MODES;
     const modes = availableModes.map((m, i) => {
       const head = i === 0 || MODES[i - 1].group !== m.group ? `<div class="group-label">${m.group}</div>` : "";
@@ -898,10 +902,15 @@
           ${dirOptions.map(([id, label]) => `<button class="choice ${state.dir === id ? "on" : ""}" data-act="dir" data-id="${id}">${label}</button>`).join("")}
         </div>` : ""}
       ${showTimer ? `
-        <div class="section-title"><h2>Vaqt (3–10 soniya)</h2></div>
+        <div class="section-title"><h2>Vaqt (${writtenMode ? "10–25" : "3–10"} soniya)</h2></div>
         <div class="seg">
-          ${[3, 4, 5, 6, 7, 8, 9, 10, 0].map((n) => `<button class="choice ${state.timer === n ? "on" : ""}" data-act="timer" data-n="${n}">${n === 0 ? "Vaqtsiz" : `${n}s`}</button>`).join("")}
+          ${timerChoices.map((n) => `<button class="choice ${state.timer === n ? "on" : ""}" data-act="timer" data-n="${n}">${n === 0 ? "Vaqtsiz" : `${n}s`}</button>`).join("")}
         </div>
+        ${writtenMode ? `
+          <div class="timer-range">
+            <input type="range" min="10" max="25" step="1" value="${state.timer}" data-timer-range aria-label="Yozma mashq vaqti" />
+            <output data-timer-output>${state.timer}s</output>
+          </div>` : ""}
         <p class="muted" style="margin-top:8px">${state.mode === "auto" ? "Avto-yodlashda so'z ko'rsatiladi va belgilangan vaqtda tarjimasi ochiladi." : "Flashkartada vaqt tugasa javob ochiladi. Testda vaqt tugasa javob xato hisoblanadi."}</p>` : ""}
       ${showLimit ? `
         <div class="section-title"><h2>Savollar soni</h2></div>
@@ -1297,6 +1306,8 @@
     }
     if (act === "mode") {
       state.mode = t.dataset.id;
+      if ((state.mode === "type" || state.mode === "write-learn") && (state.timer < 10 || state.timer > 25)) state.timer = 10;
+      if (state.mode !== "type" && state.mode !== "write-learn" && state.timer > 10) state.timer = 10;
       if (state.mode === "speed" && state.timer === 0) state.timer = 10;
       render();
       return;
@@ -1485,6 +1496,14 @@
   });
 
   app.addEventListener("input", (e) => {
+    if (e.target.matches("[data-timer-range]")) {
+      state.timer = Number(e.target.value);
+      const output = app.querySelector("[data-timer-output]");
+      if (output) output.textContent = `${state.timer}s`;
+      app.querySelectorAll('[data-act="timer"]').forEach((button) => {
+        button.classList.toggle("on", Number(button.dataset.n) === state.timer);
+      });
+    }
     if (e.target.matches("[data-type]")) {
       ime.out = e.target.value;
       ime.cur = null;

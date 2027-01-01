@@ -384,6 +384,28 @@ button:disabled { opacity: 0.45; cursor: default; }
 }
 
 .seg { display: flex; flex-wrap: wrap; gap: 8px; }
+.timer-range {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+.timer-range input {
+  width: 100%;
+  accent-color: var(--purple);
+  cursor: pointer;
+}
+.timer-range output {
+  min-width: 48px;
+  text-align: center;
+  color: var(--purple-soft);
+  font-weight: 800;
+}
 
 /* Play View (Page 3 inspired Purple Word Card + Dark Options Below) */
 .play-stage {
@@ -668,19 +690,64 @@ button:disabled { opacity: 0.45; cursor: default; }
   .topnav .nav-link.hide-sm { display: none; }
 }
 @media (max-width: 640px) {
-  .shell { width: min(100% - 24px, 1120px); }
+  html, body { width: 100%; overflow-x: hidden; }
+  .shell { width: min(100% - 20px, 1120px); padding-inline: 0; }
+  .hero-copy h1 { font-size: clamp(2rem, 11vw, 2.8rem); }
+  .hero-cta { width: 100%; }
+  .hero-cta > * { flex: 1 1 auto; text-align: center; }
   .stats-strip { grid-template-columns: 1fr 1fr; }
   .grid-steps, .grid-books, .grid-lessons, .grid-modes { grid-template-columns: 1fr; }
-  .book { min-height: 120px; padding: 16px; }
+  .book { min-height: 120px; padding: 16px; min-width: 0; }
   .panel { padding: 16px; }
-  .topbar { gap: 8px; }
+  .topbar { gap: 8px; min-height: 64px; flex-wrap: wrap; }
+  .brand-logo { max-width: calc(100% - 56px); }
+  .brand-text { font-size: 1.08rem; }
   .topnav { gap: 8px; }
+  .topnav .primary { min-height: 40px; padding: 9px 12px; }
+  .topnav .tg-pill.hide-sm { display: none; }
+  .topbar .brand { flex: 1 1 180px; order: 3; }
+  .topbar .spacer { display: none; }
   .card { min-height: 220px; border-radius: 22px; padding: 22px 16px 18px; }
+  .play-stage { width: 100%; }
+  .play-head { align-items: flex-start; }
+  .play-head .muted { width: 100%; order: 3; font-size: 0.82rem; }
+  .play-title { font-size: 1.08rem; }
+  .prompt { font-size: clamp(2rem, 14vw, 3.2rem); }
+  .prompt.uz { font-size: clamp(1.35rem, 7vw, 1.9rem); }
   .sticky-actions { flex-direction: column; }
   .sticky-actions .primary, .sticky-actions .ghost { width: 100%; }
   .keys .row.keys-9 { max-width: 100%; }
   .keys .row.keys-7 { max-width: 84%; }
   .key { font-size: 1rem; min-height: 40px; }
   .match { gap: 8px; }
-  .match button { padding: 10px 8px; font-size: 0.95rem; }
+  .match button { padding: 10px 8px; font-size: 0.88rem; min-height: 58px; }
+  .match-col { min-width: 0; }
+  .footer { margin-top: 32px; align-items: flex-start; }
+  .footer-admin { width: 100%; }
+  .choice, .chip { max-width: 100%; }
+  .timer-range { grid-template-columns: 1fr 52px; }
+}
+
+@media (max-width: 380px) {
+  .shell { width: calc(100% - 16px); }
+  .topbar { align-items: center; }
+  .brand-text { display: none; }
+  .topnav .icon-btn { padding: 8px 10px; min-height: 38px; }
+  .topnav .primary { padding: 8px 10px; font-size: 0.88rem; }
+  .hero-copy h1 { font-size: 1.85rem; }
+  .preview-card { min-height: 240px; padding: 20px 14px; }
+  .preview-card .word { font-size: 2.2rem; }
+  .stats-strip { gap: 6px; }
+  .stat-mini { padding: 10px 8px; }
+  .grid-modes { gap: 10px; }
+  .mode { padding: 16px; }
+  .keys-extra { max-height: 112px; overflow-y: auto; }
+  .keys .row.keys-10 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .keys .row.keys-9 { grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 3px; }
+  .keys .row.keys-7 { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+  .key { min-height: 38px; font-size: 0.95rem; }
+  .key.wide { min-width: 92px; }
+  .match button { min-height: 54px; font-size: 0.82rem; overflow-wrap: anywhere; }
+  .writer input { font-size: 16px; }
+  .grade { gap: 8px; }
 }
